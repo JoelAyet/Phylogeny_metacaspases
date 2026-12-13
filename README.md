@@ -1,4 +1,7 @@
 ## Source data for paper
+
+```text
+.
 ├── Sequences
 │   ├── Archaea
 │   ├── Bacteria
@@ -17,4 +20,4 @@
     ├── Figure-S3
     ├── Figure-S4
     └── Figure-S5
-
+```
