@@ -1,0 +1,7 @@
+module	color	role
+360-loop	#2a78d6	Plant-specific flexible p10 loop conserved across all 7 clades (active and pseudo)
+280-loop	#7b4b94	Ancestral flexible acidic S3-Ca2+ p10 loop conserved across Viridiplantae
+Catalytic dyad	#2c3036	Conserved C14 caspase-like His/Cys active-site anchor (AtMC1 His164/Cys220)
+p20-p10 core	#bfc4cc	Rigid folded catalytic scaffold (core RMSD 0.64-1.66 A across 1,000 Mya)
+Prodomain IDR	#9eb8d6	Flexible disordered N-terminal linker ensemble
+zf-LSD1	#d99b26	Conserved tetrahedral C4 zinc-finger core across all 7 plant clades

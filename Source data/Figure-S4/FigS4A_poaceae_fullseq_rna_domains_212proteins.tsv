@@ -1,0 +1,213 @@
+acc	species	status	dyad	lineage	in_grass_pseudo_clade	on_poaceae_tree	seq_len	p20_from	zf_start	zf_end	full_FGG	preZnF_FGG	postZnF_FGG	pro_FGG	full_YGG	preZnF_YGG	postZnF_YGG	p20loop_YGG	func_YGG	func_FYGG	motif1_RG	motif2_RG	p20_RG	p20loop_diRG	dual_FYGG_p20RG	pro_GRG	full_GRG	pro_RGG	full_RGG	pro_RG_any	full_RG_any	junction_RGKKR	rna_architecture_class	FGG_positions	YGG_positions	GRG_positions	RGG_positions	diRG_positions
+A0A077RQL6	Triticum aestivum	Active	H-C	Closest active rel.	False	True	364	82	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A077RY88	Triticum aestivum	Pseudo	L-C	Pooideae pseudo	True	True	362	81	16	37	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	74:post_ZnF		45:post_ZnF; 77:post_ZnF		
+A0A0D3FJA8	Oryza barthii	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+A0A0D3FJB0	Oryza barthii	Active	H-C	Closest active rel.	False	True	372	81			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+A0A0D3FJB4	Oryza barthii	Active	H-C	Closest active rel.	False	True	255	1			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	0	1	False	Absent / no p20 RG				210:p10_Cterm	
+A0A0D3HGQ3	Oryza barthii	Active	H-C	Other Poaceae active	False	True	334	47	6	27	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+A0A0D9VUS1	Leersia perrieri	Active	H-C	Closest active rel.	False	True	363	77			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A0D9XMK3	Leersia perrieri	Active	H-C	Other Poaceae active	False	True	361	74	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+A0A0D9Z8A7	Oryza glumipatula	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+A0A0D9Z8B1	Oryza glumipatula	Active	H-C	Closest active rel.	False	True	392	103	28	56	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	1	False	Absent / no p20 RG				65:post_ZnF	
+A0A0D9Z8B7	Oryza glumipatula	Active	H-C	Closest active rel.	False	True	443	52			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	3	4	True	Absent / no p20 RG				287:p10_Cterm	35:RGRRRG(pro_noZnF)
+A0A0E0BDW0	Oryza glumipatula	Active	H-C	Other Poaceae active	False	True	582	295	244	247	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	4	5	False	Absent / no p20 RG					24:RGSRYRG(pre_ZnF)
+A0A0E0D1G8	Oryza meridionalis	Pseudo	I-E	Oryzeae pseudo	True	True	370	87	23	44	2	2	0	2	1	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF	313:p10_Cterm	52:post_ZnF		102:RGSQLMRG(p20_loop)
+A0A0E0D1G9	Oryza meridionalis	Active	H-C	Closest active rel.	False	True	391	103	27	55	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	1	False	Absent / no p20 RG				64:post_ZnF	
+A0A0E0D1H0	Oryza meridionalis	Active	H-C	Closest active rel.	False	True	303	8			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+A0A0E0D1H2	Oryza meridionalis	Active	H-C	Closest active rel.	False	True	395	115	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	4	5	True	Absent / no p20 RG				350:p10_Cterm	
+A0A0E0EGL6	Oryza meridionalis	Active	H-C	Other Poaceae active	False	True	450	170	101	122	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	2	3	False	Absent / no p20 RG				90:pre_ZnF	
+A0A0E0GNJ0	Oryza nivara	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+A0A0E0GNJ3	Oryza nivara	Active	H-C	Other Poaceae active	False	False	678	387	306	334	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	1	False	Absent / no p20 RG				343:post_ZnF	
+A0A0E0GNJ7	Oryza nivara	Active	H-C	Closest active rel.	False	True	360	80	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	2	3	False	Absent / no p20 RG				315:p10_Cterm	
+A0A0E0IWL6	Oryza nivara	Active	H-C	Other Poaceae active	False	True	814	527	476	479	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	5	6	False	Absent / no p20 RG					256:RGSRYRG(pre_ZnF)
+A0A0E0KEI6	Oryza punctata	Pseudo	I-E | I-E	Other Poaceae pseudo	True	False	660	377	21	42	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	0	5	7	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF				97:RGNQLMRG(post_ZnF); 392:RGNQLMRG(p20_core)
+A0A0E0KEI8	Oryza punctata	Active	H-C | H-C	Other Poaceae active	False	False	555	22			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	0	3	False	Absent / no p20 RG			264:p10_Cterm		
+A0A0E0KEI9	Oryza punctata	Active	H-C	Closest active rel.	False	True	294	14			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	1	2	True	Absent / no p20 RG				249:p10_Cterm	
+A0A0E0MAV5	Oryza punctata	Active	H-C	Other Poaceae active	False	True	968	613	544	565	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	6	8	False	Absent / no p20 RG					250:RGSRYRG(pre_ZnF)
+A0A0E0NVZ9	Oryza rufipogon	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+A0A0E0NW01	Oryza rufipogon	Active	H-C	Closest active rel.	False	True	400	109	28	56	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	1	False	Absent / no p20 RG				65:post_ZnF	
+A0A0E0NW06	Oryza rufipogon	Active	H-C	Closest active rel.	False	True	323	80	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	2	3	False	Absent / no p20 RG				278:p10_Cterm	
+A0A0E0R2L2	Oryza rufipogon	Active	H-C	Other Poaceae active	False	True	363	76	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A0P0VYB1	Oryza sativa	Unresolved	H-?	Unresolved	False	False	208	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A0P0XYC7	Oryza sativa	Active	H-C	Other Poaceae active	False	True	457	170	101	122	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	2	3	False	Absent / no p20 RG				90:pre_ZnF	
+A0A1B6QMU4	Sorghum bicolor	Pseudo	L-C	PACMAD pseudo	True	True	350	67	14	35	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	1	2	7	True	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF			307:p10_Cterm	81:RGCGELRG(p20_loop)
+A0A1D6K4U4	Zea mays	Pseudo	I-C	PACMAD pseudo	True	True	349	65	13	34	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	1	1	5	True	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF			306:p10_Cterm	79:RGCGDLRG(p20_loop)
+A0A1D6K4U8	Zea mays	Active	H-C	Closest active rel.	False	True	378	90	15	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	2	3	False	Absent / no p20 RG				202:p20_core	
+A0A1E5UTT5	Dichanthelium oligosanthes	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A1E5WIK8	Dichanthelium oligosanthes	Pseudo	L-C	PACMAD pseudo	True	True	349	63	11	32	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	1	4	True	p20-loop RG only					77:RGCGELRG(p20_loop)
+A0A1E5WIL2	Dichanthelium oligosanthes	Active	H-C	Closest active rel.	False	True	372	89	14	35	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	1	0	1	1	4	False	p20-loop RG only			219:p20_core	201:p20_core	
+A0A1E5WIN4	Dichanthelium oligosanthes	Active	H-C	Closest active rel.	False	True	384	107	39	62	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			235:p20_core		
+A0A1E5WJD0	Dichanthelium oligosanthes	Active	H-C	Closest active rel.	False	True	289	32			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	0	2	False	Absent / no p20 RG			160:p20_core		
+A0A1Z5S9H4	Sorghum bicolor	Active	H-C	Closest active rel.	False	True	369	87	19	22	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	1	1	1	2	False	p20-loop RG only				35:post_ZnF	
+A0A2K2D0W7	Brachypodium distachyon	Active	H-C	Other Poaceae active	False	True	409	120	61	82	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	3	False	Absent / no p20 RG					
+A0A2T7C9P3	Panicum hallii	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A2T7CBX1	Panicum hallii	Active	H-C	Closest active rel.	False	True	377	94	14	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	1	1	4	False	Absent / no p20 RG			224:p20_core	206:p20_core	
+A0A2T7CBY2	Panicum hallii	Active	H-C	Closest active rel.	False	True	370	91	17	40	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	2	5	True	Absent / no p20 RG			219:p20_core		
+A0A2T7CBY6	Panicum hallii	Pseudo	L-C	PACMAD pseudo	True	True	351	68	13	34	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	1	3	True	p20-loop RG only					82:RGCGELRG(p20_loop)
+A0A2T7CBY8	Panicum hallii	Active	H-C	Closest active rel.	False	True	395	113	49	71	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			241:p20_core		
+A0A3B5Y197	Triticum aestivum	Active	H-C	Other Poaceae active	False	True	358	70	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A3B5Y7A2	Triticum aestivum	Active	H-C	Closest active rel.	False	True	382	100	15	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A3B5YXK4	Triticum aestivum	Active	H-C	Other Poaceae active	False	True	356	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A3B5Z6I9	Triticum aestivum	Active	H-C	Closest active rel.	False	True	383	101	16	37	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A3B5ZV33	Triticum aestivum	Active	H-C	Other Poaceae active	False	True	356	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A3B6A264	Triticum aestivum	Active	H-C	Closest active rel.	False	True	382	100	15	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A3B6EFW0	Triticum aestivum	Active	H-C	Closest active rel.	False	True	361	79	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A3B6ENI2	Triticum aestivum	Pseudo	L-C	Pooideae pseudo	True	True	363	82	16	37	1	0	1	1	1	0	1	0	1	2	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	75:post_ZnF	57:post_ZnF	45:post_ZnF; 78:post_ZnF		
+A0A3B6GRZ7	Triticum aestivum	Active	H-C	Closest active rel.	False	True	364	82	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A3B6HYW5	Triticum aestivum	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	3	3	False	Absent / no p20 RG					
+A0A3B6IM95	Triticum aestivum	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A3B6JF60	Triticum aestivum	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A3B6JQ28	Triticum aestivum	Pseudo	A-C	Pooideae pseudo	True	True	346	65	15	36	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	58:post_ZnF		4:pre_ZnF; 61:post_ZnF		
+A0A3B6MNT5	Triticum aestivum	Active	H-C	Active sister clade	False	True	351	67	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A3L6S614	Panicum miliaceum	Active	H-C	Closest active rel.	False	True	378	95	14	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			225:p20_core		
+A0A3L6S6U2	Panicum miliaceum	Active	H-C	Closest active rel.	False	True	361	79	15	37	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			207:p20_core		
+A0A3L6S9J4	Panicum miliaceum	Pseudo	L-C	PACMAD pseudo	True	True	351	68	13	34	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	1	4	True	p20-loop RG only					82:RGCGELRG(p20_loop)
+A0A3L6THS1	Panicum miliaceum	Active	H-C	Closest active rel.	False	True	358	76	13	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			204:p20_core		
+A0A3L6TRG6	Panicum miliaceum	Active	H-C	Closest active rel.	False	True	351	71			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	2	4	True	Absent / no p20 RG			199:p20_core		
+A0A452YVA8	Aegilops tauschii	Active	H-C	Other Poaceae active	False	True	415	127	66	87	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A453A3E6	Aegilops tauschii	Active	H-C	Closest active rel.	False	True	382	100	15	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A453GDD3	Aegilops tauschii	Pseudo	L-C	Pooideae pseudo	True	True	362	81	16	37	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	74:post_ZnF		45:post_ZnF; 77:post_ZnF		
+A0A453HCR8	Aegilops tauschii	Active	H-C	Active sister clade	False	True	376	88	18	39	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A453JBW4	Aegilops tauschii	Pseudo	A-C	Pooideae pseudo	True	True	349	69	15	36	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	1	1	0	0	1	2	True	Dual: post-ZnF FGG (+YGG) + p20 RG	62:post_ZnF		65:post_ZnF		
+A0A453JZT0	Aegilops tauschii	Active	H-C	Active sister clade	False	True	351	67	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A4U6T011	Setaria viridis	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A4U6T2J6	Setaria viridis	Active	H-C	Closest active rel.	False	True	363	82	11	33	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	2	3	False	Absent / no p20 RG			210:p20_core		
+A0A4U6T509	Setaria viridis	Pseudo	L-C	PACMAD pseudo	True	True	362	74	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	0	0	0	0	1	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 8:pre_ZnF				88:RGCGELRG(p20_loop)
+A0A4U6T526	Setaria viridis	Active	H-C	Closest active rel.	False	True	372	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	1	1	3	False	Absent / no p20 RG			219:p20_core	201:p20_core	
+A0A4U6T538	Setaria viridis	Pseudo	L-C	PACMAD pseudo	True	True	353	70	13	34	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	0	1	5	True	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF				84:RGCGELRG(p20_loop)
+A0A4U6T6R0	Setaria viridis	Active	H-C	Closest active rel.	False	True	391	110	38	60	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			238:p20_core		
+A0A5J9V694	Eragrostis curvula	Active	H-C	Other Poaceae active	False	True	350	63	8	29	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	1	1	0	0	1	3	False	Absent / no p20 RG			42:post_ZnF		
+A0A5J9WDK4	Eragrostis curvula	Pseudo	M-C	PACMAD pseudo	True	True	350	68	16	37	0	0	0	0	0	0	0	0	0	0	True	False	True	0	False	0	0	0	0	1	5	False	p20-loop RG only					
+A0A5J9WHD5	Eragrostis curvula	Pseudo	Δ-C	Other Poaceae pseudo	False	False	367	97	21	45	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	2	False	Absent / no p20 RG			215:p20_core		
+A0A6G1CI04	Oryza meyeriana	Active	H-C	Closest active rel.	False	True	388	102	49	52	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	2	False	Absent / no p20 RG				61:post_ZnF	
+A0A6G1DHI2	Oryza meyeriana	Pseudo	L-Q	Oryzeae pseudo	True	True	353	70	14	35	0	0	0	0	0	0	0	0	0	0	True	False	True	1	False	0	1	0	1	1	3	True	p20-loop RG only			86:p20_loop	84:p20_loop	84:RGGRG(p20_loop)
+A0A6G1EZV6	Oryza meyeriana	Active	H-C	Other Poaceae active	False	True	348	62	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A811MF44	Miscanthus lutarioriparius	Active	H-C	Closest active rel.	False	True	378	96	33	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	1	1	1	2	False	p20-loop RG only				49:post_ZnF	
+A0A811MFV4	Miscanthus lutarioriparius	Pseudo	L-C	PACMAD pseudo	True	True	348	65	13	34	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	1	1	6	True	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF			305:p10_Cterm	79:RGCGELRG(p20_loop)
+A0A811MGS0	Miscanthus lutarioriparius	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A811MP59	Miscanthus lutarioriparius	Active	H-C	Closest active rel.	False	True	379	98	12	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	1	1	1	2	False	p20-loop RG only				51:post_ZnF	
+A0A811MQH9	Miscanthus lutarioriparius	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A811MU94	Miscanthus lutarioriparius	Active	H-C	Closest active rel.	False	True	376	91	15	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	1	1	3	False	p20-loop RG only				203:p20_core	
+A0A835BBQ5	Digitaria exilis	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+A0A835BFQ5	Digitaria exilis	Active	H-C	Closest active rel.	False	True	372	95	26	51	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A835BIU8	Digitaria exilis	Active	H-C	Closest active rel.	False	True	387	104	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	1	1	0	1	2	3	False	Absent / no p20 RG			99:post_ZnF	216:p20_core	98:RGRG(post_ZnF)
+A0A835EJA5	Digitaria exilis	Active	H-C	Closest active rel.	False	True	388	106	56	59	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			234:p20_core		
+A0A835F5J5	Digitaria exilis	Active	H-C	Closest active rel.	False	True	377	96	18	40	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A835KJE7	Digitaria exilis	Pseudo	L-C	PACMAD pseudo	True	True	353	70	15	36	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	1	3	True	p20-loop RG only					84:RGCGELRG(p20_loop)
+A0A8I6WXF0	Hordeum vulgare	Active	H-C	Closest active rel.	False	True	361	76	33	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	1	2	True	p20-loop RG only					
+A0A8I6X6C8	Hordeum vulgare	Pseudo	M-C	Pooideae pseudo	True	True	363	82	16	37	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	75:post_ZnF		45:post_ZnF; 78:post_ZnF		
+A0A8I6XM30	Hordeum vulgare	Pseudo	A-C	Pooideae pseudo	True	True	346	65	15	36	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	58:post_ZnF		4:pre_ZnF; 61:post_ZnF		
+A0A8J5SCF2	Zizania palustris	Active	H-C	Closest active rel.	False	True	395	110	37	61	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	1	1	1	1	3	3	True	Absent / no p20 RG			72:post_ZnF	70:post_ZnF	70:RGGRG(post_ZnF)
+A0A8J5V7A1	Zizania palustris	Pseudo	Q-E	Oryzeae pseudo	True	True	347	60	3	24	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	1	0	2	False	p20-loop RG only				74:p20_loop	74:RGGGQLRG(p20_loop)
+A0A8J5W7F4	Zizania palustris	Active	H-C	Other Poaceae active	False	True	354	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A8J6BW91	Zizania palustris	Active	H-C	Closest active rel.	False	True	384	102	17	38	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	1	3	False	p20-loop RG only					
+A0A8R7P867	Triticum urartu	Active	H-C	Closest active rel.	False	True	382	100	15	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A8R7PNY6	Triticum urartu	Active	H-C	Closest active rel.	False	True	361	79	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A8R7PZ63	Triticum urartu	Pseudo	L-C	Pooideae pseudo	True	True	363	82	16	37	1	0	1	1	1	0	1	0	1	2	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	75:post_ZnF	57:post_ZnF	45:post_ZnF; 78:post_ZnF		
+A0A8R7U430	Triticum urartu	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A8R7UN74	Triticum urartu	Pseudo	A-C	Pooideae pseudo	True	True	352	71	17	38	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	64:post_ZnF		6:pre_ZnF; 67:post_ZnF		
+A0A8T0MPU0	Panicum virgatum	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0A8T0MT43	Panicum virgatum	Active	H-C	Closest active rel.	False	True	379	96	41	44	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	2	3	True	Absent / no p20 RG			224:p20_core		
+A0A8T0MUC8	Panicum virgatum	Pseudo	L-C	PACMAD pseudo	True	True	351	68	13	34	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	1	4	True	p20-loop RG only					82:RGCGELRG(p20_loop)
+A0A8T0MW33	Panicum virgatum	Active	H-C	Closest active rel.	False	True	386	104	37	61	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			232:p20_core		
+A0A8T0MXM0	Panicum virgatum	Active	H-C	Closest active rel.	False	True	372	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	1	1	3	False	Absent / no p20 RG			219:p20_core	201:p20_core	
+A0A8T0NPZ7	Panicum virgatum	Active	H-C	Closest active rel.	False	True	375	92	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	1	1	3	False	Absent / no p20 RG			222:p20_core	204:p20_core	
+A0A8T0NRQ0	Panicum virgatum	Pseudo	L-C	PACMAD pseudo	True	True	297	14			0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	0	0	0	0	3	False	p20-loop RG only					28:RGCGELRG(p20_loop)
+A0A8T0NU35	Panicum virgatum	Active	H-C	Closest active rel.	False	True	386	104	35	59	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	1	0	0	2	5	False	p20-loop RG only			232:p20_core		
+A0A9R0QWJ8	Triticum turgidum	Active	H-C	Other Poaceae active	False	True	371	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A9R0R603	Triticum turgidum	Active	H-C	Closest active rel.	False	True	383	101	16	37	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0A9R0RY76	Triticum turgidum	Pseudo	L-C	Pooideae pseudo	True	True	363	82	16	37	1	0	1	1	1	0	1	0	1	2	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	75:post_ZnF	57:post_ZnF	45:post_ZnF; 78:post_ZnF		
+A0A9R0SH79	Triticum turgidum	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	3	3	False	Absent / no p20 RG					
+A0A9R0T0J9	Triticum turgidum	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0A9R0WJR8	Triticum turgidum	Active	H-C	Active sister clade	False	True	351	67	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A9R0X1U4	Triticum turgidum	Active	H-C	Active sister clade	False	True	350	66	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0A9R1FI51	Triticum aestivum	Active	H-C	Other Poaceae active	False	False	364	82	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A9R1JWT0	Triticum aestivum	Pseudo	L-C	Other Poaceae pseudo	True	False	362	81	16	37	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	74:post_ZnF		45:post_ZnF; 77:post_ZnF		
+A0A9R1QAE1	Triticum turgidum	Active	H-C	Closest active rel.	False	True	364	82	33	36	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	True	Absent / no p20 RG					
+A0A9R1R0W8	Triticum turgidum	Pseudo	A-C	Pooideae pseudo	True	True	346	65	15	36	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	58:post_ZnF		4:pre_ZnF; 61:post_ZnF		
+A0A9R1S875	Triticum turgidum	Pseudo	L-C	Pooideae pseudo	True	True	362	81	16	37	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	2	2	0	0	2	3	True	Dual: post-ZnF FGG (+YGG) + p20 RG	74:post_ZnF		45:post_ZnF; 77:post_ZnF		
+A0AAD8QGQ8	Lolium multiflorum	Active	H-C	Closest active rel.	False	True	364	81	13	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	1	3	True	p20-loop RG only					
+A0AAD8RH80	Lolium multiflorum	Pseudo	R-D	Other Poaceae pseudo	False	True	360	118	47	68	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	0	1	False	Absent / no p20 RG			203:p20_core		
+A0AAD8SCT7	Lolium multiflorum	Pseudo	M-C	Other Poaceae pseudo	False	True	355	71	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	3	3	False	Absent / no p20 RG				49:post_ZnF	
+A0AAD8SD11	Lolium multiflorum	Active	H-C	Active sister clade	False	True	359	75	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+A0AAD8SEH8	Lolium multiflorum	Active	H-C	Active sister clade	False	True	353	69	3	21	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0AAD8WD27	Lolium multiflorum	Pseudo	M-C	Pooideae pseudo	True	True	356	75	19	40	1	0	1	1	1	1	0	0	1	2	False	True	True	0	True	0	0	0	0	1	2	False	Dual: post-ZnF FGG (+YGG) + p20 RG	68:post_ZnF	6:pre_ZnF			
+A0AAD8WD40	Lolium multiflorum	Active	H-C	Closest active rel.	False	True	372	92	12	33	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+A0AAD8X707	Lolium multiflorum	Active	H-C	Other Poaceae active	False	True	352	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0AAQ3Q0C9	Paspalum notatum	Pseudo	L-C	PACMAD pseudo	True	True	356	71	14	17	0	0	0	0	0	0	0	0	0	0	True	True	True	0	False	1	1	0	0	1	4	True	p20-loop RG only			67:post_ZnF		
+A0AAQ3Q0D7	Paspalum notatum	Pseudo	L-C	PACMAD pseudo	True	True	346	65	14	35	1	1	0	1	0	0	0	0	0	1	False	True	True	0	True	0	0	0	0	1	3	False	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF				
+A0AAQ3Q1Q1	Paspalum notatum	Pseudo	E-C	PACMAD pseudo	True	True	353	67	13	34	0	0	0	0	0	0	0	0	0	0	True	False	True	1	False	0	1	0	0	1	4	True	p20-loop RG only			82:p20_loop		81:RGRG(p20_loop)
+A0AAQ3SH61	Paspalum notatum	Active	H-C | H-C	Other Poaceae active	False	False	771	490	18	39	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	1	1	1	1	5	6	False	Absent / no p20 RG			248:post_ZnF	227:post_ZnF	
+A0AAQ3SNP4	Paspalum notatum	Active	H-C	Other Poaceae active	False	True	362	65	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0AAV5EBI9	Eleusine coracana	Active	H-C	Other Poaceae active	False	False	511	249	116	137	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	3	False	Absent / no p20 RG					
+A0AAV5FAJ4	Eleusine coracana	Active	H-C	Other Poaceae active	False	False	472	218	94	112	0	0	0	0	1	0	0	0	0	0	False	True	True	0	False	0	0	0	0	2	2	False	p20-loop RG only		361:p10_Cterm			
+A0AAV5FYI6	Eleusine coracana	Active	H-C	Closest active rel.	False	True	382	90	21	38	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0AAV5FZE6	Eleusine coracana	Active	H-C	Other Poaceae active	False	False	679	66	17	20	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	2	0	0	0	6	False	Absent / no p20 RG			194:p20_core; 576:p10_Cterm		
+A0AAV5G0D3	Eleusine coracana	Active	H-C	Closest active rel.	False	True	374	60	17	20	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+A0AAV5G113	Eleusine coracana	Active	H-C	Closest active rel.	False	True	379	98	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0AAV5G1T2	Eleusine coracana	Active	H-C	Closest active rel.	False	True	358	77	2	23	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0AAV5G1T9	Eleusine coracana	Active	H-C	Closest active rel.	False	True	380	81	11	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			209:p20_core		
+A0AAV5G1Y3	Eleusine coracana	Pseudo	M-C	PACMAD pseudo	True	True	351	67	15	18	0	0	0	0	0	0	0	0	0	0	True	False	True	0	False	0	0	0	0	1	2	False	p20-loop RG only					
+A0AAV5G2L4	Eleusine coracana	Active	H-C	Closest active rel.	False	True	377	96	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0AAV5G2V2	Eleusine coracana	Active	H-C	Closest active rel.	False	True	357	92	8	29	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	1	2	False	p20-loop RG only					
+A0AAV5G537	Eleusine coracana	Pseudo	M-C	PACMAD pseudo	True	True	347	64	13	34	0	0	0	0	0	0	0	0	0	0	True	False	True	0	False	0	0	0	0	1	2	False	p20-loop RG only					
+A0ABC8WTC3	Urochloa decumbens	Active	H-C	Closest active rel.	False	True	412	133	56	81	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			261:p20_core		
+A0ABC8WTI2	Urochloa decumbens	Active	H-C	Closest active rel.	False	True	381	97	14	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	2	1	2	False	Absent / no p20 RG				92:post_ZnF; 209:p20_core	
+A0ABC8WU13	Urochloa decumbens	Pseudo	L-C	PACMAD pseudo	True	True	362	74	22	43	2	2	0	2	0	0	0	0	0	2	False	True	True	0	True	0	0	0	0	1	5	False	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 8:pre_ZnF				
+A0ABC8WU83	Urochloa decumbens	Pseudo	L-C	PACMAD pseudo	True	True	353	70	13	34	0	0	0	0	0	0	0	0	0	0	True	False	True	0	False	0	0	0	0	0	1	False	p20-loop RG only					
+A0ABC8XTC6	Urochloa decumbens	Active	H-C	Closest active rel.	False	True	368	87	11	14	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	1	0	0	2	4	True	p20-loop RG only			215:p20_core		
+A0ABC8XWG4	Urochloa decumbens	Active	H-C	Other Poaceae active	False	True	348	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0ACD5TI00	Avena sativa	Active	H-C	Other Poaceae active	False	True	354	66	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+A0ACD5WNQ3	Avena sativa	Active	H-C	Active sister clade	False	True	290	31	18	21	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	0	3	False	Absent / no p20 RG			186:linker_280		
+A0ACD5WRX2	Avena sativa	Active	H-C	Active sister clade	False	True	359	76	3	25	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0ACD5WXB7	Avena sativa	Pseudo	M-C	Pooideae pseudo	True	True	350	70	14	35	1	0	1	1	1	1	0	0	1	2	False	True	True	0	True	1	1	0	0	1	2	False	Dual: post-ZnF FGG (+YGG) + p20 RG	63:post_ZnF	3:pre_ZnF	5:pre_ZnF		
+A0ACD5XG82	Avena sativa	Pseudo	M-C	Pooideae pseudo	True	True	350	69	13	16	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	0	0	0	0	1	2	False	Dual: post-ZnF FGG (+YGG) + p20 RG	62:post_ZnF				
+A0ACD5XL34	Avena sativa	Pseudo	L-C	Other Poaceae pseudo	False	True	355	71	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+A0ACD5XLI5	Avena sativa	Active	H-C	Active sister clade	False	True	233	1			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	0	3	False	Absent / no p20 RG			126:linker_280		
+A0ACD5XQH8	Avena sativa	Pseudo	M-C	Pooideae pseudo	True	True	350	69	13	34	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	0	0	0	0	1	2	False	Dual: post-ZnF FGG (+YGG) + p20 RG	62:post_ZnF				
+A0ACD5Y3D1	Avena sativa	Active	H-C	Active sister clade	False	True	341	55			1	0	0	1	1	0	0	0	0	1	False	False	False	0	False	0	1	0	2	0	6	False	Absent / no p20 RG	38:pro_noZnF	262:p10_Cterm	304:p10_Cterm	240:p10_Cterm; 302:p10_Cterm	237:RGTRG(p10_Cterm); 302:RGGRG(p10_Cterm)
+A0ACD5YF21	Avena sativa	Active	H-C	Closest active rel.	False	True	373	92	12	33	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+A0ACD5YKI4	Avena sativa	Pseudo	M-C	Pooideae pseudo	True	True	349	69	13	34	1	0	1	1	0	0	0	0	0	1	False	True	True	0	True	0	0	0	0	1	2	False	Dual: post-ZnF FGG (+YGG) + p20 RG	62:post_ZnF				
+A0ACD5YL45	Avena sativa	Active	H-C	Closest active rel.	False	True	366	83	13	36	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	1	1	4	True	p20-loop RG only				260:p10_Cterm	
+A0ACD5YLR2	Avena sativa	Active	H-C	Active sister clade	False	True	349	65	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+A0ACD6AGX8	Avena sativa	Pseudo	M-C	Pooideae pseudo	True	True	350	69	13	16	1	0	1	1	0	0	0	0	0	1	False	False	False	0	False	1	1	0	0	1	1	False	Absent / no p20 RG	62:post_ZnF		4:pre_ZnF		
+A2XHH8	Oryza sativa	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+A2XHI1	Oryza sativa	Active	H-C	Closest active rel.	False	True	400	109	28	56	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	1	False	Absent / no p20 RG				65:post_ZnF	
+A2XHI3	Oryza sativa	Active	H-C	Closest active rel.	False	True	301	6			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+A2XHI5	Oryza sativa	Active	H-C	Closest active rel.	False	True	369	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	2	3	False	Absent / no p20 RG				324:p10_Cterm	
+B6SUK0	Zea mays	Pseudo	L-C	PACMAD pseudo	True	True	356	73	15	36	0	0	0	0	1	0	0	1	1	1	True	True	True	1	True	1	1	0	0	1	3	True	Dual: p20 YGG + p20 di-RG		82:p20_loop	69:post_ZnF		87:RGCGELRG(p20_loop)
+C5WRG5	Sorghum bicolor	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+C5WXQ4	Sorghum bicolor	Active	H-C	Closest active rel.	False	True	396	101	17	38	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	1	1	3	False	p20-loop RG only				213:p20_core	
+C5WXQ6	Sorghum bicolor	Pseudo	R-C	PACMAD pseudo	True	True	360	75	17	38	0	0	0	0	0	0	0	0	0	0	True	True	True	1	False	0	1	0	0	1	4	True	p20-loop RG only			161:p20_core		89:RGCGQLRG(p20_loop)
+C5YSL0	Sorghum bicolor	Pseudo	H-G	Other Poaceae pseudo	False	True	319	32			1	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	1	0	3	False	p20-loop RG only	279:p10_Cterm			145:p20_core	
+F2DF43	Hordeum vulgare	Active	H-C	Active sister clade	False	True	361	73	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+F2DG57	Hordeum vulgare	Active	H-C	Other Poaceae active	False	True	356	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+F2DSN7	Hordeum vulgare	Active	H-C	Active sister clade	False	True	350	66	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+F2EH48	Hordeum vulgare	Active	H-C	Closest active rel.	False	True	375	95	12	33	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	True	Absent / no p20 RG					
+I1H4W4	Brachypodium distachyon	Active	H-C	Closest active rel.	False	True	383	103	14	35	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+I1H4W5	Brachypodium distachyon	Active	H-C	Closest active rel.	False	True	369	86	15	41	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+I1H4W7	Brachypodium distachyon	Active	H-C	Active sister clade	False	True	355	74	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	3	3	False	Absent / no p20 RG					
+I1H4W8	Brachypodium distachyon	Active	H-C	Active sister clade	False	True	361	71	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	2	2	False	Absent / no p20 RG					
+I1H4W9	Brachypodium distachyon	Pseudo	M-C	Pooideae pseudo	True	True	350	71	18	39	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	1	1	0	0	2	3	True	p20-loop RG only			67:post_ZnF		
+I1PBW6	Oryza glaberrima	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+I1PBW8	Oryza glaberrima	Active	H-C	Closest active rel.	False	True	302	8			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+I1PBW9	Oryza glaberrima	Active	H-C	Closest active rel.	False	True	369	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	1	3	4	True	Absent / no p20 RG				324:p10_Cterm	
+I1QW16	Oryza glaberrima	Active	H-C	Other Poaceae active	False	True	355	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+J3LPD6	Oryza brachyantha	Pseudo	L-E	Oryzeae pseudo	True	True	247	51	15	36	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	1	0	0	1	4	False	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF		66:p20_loop		65:RGRGQLRG(p20_loop)
+J3LPD7	Oryza brachyantha	Active	H-C	Closest active rel.	False	True	344	56			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	1	2	False	Absent / no p20 RG				16:pro_noZnF	
+J3LPD8	Oryza brachyantha	Active	H-C	Closest active rel.	False	True	294	14			0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	1	2	True	p20-loop RG only					
+J3N500	Oryza brachyantha	Active	H-C	Other Poaceae active	False	True	262	1			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	1	False	Absent / no p20 RG					
+K4AB17	Setaria italica	Active	H-C	Closest active rel.	False	True	391	110	38	60	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	1	3	False	Absent / no p20 RG			238:p20_core		
+K4ABG3	Setaria italica	Pseudo	L-C	PACMAD pseudo	True	True	375	74	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	0	0	0	0	1	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 8:pre_ZnF				88:RGCGELRG(p20_loop)
+K4ABI7	Setaria italica	Active	H-C	Closest active rel.	False	True	372	89	13	34	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	1	1	3	False	Absent / no p20 RG			219:p20_core	201:p20_core	
+K4ABP9	Setaria italica	Active	H-C	Closest active rel.	False	True	363	82	11	33	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	1	0	0	2	3	False	Absent / no p20 RG			210:p20_core		
+K4ABQ1	Setaria italica	Pseudo	L-C	PACMAD pseudo	True	True	362	74	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	0	0	0	0	1	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 8:pre_ZnF				88:RGCGELRG(p20_loop)
+K4ABX4	Setaria italica	Pseudo	L-C	PACMAD pseudo	True	True	353	70	13	34	1	1	0	1	0	0	0	0	0	1	True	True	True	1	True	0	0	0	0	1	5	True	Dual: pre-ZnF FGG + p20 RG	3:pre_ZnF				84:RGCGELRG(p20_loop)
+K4ABY5	Setaria italica	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+K7VCW5	Zea mays	Active	H-C	Closest active rel.	False	True	382	100	42	45	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	1	1	2	2	False	Absent / no p20 RG				55:post_ZnF	
+K7VHC2	Zea mays	Active	H-C	Closest active rel.	False	True	381	97	16	37	0	0	0	0	0	0	0	0	0	0	False	True	True	0	False	0	0	0	0	3	4	False	p20-loop RG only					
+K7VXY4	Zea mays	Active	H-C	Other Poaceae active	False	True	351	64	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	2	False	Absent / no p20 RG					
+M7ZG79	Triticum urartu	Active	H-C	Active sister clade	False	True	351	67	3	24	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					
+Q75LQ1	Oryza sativa	Pseudo	I-E	Oryzeae pseudo	True	True	368	85	22	43	2	2	0	2	0	0	0	0	0	2	True	True	True	1	True	1	1	0	0	2	4	True	Dual: pre-ZnF FGG + p20 RG	4:pre_ZnF; 11:pre_ZnF		51:post_ZnF		100:RGSQLMRG(p20_loop)
+Q75LQ8	Oryza sativa	Active	H-C	Closest active rel.	False	True	302	8			0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	0	0	False	Absent / no p20 RG					
+W0U0F4	Triticum urartu	Active	H-C	Other Poaceae active	False	True	356	68	7	28	0	0	0	0	0	0	0	0	0	0	False	False	False	0	False	0	0	0	0	1	1	False	Absent / no p20 RG					

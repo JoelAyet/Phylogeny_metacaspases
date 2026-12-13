@@ -1,0 +1,5 @@
+metric	lineage	n_active	med_active	n_pseudo	med_pseudo	mwu_p
+prodomain_len	Non-Poaceae	1329	86	48	96.5	0.0214769
+prodomain_len	Poaceae	135	81	56	70	0.00035856
+pct_cys	Non-Poaceae	1329	5	48	4.85008	0.151426
+pct_cys	Poaceae	135	5.47945	56	7.46935	5.81638e-13

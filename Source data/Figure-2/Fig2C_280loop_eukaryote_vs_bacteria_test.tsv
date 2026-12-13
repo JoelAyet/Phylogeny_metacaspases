@@ -1,0 +1,2 @@
+contrast	eukaryotes_flex	eukaryotes_total	eukaryotes_pct	bacteria_flex	bacteria_total	bacteria_pct	odds_ratio	fisher_two_sided_p
+Eukaryotes (Protists + Fungi + Viridiplantae) vs Bacteria (unbiased AF p10 15-aa window pLDDT < 60)	3746	3845	97.4252	56	576	9.72222	351.356	0

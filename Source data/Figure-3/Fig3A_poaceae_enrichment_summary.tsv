@@ -1,0 +1,5 @@
+group	n_pseudo	n_total	pct_pseudo	wilson_lo	wilson_hi	n_species	species_median	species_mean	n_species_with_pseudo
+Poaceae	61	212	28.7736	23.1	35.2028	34	25	28.6053	33
+Other monocots	3	101	2.9703	1.01523	8.37188	33	0	2.14646	3
+Eudicots	51	1426	3.57644	2.73056	4.67178	250	0	2.97009	38
+Early-diverging	3	90	3.33333	1.14002	9.34744	45	0	1.85185	2

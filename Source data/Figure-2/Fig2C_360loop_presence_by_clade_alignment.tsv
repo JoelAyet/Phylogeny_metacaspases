@@ -1,0 +1,11 @@
+clade	domain	color_hex	n_total	n_assessable	n_with_360loop	n_without_360loop	pct_with_360loop
+Bacteria	Non-plants	#92918b	1017	211	0	211	0
+Protists	Non-plants	#92918b	537	251	3	248	1.19522
+Fungi	Non-plants	#92918b	2475	2204	8	2196	0.362976
+Green algae	Viridiplantae	#7cc5e6	55	48	35	13	72.9167
+Bryophytes	Viridiplantae	#81418f	11	11	11	0	100
+Lycophytes and ferns	Viridiplantae	#d481a3	5	4	4	0	100
+Gymnosperms	Viridiplantae	#52524f	1	1	1	0	100
+Basal angiosperms	Viridiplantae	#9b6a32	18	13	13	0	100
+Monocots	Viridiplantae	#dda533	312	296	287	9	96.9595
+Eudicots	Viridiplantae	#5cad7c	1426	1252	1168	84	93.2907

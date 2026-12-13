@@ -1,0 +1,19 @@
+lineage	label	category	n_clade	n_intact_active	n_with	pct
+other	Other grass paralogs (35)	His lost (only)	35	35	0	0
+other	Other grass paralogs (35)	Cys lost (only)	35	35	0	0
+other	Other grass paralogs (35)	Both lost	35	35	0	0
+closest	Closest active relatives (87)	His lost (only)	87	85	0	0
+closest	Closest active relatives (87)	Cys lost (only)	87	85	1	1.14943
+closest	Closest active relatives (87)	Both lost	87	85	1	1.14943
+sister	Active sister clade (25)	His lost (only)	25	23	2	8
+sister	Active sister clade (25)	Cys lost (only)	25	23	0	0
+sister	Active sister clade (25)	Both lost	25	23	0	0
+pooideae	Pooideae (19)	His lost (only)	19	0	19	100
+pooideae	Pooideae (19)	Cys lost (only)	19	0	0	0
+pooideae	Pooideae (19)	Both lost	19	0	0	0
+pacmad	PACMAD (24)	His lost (only)	24	0	24	100
+pacmad	PACMAD (24)	Cys lost (only)	24	0	0	0
+pacmad	PACMAD (24)	Both lost	24	0	0	0
+oryzeae	Oryzeae (11)	His lost (only)	11	0	0	0
+oryzeae	Oryzeae (11)	Cys lost (only)	11	0	0	0
+oryzeae	Oryzeae (11)	Both lost	11	0	11	100

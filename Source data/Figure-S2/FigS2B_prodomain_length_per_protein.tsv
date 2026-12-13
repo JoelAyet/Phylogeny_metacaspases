@@ -1,0 +1,1569 @@
+acc	species	plant_clade_7	status	prodomain_len	LSD1_zinc_finger	C4_module	af_tetrad	cys_count	pct_cys	lineage_grp	has_cc	has_cxc	has_cc_or_cxc
+A0A022PQ96	Erythranthe guttata	Eudicots	Active	107	False	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A022PW76	Erythranthe guttata	Eudicots	Active	35	False	False		1	2.85714	Non-Poaceae	False	False	False
+A0A022PZ38	Erythranthe guttata	Eudicots	Active	47	False	False		0	0	Non-Poaceae	False	False	False
+A0A022RMZ8	Erythranthe guttata	Eudicots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A061DV10	Theobroma cacao	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A061E359	Theobroma cacao	Eudicots	Active	99	False	True	True	6	6.06061	Non-Poaceae	False	False	False
+A0A061E929	Theobroma cacao	Eudicots	Active	96	True	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0A061E940	Theobroma cacao	Eudicots	Active	88	False	True		4	4.54545	Non-Poaceae	False	False	False
+A0A061FZR1	Theobroma cacao	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A061G040	Theobroma cacao	Eudicots	Active	59	False	True	True	4	6.77966	Non-Poaceae	False	False	False
+A0A067JF71	Jatropha curcas	Eudicots	Active	85	True	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0A067K1H5	Jatropha curcas	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A067KXH3	Jatropha curcas	Eudicots	Active	131	False	True		6	4.58015	Non-Poaceae	False	False	False
+A0A067KXN3	Jatropha curcas	Eudicots	Active	64	False	True	True	5	7.8125	Non-Poaceae	True	True	True
+A0A067L8T0	Jatropha curcas	Eudicots	Active	51	False	False		1	1.96078	Non-Poaceae	False	False	False
+A0A067L9W1	Jatropha curcas	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0A068TM75	Coffea canephora	Eudicots	Active	95	False	True	True	4	4.21053	Non-Poaceae	False	False	False
+A0A068TMG8	Coffea canephora	Eudicots	Active	105	False	True	True	7	6.66667	Non-Poaceae	True	False	True
+A0A068TN36	Coffea canephora	Eudicots	Active	105	False	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0A068TPZ4	Coffea canephora	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0A068ULQ6	Coffea canephora	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A068UZL2	Coffea canephora	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A072TYB8	Medicago truncatula	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A072UNC8	Medicago truncatula	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0A077RQL6	Triticum aestivum	Monocots	Active	81	False	True		4	4.93827	Poaceae	False	False	False
+A0A077RY88	Triticum aestivum	Monocots	Pseudo	80	False	True	True	5	6.25	Poaceae	False	True	True
+A0A078F671	Brassica napus	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A078GXV0	Brassica napus	Eudicots	Active	87	False	False		4	4.5977	Non-Poaceae	False	True	True
+A0A078J970	Brassica napus	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0A087GE14	Arabis alpina	Eudicots	Active	78	False	False		4	5.12821	Non-Poaceae	False	True	True
+A0A087GGK0	Arabis alpina	Eudicots	Active	98	True	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A087GTE6	Arabis alpina	Eudicots	Active	64	True	True	True	4	6.25	Non-Poaceae	False	False	False
+A0A087HKD9	Arabis alpina	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A087SFB4	Auxenochlorella protothecoides	Green algae	Active	534	False	False		5	0.93633	Non-Poaceae	False	False	False
+A0A0A0K220	Cucumis sativus	Eudicots	Active	88	False	False		5	5.68182	Non-Poaceae	True	True	True
+A0A0A0KWD2	Cucumis sativus	Eudicots	Active	105	True	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0A0B0P1E4	Gossypium arboreum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A0B2S3L7	Glycine soja	Eudicots	Active	96	False	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0A0B2S4W6	Glycine soja	Eudicots	Active	136	False	True		10	7.35294	Non-Poaceae	False	True	True
+A0A0B2S9V4	Glycine soja	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0A0D2MZE0	Gossypium raimondii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A0D2NGK0	Gossypium raimondii	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	False	False
+A0A0D2QYN3	Gossypium raimondii	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A0D2RJS7	Gossypium raimondii	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A0D2RRF5	Gossypium raimondii	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A0D2S996	Gossypium raimondii	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A0D2T499	Gossypium raimondii	Eudicots	Active	115	True	True	True	5	4.34783	Non-Poaceae	True	False	True
+A0A0D3A663	Brassica oleracea	Eudicots	Active	151	True	True	True	4	2.64901	Non-Poaceae	False	False	False
+A0A0D3AYN3	Brassica oleracea	Eudicots	Active	120	False	False		4	3.33333	Non-Poaceae	False	True	True
+A0A0D3BF61	Brassica oleracea	Eudicots	Active	110	False	False		4	3.63636	Non-Poaceae	False	True	True
+A0A0D3DYR9	Brassica oleracea	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A0D3FJA8	Oryza barthii	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+A0A0D3FJB0	Oryza barthii	Monocots	Active	80	False	False		1	1.25	Poaceae	False	False	False
+A0A0D3HGQ3	Oryza barthii	Monocots	Active	46	True	True	True	5	10.8696	Poaceae	False	False	False
+A0A0D9VUS1	Leersia perrieri	Monocots	Active	76	False	False		1	1.31579	Poaceae	False	False	False
+A0A0D9XMK3	Leersia perrieri	Monocots	Active	73	True	True	True	5	6.84932	Poaceae	False	False	False
+A0A0D9Z8A7	Oryza glumipatula	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+A0A0D9Z8B1	Oryza glumipatula	Monocots	Active	102	False	True	True	6	5.88235	Poaceae	False	True	True
+A0A0D9Z8B7	Oryza glumipatula	Monocots	Active	51	False	False		0	0	Poaceae	False	False	False
+A0A0E0BDW0	Oryza glumipatula	Monocots	Active	294	False	False		4	1.36054	Poaceae	False	False	False
+A0A0E0D1G8	Oryza meridionalis	Monocots	Pseudo	86	False	True	True	4	4.65116	Poaceae	False	False	False
+A0A0E0D1G9	Oryza meridionalis	Monocots	Active	102	False	True	True	6	5.88235	Poaceae	False	True	True
+A0A0E0D1H2	Oryza meridionalis	Monocots	Active	114	True	True	True	4	3.50877	Poaceae	False	False	False
+A0A0E0EGL6	Oryza meridionalis	Monocots	Active	169	True	True	True	5	2.95858	Poaceae	False	False	False
+A0A0E0GNJ0	Oryza nivara	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+A0A0E0GNJ7	Oryza nivara	Monocots	Active	79	True	True	True	4	5.06329	Poaceae	False	False	False
+A0A0E0IWL6	Oryza nivara	Monocots	Active	526	False	False		8	1.52091	Poaceae	False	False	False
+A0A0E0MAV5	Oryza punctata	Monocots	Active	612	True	True	True	11	1.79739	Poaceae	False	False	False
+A0A0E0NVZ9	Oryza rufipogon	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+A0A0E0NW01	Oryza rufipogon	Monocots	Active	108	False	True	True	7	6.48148	Poaceae	False	True	True
+A0A0E0NW06	Oryza rufipogon	Monocots	Active	79	True	True	True	4	5.06329	Poaceae	False	False	False
+A0A0E0R2L2	Oryza rufipogon	Monocots	Active	75	True	True	True	5	6.66667	Poaceae	False	False	False
+A0A0K9NMK8	Zostera marina	Monocots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A0K9NPF1	Zostera marina	Monocots	Active	98	False	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A0K9P7I0	Zostera marina	Monocots	Active	101	False	True	True	5	4.9505	Non-Poaceae	False	False	False
+A0A0P0XYC7	Oryza sativa	Monocots	Active	169	True	True	True	5	2.95858	Poaceae	False	False	False
+A0A0R0G3K1	Glycine max	Eudicots	Active	63	False	False		1	1.5873	Non-Poaceae	False	False	False
+A0A0R0IIB0	Glycine max	Eudicots	Active	99	False	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0A0S3R033	Phaseolus angularis	Eudicots	Active	101	False	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A0S3R069	Phaseolus angularis	Eudicots	Active	121	False	False		10	8.26446	Non-Poaceae	True	True	True
+A0A0S3RVC8	Phaseolus angularis	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A0S3S227	Phaseolus angularis	Eudicots	Active	122	False	True		5	4.09836	Non-Poaceae	False	False	False
+A0A103YKX7	Cynara cardunculus	Eudicots	Active	89	False	True	True	5	5.61798	Non-Poaceae	True	False	True
+A0A118JZY3	Cynara cardunculus	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A118K0T7	Cynara cardunculus	Eudicots	Active	94	False	False		5	5.31915	Non-Poaceae	True	False	True
+A0A124SCD0	Cynara cardunculus	Eudicots	Active	124	False	False		4	3.22581	Non-Poaceae	False	False	False
+A0A151SWR1	Cajanus cajan	Eudicots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A151T0I9	Cajanus cajan	Eudicots	Active	84	False	True		5	5.95238	Non-Poaceae	False	True	True
+A0A151T267	Cajanus cajan	Eudicots	Active	124	False	False		9	7.25806	Non-Poaceae	True	True	True
+A0A151T280	Cajanus cajan	Eudicots	Active	102	False	True	True	4	3.92157	Non-Poaceae	False	False	False
+A0A1B6QMU4	Sorghum bicolor	Monocots	Pseudo	66	False	True	True	6	9.09091	Poaceae	False	True	True
+A0A1D6K4U4	Zea mays	Monocots	Pseudo	64	False	True	True	5	7.8125	Poaceae	False	True	True
+A0A1D6K4U8	Zea mays	Monocots	Active	89	True	True	True	5	5.61798	Poaceae	False	False	False
+A0A1E5UTT5	Dichanthelium oligosanthes	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A1E5WIK8	Dichanthelium oligosanthes	Monocots	Pseudo	62	False	True	True	5	8.06452	Poaceae	False	True	True
+A0A1E5WIL2	Dichanthelium oligosanthes	Monocots	Active	88	True	True	True	5	5.68182	Poaceae	False	False	False
+A0A1E5WIN4	Dichanthelium oligosanthes	Monocots	Active	106	False	True	True	4	3.77358	Poaceae	False	False	False
+A0A1E5WJD0	Dichanthelium oligosanthes	Monocots	Active	31	False	False		0	0	Poaceae	False	False	False
+A0A1J6IDC9	Nicotiana attenuata	Eudicots	Active	68	False	False		4	5.88235	Non-Poaceae	False	False	False
+A0A1J6IDS8	Nicotiana attenuata	Eudicots	Active	52	True	True	True	4	7.69231	Non-Poaceae	False	False	False
+A0A1J6JDU0	Nicotiana attenuata	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A1J6JRL8	Nicotiana attenuata	Eudicots	Active	107	False	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A1J7I0P3	Lupinus angustifolius	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A1Q3BU59	Cephalotus follicularis	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A1Q3BZT0	Cephalotus follicularis	Eudicots	Active	67	True	True	True	4	5.97015	Non-Poaceae	False	False	False
+A0A1R3G2N0	Corchorus olitorius	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A1R3HH96	Corchorus capsularis	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A1R3IWS3	Corchorus capsularis	Eudicots	Active	101	False	True	True	6	5.94059	Non-Poaceae	False	False	False
+A0A1R3IWS5	Corchorus capsularis	Eudicots	Active	105	False	True		5	4.7619	Non-Poaceae	False	False	False
+A0A1R3IWT7	Corchorus capsularis	Eudicots	Active	98	True	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A1R3JIX0	Corchorus capsularis	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A1R3KIE3	Corchorus olitorius	Eudicots	Active	98	True	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A1S2X9G1	Cicer arietinum	Eudicots	Active	123	False	True	True	5	4.06504	Non-Poaceae	False	False	False
+A0A1S2X9G2	Cicer arietinum	Eudicots	Active	96	False	False		4	4.16667	Non-Poaceae	False	False	False
+A0A1S2XBW4	Cicer arietinum	Eudicots	Pseudo	110	False	False		0	0	Non-Poaceae	False	False	False
+A0A1S2XNU6	Cicer arietinum	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A1S2YHB1	Cicer arietinum	Eudicots	Active	99	True	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0A1S2YI48	Cicer arietinum	Eudicots	Active	117	False	True		9	7.69231	Non-Poaceae	True	False	True
+A0A1S3AWN8	Cucumis melo	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A1S3BXB3	Cucumis melo	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0A1S3VCA6	Vigna radiata	Eudicots	Active	101	False	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A1S3VCR6	Vigna radiata	Eudicots	Active	122	False	False		10	8.19672	Non-Poaceae	True	True	True
+A0A1S3VI20	Vigna radiata	Eudicots	Active	161	False	True		9	5.59006	Non-Poaceae	True	True	True
+A0A1S3VLD4	Vigna radiata	Eudicots	Active	102	False	False		4	3.92157	Non-Poaceae	False	False	False
+A0A1S3VXZ9	Vigna radiata	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A1S3XHY4	Nicotiana tabacum	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0A1S4B358	Nicotiana tabacum	Eudicots	Active	107	False	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A1S4BAA4	Nicotiana tabacum	Eudicots	Active	52	True	True	True	4	7.69231	Non-Poaceae	False	False	False
+A0A1S4CJ33	Nicotiana tabacum	Eudicots	Active	90	True	True	True	5	5.55556	Non-Poaceae	False	False	False
+A0A1S4CLU4	Nicotiana tabacum	Eudicots	Active	95	False	True	True	5	5.26316	Non-Poaceae	False	True	True
+A0A1S4CLX5	Nicotiana tabacum	Eudicots	Active	97	False	True	True	6	6.18557	Non-Poaceae	False	True	True
+A0A1S4CMP0	Nicotiana tabacum	Eudicots	Active	89	False	False		4	4.49438	Non-Poaceae	False	True	True
+A0A1S4DST4	Nicotiana tabacum	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A1U7V7A1	Nicotiana sylvestris	Eudicots	Active	107	False	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A1U7W9C1	Nicotiana sylvestris	Eudicots	Active	90	True	True	True	5	5.55556	Non-Poaceae	False	False	False
+A0A1U7WYM0	Nicotiana sylvestris	Eudicots	Active	68	False	False		4	5.88235	Non-Poaceae	False	False	False
+A0A1U7XG69	Nicotiana sylvestris	Eudicots	Active	52	True	True	True	5	9.61538	Non-Poaceae	False	False	False
+A0A1U7XGN6	Nicotiana sylvestris	Eudicots	Active	95	False	True	True	5	5.26316	Non-Poaceae	False	True	True
+A0A1U7XKA6	Nicotiana sylvestris	Eudicots	Active	97	False	True	True	6	6.18557	Non-Poaceae	False	True	True
+A0A1U7XQ17	Nicotiana sylvestris	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A1U7XU80	Nicotiana sylvestris	Eudicots	Active	89	False	False		4	4.49438	Non-Poaceae	False	True	True
+A0A1U8AQC9	Nelumbo nucifera	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A1U8AX17	Nelumbo nucifera	Eudicots	Active	101	True	True	True	5	4.9505	Non-Poaceae	False	False	False
+A0A1U8B2J4	Nelumbo nucifera	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A1U8B536	Nelumbo nucifera	Eudicots	Active	54	False	False		3	5.55556	Non-Poaceae	False	False	False
+A0A1U8BD33	Nelumbo nucifera	Eudicots	Active	82	True	True	True	7	8.53659	Non-Poaceae	False	False	False
+A0A1U8BDV6	Nelumbo nucifera	Eudicots	Active	76	False	True		5	6.57895	Non-Poaceae	False	False	False
+A0A1U8E604	Capsicum annuum	Eudicots	Pseudo	165	False	False		2	1.21212	Non-Poaceae	False	False	False
+A0A1U8GW29	Capsicum annuum	Eudicots	Active	98	True	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A1U8HMB2	Gossypium hirsutum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A1U8IE80	Gossypium hirsutum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A1U8JNB9	Gossypium hirsutum	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A1U8JU01	Gossypium hirsutum	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A1U8KSG2	Gossypium hirsutum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A1U8LLZ4	Gossypium hirsutum	Eudicots	Active	99	False	True		5	5.05051	Non-Poaceae	False	False	False
+A0A1U8LM22	Gossypium hirsutum	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A1U8LPX5	Gossypium hirsutum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A1U8M8W9	Gossypium hirsutum	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A1U8NBZ4	Gossypium hirsutum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A1Y1IC29	Klebsormidium nitens	Green algae	Active	136	True	True	True	4	2.94118	Non-Poaceae	False	False	False
+A0A1Z5S9H4	Sorghum bicolor	Monocots	Active	86	False	False		2	2.32558	Poaceae	False	False	False
+A0A200QF95	Macleaya cordata	Eudicots	Active	106	True	True	True	4	3.77358	Non-Poaceae	False	False	False
+A0A200QQM4	Macleaya cordata	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A218VTB9	Punica granatum	Eudicots	Active	123	False	False		4	3.25203	Non-Poaceae	False	True	True
+A0A251RZB5	Helianthus annuus	Eudicots	Active	102	False	False		4	3.92157	Non-Poaceae	False	False	False
+A0A251S0X9	Helianthus annuus	Eudicots	Active	86	True	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0A251SX19	Helianthus annuus	Eudicots	Active	79	False	False		4	5.06329	Non-Poaceae	True	False	True
+A0A251TAF3	Helianthus annuus	Eudicots	Active	71	False	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0A251TBI6	Helianthus annuus	Eudicots	Active	72	False	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A251TVC1	Helianthus annuus	Eudicots	Active	60	True	True	True	4	6.66667	Non-Poaceae	False	False	False
+A0A251TVU7	Helianthus annuus	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A251V6G9	Helianthus annuus	Eudicots	Active	80	False	False		4	5	Non-Poaceae	False	False	False
+A0A251VNJ6	Helianthus annuus	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A2C9VI11	Manihot esculenta	Eudicots	Active	60	False	False		0	0	Non-Poaceae	False	False	False
+A0A2C9VQG5	Manihot esculenta	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0A2C9WPM7	Manihot esculenta	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A2G2VAK5	Capsicum baccatum	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0A2G2VAL9	Capsicum baccatum	Eudicots	Pseudo	166	False	False		1	0.60241	Non-Poaceae	False	False	False
+A0A2G2VAM1	Capsicum baccatum	Eudicots	Pseudo	135	False	False		5	3.7037	Non-Poaceae	False	True	True
+A0A2G2VAS1	Capsicum baccatum	Eudicots	Active	77	False	True	True	5	6.49351	Non-Poaceae	False	True	True
+A0A2G2VAU6	Capsicum baccatum	Eudicots	Active	96	True	True	True	5	5.20833	Non-Poaceae	False	True	True
+A0A2G2WTJ6	Capsicum baccatum	Eudicots	Active	75	True	True	True	5	6.66667	Non-Poaceae	True	False	True
+A0A2G2X617	Capsicum baccatum	Eudicots	Active	98	True	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A2G2XT40	Capsicum baccatum	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A2G2Y325	Capsicum annuum	Eudicots	Pseudo	88	False	False		5	5.68182	Non-Poaceae	False	True	True
+A0A2G2Y336	Capsicum annuum	Eudicots	Active	96	True	True	True	5	5.20833	Non-Poaceae	False	True	True
+A0A2G2Y375	Capsicum annuum	Eudicots	Active	65	False	False		3	4.61538	Non-Poaceae	False	False	False
+A0A2G2ZJH4	Capsicum annuum	Eudicots	Active	74	True	True	True	5	6.75676	Non-Poaceae	True	False	True
+A0A2G3AM36	Capsicum annuum	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A2G5CMJ1	Aquilegia coerulea	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A2G5DIX1	Aquilegia coerulea	Eudicots	Active	110	True	True	True	4	3.63636	Non-Poaceae	False	False	False
+A0A2G9G2B7	Handroanthus impetiginosus	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A2G9GE51	Handroanthus impetiginosus	Eudicots	Active	41	False	False		0	0	Non-Poaceae	False	False	False
+A0A2G9GEC2	Handroanthus impetiginosus	Eudicots	Active	104	False	True		6	5.76923	Non-Poaceae	False	False	False
+A0A2G9GUB1	Handroanthus impetiginosus	Eudicots	Active	105	False	True		7	6.66667	Non-Poaceae	False	False	False
+A0A2G9H0D4	Handroanthus impetiginosus	Eudicots	Active	35	False	False		1	2.85714	Non-Poaceae	False	False	False
+A0A2G9HMK1	Handroanthus impetiginosus	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0A2G9HVA5	Handroanthus impetiginosus	Eudicots	Active	92	False	True	True	6	6.52174	Non-Poaceae	True	False	True
+A0A2G9HVA7	Handroanthus impetiginosus	Eudicots	Pseudo	81	False	True	True	5	6.17284	Non-Poaceae	False	False	False
+A0A2G9HVA8	Handroanthus impetiginosus	Eudicots	Active	63	False	False		0	0	Non-Poaceae	False	False	False
+A0A2H5Q7K8	Citrus unshiu	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A2H5QSI3	Citrus unshiu	Eudicots	Active	44	False	False		2	4.54545	Non-Poaceae	False	False	False
+A0A2I0ACN5	Apostasia shenzhenica	Monocots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0A2I0L3J5	Punica granatum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A2I0WZV5	Dendrobium catenatum	Monocots	Active	106	False	True		5	4.71698	Non-Poaceae	False	False	False
+A0A2I0X0Y0	Dendrobium catenatum	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A2I4EIG8	Juglans regia	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A2I4EMA6	Juglans regia	Eudicots	Active	110	False	True		4	3.63636	Non-Poaceae	False	False	False
+A0A2I4EMB0	Juglans regia	Eudicots	Active	101	False	True		4	3.9604	Non-Poaceae	False	False	False
+A0A2I4EMB1	Juglans regia	Eudicots	Active	87	False	False		1	1.14943	Non-Poaceae	False	False	False
+A0A2I4EMB2	Juglans regia	Eudicots	Active	80	False	False		1	1.25	Non-Poaceae	False	False	False
+A0A2I4EMB4	Juglans regia	Eudicots	Active	86	False	True		4	4.65116	Non-Poaceae	False	False	False
+A0A2I4FYZ4	Juglans regia	Eudicots	Active	115	False	True		5	4.34783	Non-Poaceae	False	False	False
+A0A2I4HAA6	Juglans regia	Eudicots	Active	111	False	True		4	3.6036	Non-Poaceae	False	False	False
+A0A2K1IGD5	Physcomitrium patens	Bryophytes	Active	239	False	True	True	6	2.51046	Non-Poaceae	False	False	False
+A0A2K1J4E1	Physcomitrium patens	Bryophytes	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0A2K1X3J7	Populus trichocarpa	Eudicots	Active	96	False	True	True	6	6.25	Non-Poaceae	False	False	False
+A0A2K1X3K5	Populus trichocarpa	Eudicots	Active	130	False	True	True	8	6.15385	Non-Poaceae	True	True	True
+A0A2K1YC72	Populus trichocarpa	Eudicots	Active	154	True	True	True	6	3.8961	Non-Poaceae	True	False	True
+A0A2K2D0W7	Brachypodium distachyon	Monocots	Active	119	True	True	True	5	4.20168	Poaceae	False	False	False
+A0A2K3D3W9	Chlamydomonas reinhardtii	Green algae	Active	224	False	False		0	0	Non-Poaceae	False	False	False
+A0A2P5C4G1	Parasponia andersonii	Eudicots	Active	101	False	False		7	6.93069	Non-Poaceae	False	True	True
+A0A2P5C4H4	Parasponia andersonii	Eudicots	Active	117	True	True	True	5	4.2735	Non-Poaceae	False	False	False
+A0A2P5CD02	Parasponia andersonii	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A2P5DCU9	Parasponia andersonii	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A2P5E8N3	Trema orientale	Eudicots	Active	117	True	True	True	5	4.2735	Non-Poaceae	False	False	False
+A0A2P5E8N9	Trema orientale	Eudicots	Active	102	False	False		6	5.88235	Non-Poaceae	False	True	True
+A0A2P5F3U1	Trema orientale	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A2P5FPQ2	Trema orientale	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A2P5XUK0	Gossypium barbadense	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A2P6PR12	Rosa chinensis	Eudicots	Active	109	False	False		6	5.50459	Non-Poaceae	False	True	True
+A0A2P6PR15	Rosa chinensis	Eudicots	Active	108	False	False		6	5.55556	Non-Poaceae	False	True	True
+A0A2P6Q4W8	Rosa chinensis	Eudicots	Active	85	True	True	True	7	8.23529	Non-Poaceae	True	False	True
+A0A2P6SEI4	Rosa chinensis	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0A2P6SEJ9	Rosa chinensis	Eudicots	Pseudo	92	False	False		5	5.43478	Non-Poaceae	True	True	True
+A0A2P6SEM2	Rosa chinensis	Eudicots	Active	90	False	False		5	5.55556	Non-Poaceae	True	True	True
+A0A2P6SEN6	Rosa chinensis	Eudicots	Pseudo	115	False	False		6	5.21739	Non-Poaceae	True	True	True
+A0A2P6SM10	Rosa chinensis	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0A2P6TG10	Chlorella sorokiniana	Green algae	Active	687	False	False		20	2.91121	Non-Poaceae	True	False	True
+A0A2P6TGU1	Chlorella sorokiniana	Green algae	Active	220	False	False		2	0.909091	Non-Poaceae	False	False	False
+A0A2P6VI06	Micractinium conductrix	Green algae	Active	378	False	True		17	4.49735	Non-Poaceae	False	False	False
+A0A2R6QPL2	Actinidia chinensis	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A2R6R1W0	Actinidia chinensis	Eudicots	Active	80	False	True		5	6.25	Non-Poaceae	False	False	False
+A0A2R6RC92	Actinidia chinensis	Eudicots	Active	180	True	True	True	7	3.88889	Non-Poaceae	True	False	True
+A0A2R6RGS3	Actinidia chinensis	Eudicots	Active	85	False	False		5	5.88235	Non-Poaceae	False	True	True
+A0A2R6RR02	Actinidia chinensis	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A2R6RWK0	Actinidia chinensis	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A2R6WX59	Marchantia polymorpha	Bryophytes	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A2T7C9P3	Panicum hallii	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A2T7CBX1	Panicum hallii	Monocots	Active	93	True	True	True	6	6.45161	Poaceae	False	False	False
+A0A2T7CBY2	Panicum hallii	Monocots	Active	90	False	True	True	5	5.55556	Poaceae	False	False	False
+A0A2T7CBY6	Panicum hallii	Monocots	Pseudo	67	False	True	True	8	11.9403	Poaceae	True	False	True
+A0A2T7CBY8	Panicum hallii	Monocots	Active	112	False	True	True	5	4.46429	Poaceae	False	False	False
+A0A2U1KBZ4	Artemisia annua	Eudicots	Active	122	True	True	True	4	3.27869	Non-Poaceae	False	False	False
+A0A2U1LVH8	Artemisia annua	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A2U1LVI2	Artemisia annua	Eudicots	Active	31	False	False		0	0	Non-Poaceae	False	False	False
+A0A2U1MYY4	Artemisia annua	Eudicots	Active	32	False	False		1	3.125	Non-Poaceae	False	False	False
+A0A2U1NH20	Artemisia annua	Eudicots	Active	74	False	True		4	5.40541	Non-Poaceae	False	False	False
+A0A2U1P7F7	Artemisia annua	Eudicots	Active	89	False	True		4	4.49438	Non-Poaceae	False	False	False
+A0A2U1PKI7	Artemisia annua	Eudicots	Active	33	False	False		0	0	Non-Poaceae	False	False	False
+A0A2V0PFG6	Raphidocelis subcapitata	Green algae	Active	93	False	False		0	0	Non-Poaceae	False	False	False
+A0A2Z6LYA2	Trifolium subterraneum	Eudicots	Active	86	False	False		4	4.65116	Non-Poaceae	False	False	False
+A0A2Z6MRQ7	Trifolium subterraneum	Eudicots	Active	45	False	False		0	0	Non-Poaceae	False	False	False
+A0A2Z6PHA6	Trifolium subterraneum	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A2Z7B9I9	Dorcoceras hygrometricum	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A2Z7BRT1	Dorcoceras hygrometricum	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A2Z7D5T0	Dorcoceras hygrometricum	Eudicots	Active	48	False	False		2	4.16667	Non-Poaceae	False	False	False
+A0A2Z7DD78	Dorcoceras hygrometricum	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A314KYQ9	Nicotiana attenuata	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A314LCB2	Nicotiana attenuata	Eudicots	Active	89	False	False		4	4.49438	Non-Poaceae	False	True	True
+A0A314LEY0	Nicotiana attenuata	Eudicots	Active	93	False	True	True	6	6.45161	Non-Poaceae	False	True	True
+A0A314UAT4	Prunus yedoensis	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A314UPI8	Prunus yedoensis	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A314URS5	Prunus yedoensis	Eudicots	Active	85	False	False		5	5.88235	Non-Poaceae	True	False	True
+A0A328D1F7	Cuscuta australis	Eudicots	Active	75	False	True		4	5.33333	Non-Poaceae	False	False	False
+A0A328DTJ4	Cuscuta australis	Eudicots	Active	77	True	True	True	5	6.49351	Non-Poaceae	False	False	False
+A0A328DUT4	Cuscuta australis	Eudicots	Active	86	False	True		4	4.65116	Non-Poaceae	False	False	False
+A0A328E4I5	Cuscuta australis	Eudicots	Active	61	True	True	True	4	6.55738	Non-Poaceae	False	False	False
+A0A383V5B5	Tetradesmus obliquus	Green algae	Active	155	False	False		0	0	Non-Poaceae	False	False	False
+A0A383W573	Tetradesmus obliquus	Green algae	Active	107	False	False		0	0	Non-Poaceae	False	False	False
+A0A388K3K4	Chara braunii	Green algae	Active	140	True	True	True	4	2.85714	Non-Poaceae	False	False	False
+A0A3B5Y197	Triticum aestivum	Monocots	Active	69	True	True	True	5	7.24638	Poaceae	False	False	False
+A0A3B5Y7A2	Triticum aestivum	Monocots	Active	99	True	True	True	4	4.0404	Poaceae	False	False	False
+A0A3B5YXK4	Triticum aestivum	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+A0A3B5Z6I9	Triticum aestivum	Monocots	Active	100	True	True	True	4	4	Poaceae	False	False	False
+A0A3B5ZV33	Triticum aestivum	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+A0A3B6A264	Triticum aestivum	Monocots	Active	99	True	True	True	4	4.0404	Poaceae	False	False	False
+A0A3B6EFW0	Triticum aestivum	Monocots	Active	78	False	True		4	5.12821	Poaceae	False	False	False
+A0A3B6ENI2	Triticum aestivum	Monocots	Pseudo	81	False	True	True	5	6.17284	Poaceae	False	True	True
+A0A3B6GRZ7	Triticum aestivum	Monocots	Active	81	False	True		4	4.93827	Poaceae	False	False	False
+A0A3B6HYW5	Triticum aestivum	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A3B6IM95	Triticum aestivum	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A3B6JF60	Triticum aestivum	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A3B6JQ28	Triticum aestivum	Monocots	Pseudo	64	False	True	True	7	10.9375	Poaceae	True	False	True
+A0A3B6MNT5	Triticum aestivum	Monocots	Active	66	True	True	True	4	6.06061	Poaceae	False	False	False
+A0A3L6S614	Panicum miliaceum	Monocots	Active	94	True	True	True	5	5.31915	Poaceae	False	False	False
+A0A3L6S6U2	Panicum miliaceum	Monocots	Active	78	False	True	True	4	5.12821	Poaceae	False	False	False
+A0A3L6S9J4	Panicum miliaceum	Monocots	Pseudo	67	False	True	True	8	11.9403	Poaceae	True	False	True
+A0A3L6THS1	Panicum miliaceum	Monocots	Active	75	False	True	True	4	5.33333	Poaceae	False	False	False
+A0A3L6TRG6	Panicum miliaceum	Monocots	Active	70	False	False		0	0	Poaceae	False	False	False
+A0A3N7FUA2	Populus trichocarpa	Eudicots	Active	83	True	True	True	5	6.0241	Non-Poaceae	True	False	True
+A0A3N7HT51	Populus trichocarpa	Eudicots	Active	103	False	True	True	5	4.85437	Non-Poaceae	False	False	False
+A0A3Q7EJD0	Solanum lycopersicum	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A3Q7ER59	Solanum lycopersicum	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0A3Q7GBA2	Solanum lycopersicum	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A3Q7GNR8	Solanum lycopersicum	Eudicots	Active	76	True	True	True	5	6.57895	Non-Poaceae	True	False	True
+A0A3S3MBM8	Cinnamomum micranthum	Basal angiosperms	Active	68	True	True	True	4	5.88235	Non-Poaceae	False	False	False
+A0A3S3NFR9	Cinnamomum micranthum	Basal angiosperms	Active	81	False	True		5	6.17284	Non-Poaceae	False	False	False
+A0A3S3PAN3	Cinnamomum micranthum	Basal angiosperms	Active	61	True	True	True	4	6.55738	Non-Poaceae	False	False	False
+A0A443P9G2	Cinnamomum micranthum	Basal angiosperms	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A444WZ20	Arachis hypogaea	Eudicots	Active	73	False	True		4	5.47945	Non-Poaceae	False	False	False
+A0A445BAK2	Arachis hypogaea	Eudicots	Active	76	False	True		6	7.89474	Non-Poaceae	False	False	False
+A0A445BAL6	Arachis hypogaea	Eudicots	Active	126	False	True		4	3.1746	Non-Poaceae	False	False	False
+A0A445CUR1	Arachis hypogaea	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A445DMT2	Arachis hypogaea	Eudicots	Active	137	False	True		10	7.29927	Non-Poaceae	False	False	False
+A0A445E792	Arachis hypogaea	Eudicots	Active	108	False	True	True	5	4.62963	Non-Poaceae	False	False	False
+A0A445GPE3	Glycine soja	Eudicots	Active	163	False	False		5	3.06748	Non-Poaceae	False	False	False
+A0A445GPP6	Glycine soja	Eudicots	Active	116	False	True		6	5.17241	Non-Poaceae	False	False	False
+A0A445HBB9	Glycine soja	Eudicots	Active	105	False	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0A445JG61	Glycine soja	Eudicots	Active	90	False	False		4	4.44444	Non-Poaceae	False	False	False
+A0A445JNU1	Glycine soja	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A445M0U9	Glycine soja	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0A452YVA8	Aegilops tauschii	Monocots	Active	126	True	True	True	6	4.7619	Poaceae	False	False	False
+A0A453A3E6	Aegilops tauschii	Monocots	Active	99	True	True	True	4	4.0404	Poaceae	False	False	False
+A0A453GDD3	Aegilops tauschii	Monocots	Pseudo	80	False	True	True	5	6.25	Poaceae	False	True	True
+A0A453HCR8	Aegilops tauschii	Monocots	Active	87	True	True	True	4	4.5977	Poaceae	False	False	False
+A0A453JBW4	Aegilops tauschii	Monocots	Pseudo	68	False	True	True	7	10.2941	Poaceae	True	False	True
+A0A453JZT0	Aegilops tauschii	Monocots	Active	66	True	True	True	4	6.06061	Poaceae	False	False	False
+A0A484KRT1	Cuscuta campestris	Eudicots	Active	87	False	True		4	4.5977	Non-Poaceae	False	False	False
+A0A484L992	Cuscuta campestris	Eudicots	Active	61	True	True	True	4	6.55738	Non-Poaceae	False	False	False
+A0A484LMC3	Cuscuta campestris	Eudicots	Active	62	True	True	True	4	6.45161	Non-Poaceae	False	False	False
+A0A484MB04	Cuscuta campestris	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A484ML92	Cuscuta campestris	Eudicots	Active	75	False	True		4	5.33333	Non-Poaceae	False	False	False
+A0A498IXS7	Malus domestica	Eudicots	Active	165	False	True	True	6	3.63636	Non-Poaceae	False	False	False
+A0A498J0N0	Malus domestica	Eudicots	Active	103	True	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0A498JCS6	Malus domestica	Eudicots	Active	80	True	True	True	6	7.5	Non-Poaceae	True	True	True
+A0A498JWR6	Malus domestica	Eudicots	Active	1003	False	False		24	2.39282	Non-Poaceae	False	True	True
+A0A498K215	Malus domestica	Eudicots	Active	140	False	True	True	4	2.85714	Non-Poaceae	False	False	False
+A0A498K3Q8	Malus domestica	Eudicots	Active	80	False	False		4	5	Non-Poaceae	False	True	True
+A0A498KH53	Malus domestica	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A498KSL2	Malus domestica	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A4D6L6L1	Vigna unguiculata	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0A4P1QPI5	Lupinus angustifolius	Eudicots	Active	86	False	False		6	6.97674	Non-Poaceae	False	False	False
+A0A4P1RLM8	Lupinus angustifolius	Eudicots	Active	113	False	True		5	4.42478	Non-Poaceae	False	False	False
+A0A4P1RLY9	Lupinus angustifolius	Eudicots	Pseudo	105	False	False		2	1.90476	Non-Poaceae	False	False	False
+A0A4P1RM29	Lupinus angustifolius	Eudicots	Pseudo	107	False	False		1	0.934579	Non-Poaceae	False	False	False
+A0A4S4E215	Camellia sinensis	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0A4S4EFY8	Camellia sinensis	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A4S4EUT7	Camellia sinensis	Eudicots	Pseudo	118	False	False		8	6.77966	Non-Poaceae	True	True	True
+A0A4S8IE43	Musa balbisiana	Monocots	Active	24	False	False		0	0	Non-Poaceae	False	False	False
+A0A4S8JMH3	Musa balbisiana	Monocots	Active	159	False	True	True	7	4.40252	Non-Poaceae	True	False	True
+A0A4S8JQJ8	Musa balbisiana	Monocots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A4S8JQM7	Musa balbisiana	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A4U6T011	Setaria viridis	Monocots	Active	63	True	True	True	4	6.34921	Poaceae	False	False	False
+A0A4U6T2J6	Setaria viridis	Monocots	Active	81	False	True	True	5	6.17284	Poaceae	False	False	False
+A0A4U6T509	Setaria viridis	Monocots	Pseudo	73	False	True	True	5	6.84932	Poaceae	False	True	True
+A0A4U6T526	Setaria viridis	Monocots	Active	88	True	True	True	5	5.68182	Poaceae	False	False	False
+A0A4U6T538	Setaria viridis	Monocots	Pseudo	69	False	True	True	7	10.1449	Poaceae	True	False	True
+A0A4U6T6R0	Setaria viridis	Monocots	Active	109	False	True	True	4	3.66972	Poaceae	False	False	False
+A0A4V3WQL1	Camellia sinensis	Eudicots	Active	50	False	False		0	0	Non-Poaceae	False	False	False
+A0A4V4H2J3	Musa balbisiana	Monocots	Active	115	True	True	True	5	4.34783	Non-Poaceae	False	False	False
+A0A4Y7KAA5	Papaver somniferum	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A540KV16	Malus baccata	Eudicots	Active	103	True	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0A540KVC1	Malus baccata	Eudicots	Active	103	False	True	True	5	4.85437	Non-Poaceae	False	False	False
+A0A540MBW3	Malus baccata	Eudicots	Active	71	False	True		5	7.04225	Non-Poaceae	False	False	False
+A0A540MBW8	Malus baccata	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A540MHI0	Malus baccata	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A540MIG1	Malus baccata	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A540NG55	Malus baccata	Eudicots	Active	122	False	False		7	5.7377	Non-Poaceae	False	True	True
+A0A540NG65	Malus baccata	Eudicots	Active	121	False	False		7	5.78512	Non-Poaceae	False	True	True
+A0A565AJL5	Arabis nemorensis	Eudicots	Active	207	True	True		10	5.2356	Non-Poaceae	False	False	False
+A0A565C6R3	Arabis nemorensis	Eudicots	Active	64	True	True	True	4	6.25	Non-Poaceae	False	False	False
+A0A565CW90	Arabis nemorensis	Eudicots	Active	91	False	False		4	5.33333	Non-Poaceae	False	True	True
+A0A5A7PBS0	Striga asiatica	Eudicots	Active	66	False	True		5	7.57576	Non-Poaceae	False	False	False
+A0A5A7QVW8	Striga asiatica	Eudicots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A5B6VFR7	Gossypium australe	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A5B6VK84	Gossypium australe	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A5B6WMY3	Gossypium australe	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A5B6WNZ2	Gossypium australe	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A5B6X406	Gossypium australe	Eudicots	Active	106	False	True		6	5.66038	Non-Poaceae	False	False	False
+A0A5B8MEG7	Chloropicon primus	Green algae	Active	49	False	False		1	2.04082	Non-Poaceae	False	False	False
+A0A5C7HAD9	Acer yangbiense	Eudicots	Active	170	False	False		2	1.17647	Non-Poaceae	False	True	True
+A0A5C7HAX5	Acer yangbiense	Eudicots	Active	61	False	False		1	1.63934	Non-Poaceae	False	False	False
+A0A5C7HBN2	Acer yangbiense	Eudicots	Active	141	True	True	True	4	2.83688	Non-Poaceae	False	False	False
+A0A5C7HZW8	Acer yangbiense	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0A5D2BLP0	Gossypium darwinii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A5D2DG94	Gossypium darwinii	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A5D2DI38	Gossypium darwinii	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A5D2DJC4	Gossypium darwinii	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	False	False
+A0A5D2DX69	Gossypium darwinii	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A5D2EC58	Gossypium darwinii	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A5D2H8V1	Gossypium darwinii	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A5D2HUN3	Gossypium tomentosum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A5D2JVG3	Gossypium tomentosum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A5D2M1I4	Gossypium tomentosum	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A5D2M3Z7	Gossypium tomentosum	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A5D2N0T5	Gossypium tomentosum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A5D2RB23	Gossypium tomentosum	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A5D2RLL0	Gossypium tomentosum	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A5D2RYW0	Gossypium mustelinum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A5D2SIF0	Gossypium mustelinum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A5D2TZ21	Gossypium mustelinum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A5D2VZM2	Gossypium mustelinum	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A5D2VZW6	Gossypium mustelinum	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A5D2W222	Gossypium mustelinum	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	False	False
+A0A5D3AAB8	Gossypium mustelinum	Eudicots	Active	86	False	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0A5E4E515	Prunus dulcis	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A5E4E599	Prunus dulcis	Eudicots	Active	68	False	False		5	7.35294	Non-Poaceae	True	False	True
+A0A5E4GDV8	Prunus dulcis	Eudicots	Active	118	False	True	True	7	5.9322	Non-Poaceae	False	False	False
+A0A5E4GFA5	Prunus dulcis	Eudicots	Active	101	False	False		5	4.9505	Non-Poaceae	False	False	False
+A0A5J4ZB53	Nyssa sinensis	Eudicots	Active	87	False	False		0	0	Non-Poaceae	False	False	False
+A0A5J4ZSQ2	Nyssa sinensis	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A5J5AWQ3	Nyssa sinensis	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A5J5B1I4	Nyssa sinensis	Eudicots	Active	76	False	False		2	2.63158	Non-Poaceae	False	False	False
+A0A5J5B2J4	Nyssa sinensis	Eudicots	Active	82	False	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0A5J5B3R9	Nyssa sinensis	Eudicots	Active	60	False	False		2	3.33333	Non-Poaceae	False	False	False
+A0A5J5B968	Nyssa sinensis	Eudicots	Active	64	True	True	True	4	6.25	Non-Poaceae	False	False	False
+A0A5J5BCV7	Nyssa sinensis	Eudicots	Active	99	True	True	True	5	5.05051	Non-Poaceae	False	False	False
+A0A5J5BR19	Nyssa sinensis	Eudicots	Active	85	False	True		4	4.70588	Non-Poaceae	False	False	False
+A0A5J5BSD6	Nyssa sinensis	Eudicots	Active	70	False	False		2	2.85714	Non-Poaceae	False	False	False
+A0A5J5QF10	Gossypium barbadense	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A5J5SII8	Gossypium barbadense	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A5J5SIT6	Gossypium barbadense	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	False	False
+A0A5J5SL53	Gossypium barbadense	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0A5J5SM94	Gossypium barbadense	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A5J5TD09	Gossypium barbadense	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A5J5WHI9	Gossypium barbadense	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A5J9V694	Eragrostis curvula	Monocots	Active	62	True	True	True	5	8.06452	Poaceae	False	False	False
+A0A5N5JAD5	Salix brachista	Eudicots	Active	94	False	True	True	4	4.25532	Non-Poaceae	False	False	False
+A0A5N5JC82	Salix brachista	Eudicots	Active	62	False	False		1	1.6129	Non-Poaceae	False	False	False
+A0A5N5JDZ4	Salix brachista	Eudicots	Active	96	False	True	True	7	7.29167	Non-Poaceae	True	True	True
+A0A5N5JFG7	Salix brachista	Eudicots	Active	63	False	False		1	1.5873	Non-Poaceae	False	False	False
+A0A5N5JFH6	Salix brachista	Eudicots	Active	148	True	True	True	5	3.37838	Non-Poaceae	False	False	False
+A0A5N5JFK9	Salix brachista	Eudicots	Active	30	False	False		0	0	Non-Poaceae	False	False	False
+A0A5N5KPA7	Salix brachista	Eudicots	Active	85	False	True	True	5	5.88235	Non-Poaceae	True	False	True
+A0A5N5KPF0	Salix brachista	Eudicots	Active	88	True	True	True	5	5.68182	Non-Poaceae	True	False	True
+A0A5N6LE76	Mikania micrantha	Eudicots	Active	79	False	False		3	3.79747	Non-Poaceae	True	False	True
+A0A5N6LLF2	Mikania micrantha	Eudicots	Active	120	False	True	True	4	3.33333	Non-Poaceae	False	False	False
+A0A5N6M0C7	Mikania micrantha	Eudicots	Active	88	False	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0A5N6NDE2	Mikania micrantha	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A5N6NQU4	Mikania micrantha	Eudicots	Active	126	False	False		2	1.5873	Non-Poaceae	False	False	False
+A0A5N6P186	Mikania micrantha	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A5N6QSB7	Carpinus fangiana	Eudicots	Active	65	False	False		2	3.07692	Non-Poaceae	False	False	False
+A0A5N6R9V7	Carpinus fangiana	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A5P1FDY2	Asparagus officinalis	Monocots	Active	66	False	False		3	4.54545	Non-Poaceae	False	False	False
+A0A660KQ12	Carpinus fangiana	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A6A1UUU9	Morella rubra	Eudicots	Active	87	True	True	True	4	4.5977	Non-Poaceae	False	False	False
+A0A6A1V4P0	Morella rubra	Eudicots	Active	97	False	True		6	6.18557	Non-Poaceae	False	False	False
+A0A6A2WQ28	Hibiscus syriacus	Eudicots	Active	71	False	False		3	4.22535	Non-Poaceae	False	False	False
+A0A6A2XM72	Hibiscus syriacus	Eudicots	Active	93	True	True	True	4	4.30108	Non-Poaceae	False	False	False
+A0A6A2XMT2	Hibiscus syriacus	Eudicots	Active	86	False	True		4	4.65116	Non-Poaceae	False	False	False
+A0A6A2XZU5	Hibiscus syriacus	Eudicots	Active	95	False	True	True	4	4.21053	Non-Poaceae	False	False	False
+A0A6A2Y7X8	Hibiscus syriacus	Eudicots	Active	97	False	True	True	7	7.21649	Non-Poaceae	False	False	False
+A0A6A2Y8W0	Hibiscus syriacus	Eudicots	Active	103	False	True	True	5	4.85437	Non-Poaceae	False	False	False
+A0A6A2YBB8	Hibiscus syriacus	Eudicots	Active	94	False	False		6	6.38298	Non-Poaceae	False	False	False
+A0A6A2YQI7	Hibiscus syriacus	Eudicots	Active	89	False	False		4	4.49438	Non-Poaceae	False	False	False
+A0A6A2ZKC5	Hibiscus syriacus	Eudicots	Active	92	False	False		5	5.43478	Non-Poaceae	False	True	True
+A0A6A3A175	Hibiscus syriacus	Eudicots	Active	85	False	False		3	3.52941	Non-Poaceae	False	True	True
+A0A6A3BYM9	Hibiscus syriacus	Eudicots	Active	92	False	True	True	5	5.43478	Non-Poaceae	True	False	True
+A0A6A3CFW0	Hibiscus syriacus	Eudicots	Active	85	True	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0A6A4NIA3	Lupinus albus	Eudicots	Active	77	False	False		6	7.79221	Non-Poaceae	False	False	False
+A0A6A4PEA2	Lupinus albus	Eudicots	Pseudo	99	False	False		1	1.0101	Non-Poaceae	False	False	False
+A0A6A4PEY9	Lupinus albus	Eudicots	Active	113	False	True		5	4.42478	Non-Poaceae	False	False	False
+A0A6A4QWV0	Lupinus albus	Eudicots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0A6A4R841	Lupinus albus	Eudicots	Active	57	True	True	True	4	7.01754	Non-Poaceae	False	False	False
+A0A6A5MWY2	Lupinus albus	Eudicots	Active	111	False	False		8	7.20721	Non-Poaceae	True	True	True
+A0A6A6L1L9	Hevea brasiliensis	Eudicots	Pseudo	117	False	False		6	5.12821	Non-Poaceae	False	False	False
+A0A6A6L339	Hevea brasiliensis	Eudicots	Active	119	False	True		6	5.04202	Non-Poaceae	False	False	False
+A0A6D2HXY3	Microthlaspi erraticum	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A6D2J765	Microthlaspi erraticum	Eudicots	Active	89	False	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A6D2JDD6	Microthlaspi erraticum	Eudicots	Active	157	True	True	True	4	2.54777	Non-Poaceae	False	False	False
+A0A6G1CI04	Oryza meyeriana	Monocots	Active	101	False	False		5	4.9505	Poaceae	False	False	False
+A0A6G1DHI2	Oryza meyeriana	Monocots	Pseudo	69	False	True	True	5	7.24638	Poaceae	False	True	True
+A0A6G1EZV6	Oryza meyeriana	Monocots	Active	61	True	True	True	5	8.19672	Poaceae	False	False	False
+A0A6I9QZ12	Elaeis guineensis	Monocots	Active	96	True	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0A6I9RXM1	Elaeis guineensis var. tenera	Monocots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A6I9SCJ1	Elaeis guineensis var. tenera	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A6I9T021	Sesamum indicum	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A6I9TP45	Sesamum indicum	Eudicots	Active	106	False	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0A6I9TQB8	Sesamum indicum	Eudicots	Active	84	False	True		4	4.7619	Non-Poaceae	False	False	False
+A0A6I9TSP8	Sesamum indicum	Eudicots	Active	102	False	True		4	3.92157	Non-Poaceae	False	False	False
+A0A6I9TVX7	Sesamum indicum	Eudicots	Active	74	False	True		4	5.40541	Non-Poaceae	False	False	False
+A0A6I9TWD0	Sesamum indicum	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A6I9TYZ1	Sesamum indicum	Eudicots	Active	77	False	False		2	2.5974	Non-Poaceae	False	False	False
+A0A6I9U223	Sesamum indicum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A6J0LI52	Raphanus sativus	Eudicots	Active	117	False	False		4	3.4188	Non-Poaceae	False	True	True
+A0A6J0MIP6	Raphanus sativus	Eudicots	Active	145	True	True	True	4	2.75862	Non-Poaceae	False	False	False
+A0A6J0P039	Raphanus sativus	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A6J0ZZX6	Herrania umbratica	Eudicots	Active	87	False	True		4	4.5977	Non-Poaceae	False	False	False
+A0A6J1A252	Herrania umbratica	Eudicots	Active	89	True	True		4	4.54545	Non-Poaceae	False	False	False
+A0A6J1ABP4	Herrania umbratica	Eudicots	Active	99	False	True	True	6	6.06061	Non-Poaceae	False	False	False
+A0A6J1AJW0	Herrania umbratica	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A6J1AR04	Herrania umbratica	Eudicots	Active	96	True	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0A6J1CKM7	Momordica charantia	Eudicots	Active	76	False	False		4	5.26316	Non-Poaceae	False	True	True
+A0A6J1CZT6	Momordica charantia	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A6J1E3I8	Cucurbita moschata	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A6J1EFN1	Cucurbita moschata	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A6J1EME3	Cucurbita moschata	Eudicots	Active	76	False	False		5	6.57895	Non-Poaceae	True	True	True
+A0A6J1FS44	Cucurbita moschata	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A6J1HLA2	Cucurbita moschata	Eudicots	Active	62	False	False		2	3.22581	Non-Poaceae	True	False	True
+A0A6J1HUB0	Cucurbita maxima	Eudicots	Active	62	False	False		2	3.22581	Non-Poaceae	True	False	True
+A0A6J1IH65	Cucurbita maxima	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A6J1IZ01	Cucurbita maxima	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A6J1JBU6	Cucurbita maxima	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A6J1JNG9	Cucurbita maxima	Eudicots	Active	77	False	False		6	7.79221	Non-Poaceae	True	True	True
+A0A6J5WIJ7	Prunus armeniaca	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A6J5Y1T5	Prunus armeniaca	Eudicots	Active	119	False	True	True	6	5.04202	Non-Poaceae	False	False	False
+A0A6J5Y2I2	Prunus armeniaca	Eudicots	Active	74	False	False		3	4.05405	Non-Poaceae	False	False	False
+A0A6P3ZHP2	Ziziphus jujuba	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0A6P4AWE6	Ziziphus jujuba	Eudicots	Active	103	True	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0A6P4BUU7	Arachis duranensis	Eudicots	Active	76	False	True		6	7.89474	Non-Poaceae	False	False	False
+A0A6P4C4V3	Arachis duranensis	Eudicots	Pseudo	91	False	False		5	5.49451	Non-Poaceae	True	True	True
+A0A6P4C8R1	Arachis duranensis	Eudicots	Active	73	False	True		4	5.47945	Non-Poaceae	False	False	False
+A0A6P4CVH6	Arachis duranensis	Eudicots	Active	137	False	True		10	7.29927	Non-Poaceae	False	False	False
+A0A6P4DPB3	Arachis duranensis	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A6P5EIX6	Ananas comosus	Monocots	Active	85	False	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0A6P5EW30	Ananas comosus	Monocots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A6P5H722	Ananas comosus	Monocots	Active	77	True	True	True	5	6.49351	Non-Poaceae	False	False	False
+A0A6P5S1C4	Prunus avium	Eudicots	Active	121	False	True	True	5	4.13223	Non-Poaceae	False	False	False
+A0A6P5S754	Prunus avium	Eudicots	Active	58	False	False		1	1.72414	Non-Poaceae	False	False	False
+A0A6P5T6B7	Prunus avium	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A6P5TH71	Prunus avium	Eudicots	Active	102	False	False		5	4.90196	Non-Poaceae	False	False	False
+A0A6P5TMX4	Prunus avium	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A6P5TMZ2	Prunus avium	Eudicots	Active	70	False	False		5	7.14286	Non-Poaceae	True	False	True
+A0A6P5XD68	Durio zibethinus	Eudicots	Active	99	False	True		6	6.06061	Non-Poaceae	False	False	False
+A0A6P5YV41	Durio zibethinus	Eudicots	Active	97	False	True		6	6.18557	Non-Poaceae	False	False	False
+A0A6P5YV66	Durio zibethinus	Eudicots	Active	96	True	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0A6P5YVW4	Durio zibethinus	Eudicots	Active	107	False	True	True	6	5.60748	Non-Poaceae	False	False	False
+A0A6P5Z7U5	Durio zibethinus	Eudicots	Active	67	False	False		2	2.98507	Non-Poaceae	False	False	False
+A0A6P5ZVP4	Durio zibethinus	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A6P6AC03	Durio zibethinus	Eudicots	Active	104	True	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0A6P6AC73	Durio zibethinus	Eudicots	Active	89	False	True		5	5.61798	Non-Poaceae	True	False	True
+A0A6P6BH50	Durio zibethinus	Eudicots	Active	63	False	False		3	4.7619	Non-Poaceae	False	False	False
+A0A6P6VT69	Coffea arabica	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0A6P6VT78	Coffea arabica	Eudicots	Active	121	False	True	True	4	3.30579	Non-Poaceae	False	False	False
+A0A6P6VUK7	Coffea arabica	Eudicots	Active	105	False	True	True	7	6.66667	Non-Poaceae	True	False	True
+A0A6P6VUP0	Coffea arabica	Eudicots	Active	105	False	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0A6P6W8Y5	Coffea arabica	Eudicots	Active	76	True	True		4	5.26316	Non-Poaceae	False	False	False
+A0A6P8CLH5	Punica granatum	Eudicots	Active	114	False	True		6	5.26316	Non-Poaceae	True	True	True
+A0A6P8CXV8	Punica granatum	Eudicots	Active	126	False	False		4	3.1746	Non-Poaceae	False	True	True
+A0A6P8DL08	Punica granatum	Eudicots	Active	87	True	True	True	4	4.5977	Non-Poaceae	False	False	False
+A0A6P9F3E6	Juglans regia	Eudicots	Active	87	True	True	True	5	5.74713	Non-Poaceae	False	False	False
+A0A7I8IP99	Spirodela intermedia	Monocots	Active	70	False	False		2	2.85714	Non-Poaceae	False	False	False
+A0A7I8J4S7	Spirodela intermedia	Monocots	Active	31	False	False		1	3.22581	Non-Poaceae	False	False	False
+A0A7I8K6Q5	Spirodela intermedia	Monocots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A7I8KBR7	Spirodela intermedia	Monocots	Active	58	False	False		4	6.89655	Non-Poaceae	False	False	False
+A0A7I8KT74	Spirodela intermedia	Monocots	Active	72	False	True	True	6	8.33333	Non-Poaceae	False	False	False
+A0A7J0EAY7	Actinidia rufa	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A7J0FQ76	Actinidia rufa	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A7J6E8T6	Cannabis sativa	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A7J6VEQ8	Thalictrum thalictroides	Eudicots	Active	102	True	True	True	4	3.92157	Non-Poaceae	False	False	False
+A0A7J6XEJ2	Thalictrum thalictroides	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A7J7CCT0	Tripterygium wilfordii	Eudicots	Active	77	False	False		2	2.5974	Non-Poaceae	False	False	False
+A0A7J7CFI9	Tripterygium wilfordii	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A7J7CH22	Tripterygium wilfordii	Eudicots	Active	113	True	True	True	4	3.53982	Non-Poaceae	False	False	False
+A0A7J7DBI9	Tripterygium wilfordii	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A7J7DD89	Tripterygium wilfordii	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A7J7G8N3	Camellia sinensis	Eudicots	Active	50	False	False		0	0	Non-Poaceae	False	False	False
+A0A7J7GBU4	Camellia sinensis	Eudicots	Pseudo	105	False	False		5	4.7619	Non-Poaceae	False	True	True
+A0A7J7H0Y7	Camellia sinensis	Eudicots	Active	59	True	True	True	4	6.77966	Non-Poaceae	False	False	False
+A0A7J7H414	Camellia sinensis	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0A7J7KYN8	Kingdonia uniflora	Eudicots	Active	119	False	False		5	4.20168	Non-Poaceae	True	False	True
+A0A7J7LD28	Kingdonia uniflora	Eudicots	Active	116	True	True	True	4	3.44828	Non-Poaceae	False	False	False
+A0A7J8RBJ6	Gossypium davidsonii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J8RKD8	Gossypium davidsonii	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A7J8S5J9	Gossypium davidsonii	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J8U7G9	Gossypium klotzschianum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J8UG62	Gossypium klotzschianum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A7J8V274	Gossypium klotzschianum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J8WZB0	Gossypium aridum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J8XQ54	Gossypium aridum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J8YSU6	Gossypium aridum	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A7J8ZCE7	Gossypium laxum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J9A394	Gossypium laxum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J9C775	Gossypium gossypioides	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J9DS59	Gossypium trilobum	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A7J9GH51	Gossypium harknessii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J9GNC2	Gossypium harknessii	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A7J9H962	Gossypium harknessii	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J9IYP5	Gossypium armourianum	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A7J9JL93	Gossypium armourianum	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7J9L7K1	Gossypium schwendimanii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A7J9LVY6	Gossypium schwendimanii	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A7N0T184	Kalanchoe fedtschenkoi	Eudicots	Active	102	False	True	True	5	4.90196	Non-Poaceae	False	False	False
+A0A7N0UDY6	Kalanchoe fedtschenkoi	Eudicots	Pseudo	107	True	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A7N0UPL2	Kalanchoe fedtschenkoi	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A7N0VFP1	Kalanchoe fedtschenkoi	Eudicots	Active	90	False	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A7N0ZWZ6	Kalanchoe fedtschenkoi	Eudicots	Active	90	False	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A7N1A7S9	Kalanchoe fedtschenkoi	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A7N2LDB2	Quercus lobata	Eudicots	Pseudo	79	True	True	True	5	6.32911	Non-Poaceae	False	False	False
+A0A7N2LDD4	Quercus lobata	Eudicots	Pseudo	102	True	True	True	6	5.88235	Non-Poaceae	True	False	True
+A0A7N2MIJ0	Quercus lobata	Eudicots	Active	85	True	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0A7N2MX88	Quercus lobata	Eudicots	Active	82	False	False		3	3.65854	Non-Poaceae	False	True	True
+A0A7N2MX92	Quercus lobata	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A7N2R2T3	Quercus lobata	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A804HQR3	Musa acuminata	Monocots	Active	129	False	True	True	6	4.65116	Non-Poaceae	True	False	True
+A0A804HTL8	Musa acuminata	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A804HTM0	Musa acuminata	Monocots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0A804I101	Musa acuminata	Monocots	Active	115	True	True	True	5	4.34783	Non-Poaceae	False	False	False
+A0A804I4S4	Musa acuminata	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A811MF44	Miscanthus lutarioriparius	Monocots	Active	95	False	False		4	4.21053	Poaceae	False	False	False
+A0A811MFV4	Miscanthus lutarioriparius	Monocots	Pseudo	64	False	True	True	6	9.375	Poaceae	False	True	True
+A0A811MGS0	Miscanthus lutarioriparius	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A811MP59	Miscanthus lutarioriparius	Monocots	Active	97	False	True	True	4	4.12371	Poaceae	False	False	False
+A0A811MQH9	Miscanthus lutarioriparius	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A811MU94	Miscanthus lutarioriparius	Monocots	Active	90	True	True	True	5	5.55556	Poaceae	False	False	False
+A0A816XSH3	Brassica napus	Eudicots	Active	148	True	True	True	4	2.7027	Non-Poaceae	False	False	False
+A0A830BZS5	Phtheirospermum japonicum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A830CHG0	Phtheirospermum japonicum	Eudicots	Active	76	False	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A830CUL1	Phtheirospermum japonicum	Eudicots	Active	104	False	True		5	4.80769	Non-Poaceae	False	False	False
+A0A830HI20	Pycnococcus provasolii	Green algae	Active	75	False	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A830I354	Pycnococcus provasolii	Green algae	Active	172	False	False		1	0.581395	Non-Poaceae	False	False	False
+A0A833QCP5	Carex littledalei	Monocots	Active	101	False	True	True	6	5.94059	Non-Poaceae	True	True	True
+A0A833RIS7	Carex littledalei	Monocots	Active	67	True	True	True	4	5.97015	Non-Poaceae	False	False	False
+A0A833VGB2	Carex littledalei	Monocots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A834G7M7	Rhododendron simsii	Eudicots	Active	102	False	False		5	4.90196	Non-Poaceae	False	True	True
+A0A834H6E7	Rhododendron simsii	Eudicots	Active	79	False	True		8	10.1266	Non-Poaceae	False	False	False
+A0A834H7T9	Rhododendron simsii	Eudicots	Active	67	True	True	True	4	5.97015	Non-Poaceae	False	False	False
+A0A834H7Z1	Rhododendron simsii	Eudicots	Active	105	True	True	True	5	4.7619	Non-Poaceae	False	False	False
+A0A834LN31	Rhododendron simsii	Eudicots	Active	79	False	True		7	8.86076	Non-Poaceae	False	False	False
+A0A834LWK4	Rhododendron simsii	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A834TQD1	Senna tora	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A834XGT7	Senna tora	Eudicots	Active	82	False	False		3	3.65854	Non-Poaceae	False	True	True
+A0A834YDA3	Tetracentron sinense	Eudicots	Active	90	False	True	True	6	6.66667	Non-Poaceae	False	True	True
+A0A835BBQ5	Digitaria exilis	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A835BFQ5	Digitaria exilis	Monocots	Active	94	False	True	True	5	5.31915	Poaceae	False	False	False
+A0A835BIU8	Digitaria exilis	Monocots	Active	103	True	True	True	5	4.85437	Poaceae	False	False	False
+A0A835CHY0	Senna tora	Eudicots	Active	92	True	True	True	4	4.34783	Non-Poaceae	False	False	False
+A0A835CK32	Senna tora	Eudicots	Active	124	False	True	True	8	6.45161	Non-Poaceae	False	False	False
+A0A835CYI6	Tetracentron sinense	Eudicots	Active	105	True	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0A835CYY3	Tetracentron sinense	Eudicots	Active	84	False	False		4	4.7619	Non-Poaceae	False	False	False
+A0A835EJA5	Digitaria exilis	Monocots	Active	105	False	False		4	3.80952	Poaceae	False	False	False
+A0A835F5J5	Digitaria exilis	Monocots	Active	95	False	True	True	5	5.26316	Poaceae	False	False	False
+A0A835H6Z5	Coptis chinensis	Eudicots	Active	106	True	True	True	4	3.77358	Non-Poaceae	False	False	False
+A0A835J2L1	Salix dunnii	Eudicots	Active	30	False	False		0	0	Non-Poaceae	False	False	False
+A0A835J4Z1	Salix dunnii	Eudicots	Active	138	False	True	True	7	5.07246	Non-Poaceae	False	False	False
+A0A835J5G7	Salix dunnii	Eudicots	Active	38	False	False		0	0	Non-Poaceae	False	False	False
+A0A835J6I1	Salix dunnii	Eudicots	Active	30	False	False		1	3.33333	Non-Poaceae	False	False	False
+A0A835JDW2	Salix dunnii	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A835KJE7	Digitaria exilis	Monocots	Pseudo	69	False	True	True	8	11.5942	Poaceae	True	False	True
+A0A835MBD6	Coptis chinensis	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A835MEP3	Salix dunnii	Eudicots	Active	96	False	True	True	7	7.29167	Non-Poaceae	False	True	True
+A0A835MJP8	Salix dunnii	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A835MPN1	Salix dunnii	Eudicots	Active	86	True	True	True	5	5.81395	Non-Poaceae	True	False	True
+A0A835PRM9	Vanilla planifolia	Monocots	Active	66	True	True	True	4	6.06061	Non-Poaceae	False	False	False
+A0A835TA36	Chlamydomonas schloesseri	Green algae	Active	717	False	False		18	2.51046	Non-Poaceae	False	False	False
+A0A835V4I7	Vanilla planifolia	Monocots	Active	108	False	True	True	4	3.7037	Non-Poaceae	False	False	False
+A0A835WAL0	Chlamydomonas incerta	Green algae	Active	48	False	False		0	0	Non-Poaceae	False	False	False
+A0A835YJZ9	Edaphochlamys debaryana	Green algae	Active	244	False	False		0	0	Non-Poaceae	False	False	False
+A0A836BCA8	Chlamydomonas schloesseri	Green algae	Active	230	False	False		1	0.434783	Non-Poaceae	False	False	False
+A0A843U0S3	Colocasia esculenta	Monocots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A843VZL9	Colocasia esculenta	Monocots	Active	26	False	False		0	0	Non-Poaceae	False	False	False
+A0A8B7BVI0	Phoenix dactylifera	Monocots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A8B7CMQ7	Phoenix dactylifera	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A8B8K0N1	Abrus precatorius	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A8B8K5V0	Abrus precatorius	Eudicots	Active	99	False	False		1	1.0101	Non-Poaceae	False	False	False
+A0A8B8K7M6	Abrus precatorius	Eudicots	Active	124	False	True	True	6	4.83871	Non-Poaceae	False	False	False
+A0A8B8K8G3	Abrus precatorius	Eudicots	Active	75	False	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A8B8KX04	Abrus precatorius	Eudicots	Active	104	False	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0A8B8KXF0	Abrus precatorius	Eudicots	Active	118	False	True		10	8.47458	Non-Poaceae	True	True	True
+A0A8B8MNG0	Rhodamnia argentea	Eudicots	Active	99	False	True		7	7.07071	Non-Poaceae	False	False	False
+A0A8B8N645	Rhodamnia argentea	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0A8B8PE38	Rhodamnia argentea	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0A8B8PWG7	Rhodamnia argentea	Eudicots	Active	99	False	True		6	6.06061	Non-Poaceae	False	False	False
+A0A8B8PY45	Rhodamnia argentea	Eudicots	Active	104	False	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0A8B9ANE6	Phoenix dactylifera	Monocots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0A8I6WXF0	Hordeum vulgare	Monocots	Active	75	False	True		4	5.33333	Poaceae	False	False	False
+A0A8I6X6C8	Hordeum vulgare	Monocots	Pseudo	81	False	True	True	5	6.17284	Poaceae	False	True	True
+A0A8I6XM30	Hordeum vulgare	Monocots	Pseudo	64	False	True	True	7	10.9375	Poaceae	True	False	True
+A0A8J4QP91	Castanea mollissima	Eudicots	Pseudo	82	True	True	True	5	6.09756	Non-Poaceae	False	False	False
+A0A8J4QRC1	Castanea mollissima	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A8J4QZR7	Castanea mollissima	Eudicots	Active	65	False	False		0	0	Non-Poaceae	False	False	False
+A0A8J4RMU9	Castanea mollissima	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0A8J4VL09	Castanea mollissima	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A8J5I861	Zingiber officinale	Monocots	Active	85	True	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0A8J5KI29	Zingiber officinale	Monocots	Active	62	True	True	True	4	6.45161	Non-Poaceae	False	False	False
+A0A8J5LL05	Zingiber officinale	Monocots	Active	93	True	True	True	5	5.37634	Non-Poaceae	False	False	False
+A0A8J5SCF2	Zizania palustris	Monocots	Active	109	True	True	True	6	5.50459	Poaceae	False	True	True
+A0A8J5V7A1	Zizania palustris	Monocots	Pseudo	59	False	True	True	4	6.77966	Poaceae	False	False	False
+A0A8J5W7F4	Zizania palustris	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+A0A8J5Y885	Gossypium anomalum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A8J5YEK0	Gossypium anomalum	Eudicots	Active	80	True	True	True	5	6.25	Non-Poaceae	True	False	True
+A0A8J5YPE4	Gossypium anomalum	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A8J5Z1A4	Gossypium anomalum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A8J5ZUD6	Gossypium anomalum	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A8J6BW91	Zizania palustris	Monocots	Active	101	True	True	True	4	3.9604	Poaceae	False	False	False
+A0A8K0DSA5	Rhamnella rubrinervis	Eudicots	Active	62	True	True	True	4	6.45161	Non-Poaceae	False	False	False
+A0A8K0DWF2	Rhamnella rubrinervis	Eudicots	Active	32	False	False		0	0	Non-Poaceae	False	False	False
+A0A8K0H4D7	Rhamnella rubrinervis	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A8K0N863	Cocos nucifera	Monocots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A8R7P867	Triticum urartu	Monocots	Active	99	True	True	True	4	4.0404	Poaceae	False	False	False
+A0A8R7PNY6	Triticum urartu	Monocots	Active	78	False	True		4	5.12821	Poaceae	False	False	False
+A0A8R7PZ63	Triticum urartu	Monocots	Pseudo	81	False	True	True	5	6.17284	Poaceae	False	True	True
+A0A8R7U430	Triticum urartu	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A8R7UN74	Triticum urartu	Monocots	Pseudo	70	False	True	True	7	10	Poaceae	True	False	True
+A0A8S0QPA6	Olea europaea	Eudicots	Active	104	False	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0A8S0R1V0	Olea europaea	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A8S0RAF0	Olea europaea	Eudicots	Active	69	False	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A8S0RTL2	Olea europaea	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A8S0S4C9	Olea europaea	Eudicots	Active	89	False	False		1	1.1236	Non-Poaceae	False	False	False
+A0A8S0TP03	Olea europaea	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A8S0UMF7	Olea europaea	Eudicots	Active	94	True	True	True	4	4.25532	Non-Poaceae	False	False	False
+A0A8S0V5G4	Olea europaea	Eudicots	Active	82	False	False		3	3.65854	Non-Poaceae	False	False	False
+A0A8S1J3S9	Ostreobium quekettii	Green algae	Active	223	False	False		0	0	Non-Poaceae	False	False	False
+A0A8S1ZB28	Arabidopsis arenosa	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A8S2AQ64	Arabidopsis arenosa	Eudicots	Active	117	True	True	True	4	3.4188	Non-Poaceae	False	False	False
+A0A8S2BA73	Arabidopsis arenosa	Eudicots	Active	77	False	False		4	5.19481	Non-Poaceae	False	True	True
+A0A8T0IHC5	Ceratodon purpureus	Bryophytes	Active	235	False	True	True	4	1.70213	Non-Poaceae	False	False	False
+A0A8T0ISP7	Ceratodon purpureus	Bryophytes	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0A8T0MPU0	Panicum virgatum	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0A8T0MT43	Panicum virgatum	Monocots	Active	95	False	False		4	4.21053	Poaceae	False	False	False
+A0A8T0MUC8	Panicum virgatum	Monocots	Pseudo	67	False	True	True	8	11.9403	Poaceae	True	False	True
+A0A8T0MW33	Panicum virgatum	Monocots	Active	103	False	True	True	4	3.8835	Poaceae	False	False	False
+A0A8T0MXM0	Panicum virgatum	Monocots	Active	88	True	True	True	5	5.68182	Poaceae	False	False	False
+A0A8T0NPZ7	Panicum virgatum	Monocots	Active	91	True	True	True	5	5.49451	Poaceae	False	False	False
+A0A8T0NU35	Panicum virgatum	Monocots	Active	103	False	True	True	4	3.8835	Poaceae	False	False	False
+A0A8T1NF71	Carya illinoinensis	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A8T1PRG4	Carya illinoinensis	Eudicots	Active	86	True	True	True	5	5.81395	Non-Poaceae	False	False	False
+A0A8T1QC92	Carya illinoinensis	Eudicots	Active	110	False	True		5	4.54545	Non-Poaceae	False	False	False
+A0A8T1QE80	Carya illinoinensis	Eudicots	Active	74	False	True		4	5.40541	Non-Poaceae	False	False	False
+A0A8T1QEM4	Carya illinoinensis	Eudicots	Active	77	False	True		4	5.19481	Non-Poaceae	False	False	False
+A0A8T1QF53	Carya illinoinensis	Eudicots	Active	51	False	False		1	1.96078	Non-Poaceae	False	False	False
+A0A8T1QF55	Carya illinoinensis	Eudicots	Active	74	False	True		4	5.40541	Non-Poaceae	False	False	False
+A0A8T1YJ63	Arabidopsis suecica	Eudicots	Active	118	True	True	True	4	3.38983	Non-Poaceae	False	False	False
+A0A8T2C7T8	Arabidopsis suecica	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A8T2DS81	Arabidopsis suecica	Eudicots	Active	91	False	False		4	4.3956	Non-Poaceae	False	True	True
+A0A8T2RAH1	Ceratopteris richardii	Lycophytes and ferns	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0A8T2WT11	Populus deltoides	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A8T2WT92	Populus deltoides	Eudicots	Active	89	False	True	True	6	6.74157	Non-Poaceae	True	True	True
+A0A8T2WVR1	Populus deltoides	Eudicots	Active	130	False	True	True	8	6.15385	Non-Poaceae	True	True	True
+A0A8T2WWB1	Populus deltoides	Eudicots	Active	96	False	True	True	6	6.25	Non-Poaceae	False	False	False
+A0A8T2X3Z5	Populus deltoides	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A8T2XGR6	Populus deltoides	Eudicots	Active	83	True	True	True	5	6.0241	Non-Poaceae	True	False	True
+A0A8T2XHR7	Populus deltoides	Eudicots	Active	87	True	True	True	5	5.74713	Non-Poaceae	True	False	True
+A0A8T3BB38	Dendrobium nobile	Monocots	Active	106	False	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0A8T3BSC0	Dendrobium nobile	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A8X7P6W8	Brassica carinata	Eudicots	Active	143	True	True	True	4	2.7972	Non-Poaceae	False	False	False
+A0A8X7PDU1	Brassica carinata	Eudicots	Active	151	True	True	True	4	2.64901	Non-Poaceae	False	False	False
+A0A8X7RA27	Brassica carinata	Eudicots	Active	120	False	False		4	3.33333	Non-Poaceae	False	True	True
+A0A8X7RQS6	Brassica carinata	Eudicots	Active	137	False	False		4	2.91971	Non-Poaceae	False	True	True
+A0A8X7TZ42	Brassica carinata	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A8X7V3N8	Brassica carinata	Eudicots	Active	116	False	False		4	3.44828	Non-Poaceae	False	True	True
+A0A8X7WCY4	Brassica carinata	Eudicots	Active	93	False	False		4	4.30108	Non-Poaceae	False	True	True
+A0A8X7Y256	Populus tomentosa	Eudicots	Active	132	False	True	True	8	6.06061	Non-Poaceae	True	True	True
+A0A8X7Y337	Populus tomentosa	Eudicots	Active	99	False	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0A8X7Y371	Populus tomentosa	Eudicots	Active	99	False	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0A8X7Y3X2	Populus tomentosa	Eudicots	Active	132	False	True	True	8	6.06061	Non-Poaceae	True	True	True
+A0A8X7Y5E0	Populus tomentosa	Eudicots	Active	96	False	True	True	7	7.29167	Non-Poaceae	False	False	False
+A0A8X7YIC2	Populus tomentosa	Eudicots	Active	87	True	True	True	5	5.74713	Non-Poaceae	True	False	True
+A0A8X7YJC9	Populus tomentosa	Eudicots	Active	83	True	True	True	5	6.0241	Non-Poaceae	True	False	True
+A0A8X7YY98	Populus tomentosa	Eudicots	Active	83	True	True	True	5	6.0241	Non-Poaceae	True	False	True
+A0A8X8C3G3	Populus tomentosa	Eudicots	Active	96	False	True	True	6	6.25	Non-Poaceae	False	False	False
+A0A8X8C4N9	Populus tomentosa	Eudicots	Active	130	True	True	True	5	3.84615	Non-Poaceae	False	False	False
+A0A8X8C5A6	Populus tomentosa	Eudicots	Active	130	True	True	True	6	4.61538	Non-Poaceae	False	False	False
+A0A8X8CB98	Populus tomentosa	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A8X8XAE5	Salvia splendens	Eudicots	Active	94	False	False		5	5.31915	Non-Poaceae	False	False	False
+A0A8X8XWQ8	Salvia splendens	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0A8X8Y392	Salvia splendens	Eudicots	Active	52	False	True	True	5	9.61538	Non-Poaceae	True	False	True
+A0A8X8Y574	Salvia splendens	Eudicots	Active	85	False	True	True	5	5.88235	Non-Poaceae	False	False	False
+A0A8X8Y7N7	Salvia splendens	Eudicots	Active	60	False	True	True	5	8.33333	Non-Poaceae	False	False	False
+A0A8X8Z142	Salvia splendens	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A8X8ZR32	Salvia splendens	Eudicots	Active	68	False	False		2	2.94118	Non-Poaceae	False	False	False
+A0A8X8ZVD8	Salvia splendens	Eudicots	Active	36	False	False		0	0	Non-Poaceae	False	False	False
+A0A9C6TS64	Arachis duranensis	Eudicots	Active	108	False	True	True	5	4.62963	Non-Poaceae	False	False	False
+A0A9D3U6U4	Gossypium stocksii	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0A9D3VAV1	Gossypium stocksii	Eudicots	Active	72	True	True	True	5	6.94444	Non-Poaceae	True	False	True
+A0A9D3VYT3	Gossypium stocksii	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0A9D3W1A8	Gossypium stocksii	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A9D3WCF7	Gossypium stocksii	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A9D4AA49	Gossypium stocksii	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0A9D4TZB4	Chlorella vulgaris	Green algae	Active	174	False	False		2	1.14943	Non-Poaceae	False	False	False
+A0A9D4YXJ4	Chlorella vulgaris	Green algae	Active	371	False	False		1	0.269542	Non-Poaceae	False	False	False
+A0A9D4ZUF8	Pisum sativum	Eudicots	Active	103	False	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0A9D5B1M8	Pisum sativum	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0A9D5BRK2	Pisum sativum	Eudicots	Active	85	False	False		4	4.70588	Non-Poaceae	False	False	False
+A0A9D5CCR9	Dioscorea zingiberensis	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A9D5DB06	Dioscorea zingiberensis	Monocots	Active	86	False	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0A9D5H0T0	Pisum sativum	Eudicots	Active	130	False	True		4	3.07692	Non-Poaceae	False	False	False
+A0A9D5H0X4	Pisum sativum	Eudicots	Pseudo	110	False	False		0	0	Non-Poaceae	False	False	False
+A0A9E7EBB0	Musa troglodytarum	Monocots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0A9E7EC64	Musa troglodytarum	Monocots	Active	159	False	True	True	7	4.40252	Non-Poaceae	True	False	True
+A0A9E7F2V5	Musa troglodytarum	Monocots	Active	115	True	True	True	5	4.34783	Non-Poaceae	False	False	False
+A0A9J5Z5B6	Solanum commersonii	Eudicots	Active	76	True	True	True	5	6.57895	Non-Poaceae	True	False	True
+A0A9J5ZVV8	Solanum commersonii	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A9J6AN16	Solanum commersonii	Eudicots	Active	100	False	True	True	5	5	Non-Poaceae	False	True	True
+A0A9J6ASK9	Solanum commersonii	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A9N7NMA9	Striga hermonthica	Eudicots	Active	92	True	True	True	4	4.34783	Non-Poaceae	False	False	False
+A0A9N7R2K3	Striga hermonthica	Eudicots	Active	84	False	False		2	2.38095	Non-Poaceae	False	False	False
+A0A9N7RBF4	Striga hermonthica	Eudicots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0A9P0YIL3	Cuscuta europaea	Eudicots	Active	64	False	True	True	4	6.25	Non-Poaceae	False	False	False
+A0A9P0Z084	Cuscuta europaea	Eudicots	Active	92	False	True		4	4.34783	Non-Poaceae	False	False	False
+A0A9P1E0I7	Cuscuta europaea	Eudicots	Active	65	True	True	True	4	6.15385	Non-Poaceae	False	False	False
+A0A9P1EKN8	Cuscuta europaea	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A9Q0CFZ3	Rhynchospora breviuscula	Monocots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0A9Q0CH27	Rhynchospora breviuscula	Monocots	Active	68	True	True	True	4	5.88235	Non-Poaceae	False	False	False
+A0A9Q0F3I0	Turnera subulata	Eudicots	Pseudo	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0A9Q0F9K1	Turnera subulata	Eudicots	Active	86	False	True		4	4.65116	Non-Poaceae	False	False	False
+A0A9Q0FB07	Turnera subulata	Eudicots	Active	107	True	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0A9Q0GDG7	Turnera subulata	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0A9Q0GT66	Protea cynaroides	Eudicots	Active	130	False	True	True	5	3.84615	Non-Poaceae	False	False	False
+A0A9Q0GWQ7	Protea cynaroides	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A9Q0H1L9	Protea cynaroides	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0A9Q0NLQ8	Salix viminalis	Eudicots	Active	87	False	True		5	5.74713	Non-Poaceae	True	False	True
+A0A9Q0NLW6	Salix viminalis	Eudicots	Active	95	True	True	True	11	11.5789	Non-Poaceae	True	False	True
+A0A9Q0P8J0	Salix viminalis	Eudicots	Active	31	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0P8J1	Salix viminalis	Eudicots	Active	63	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0P8R6	Salix viminalis	Eudicots	Pseudo	30	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0PMQ6	Salix koriyanagi	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A9Q0SG69	Salix viminalis	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A9Q0SJJ1	Salix purpurea	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A9Q0SV32	Salix koriyanagi	Eudicots	Active	63	False	False		1	1.5873	Non-Poaceae	False	False	False
+A0A9Q0SVL8	Salix koriyanagi	Eudicots	Active	31	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0SVS2	Salix koriyanagi	Eudicots	Active	63	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0SVZ6	Salix koriyanagi	Eudicots	Pseudo	31	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0UQI9	Salix purpurea	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0A9Q0UQX8	Salix purpurea	Eudicots	Active	33	False	False		0	0	Non-Poaceae	False	False	False
+A0A9Q0VGI9	Salix purpurea	Eudicots	Active	77	False	True	True	5	6.49351	Non-Poaceae	True	False	True
+A0A9Q0Z628	Salix koriyanagi	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0A9Q1AAV9	Salix koriyanagi	Eudicots	Active	107	True	True	True	5	4.6729	Non-Poaceae	True	False	True
+A0A9Q1L6J2	Anisodus acutangulus	Eudicots	Active	96	False	True	True	5	5.20833	Non-Poaceae	False	True	True
+A0A9Q1L7B6	Anisodus acutangulus	Eudicots	Active	251	False	True	True	5	1.99203	Non-Poaceae	False	True	True
+A0A9Q1L9G7	Anisodus acutangulus	Eudicots	Active	136	False	False		5	3.67647	Non-Poaceae	False	True	True
+A0A9Q1LHG5	Anisodus acutangulus	Eudicots	Active	48	True	True	True	4	8.33333	Non-Poaceae	False	False	False
+A0A9Q1LTU3	Anisodus acutangulus	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0A9Q1MZZ9	Anisodus acutangulus	Eudicots	Active	70	False	False		4	5.71429	Non-Poaceae	False	True	True
+A0A9Q1RPV6	Anisodus acutangulus	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0A9R0QWJ8	Triticum turgidum	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+A0A9R0R603	Triticum turgidum	Monocots	Active	100	True	True	True	4	4	Poaceae	False	False	False
+A0A9R0RY76	Triticum turgidum	Monocots	Pseudo	81	False	True	True	5	6.17284	Poaceae	False	True	True
+A0A9R0SH79	Triticum turgidum	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A9R0T0J9	Triticum turgidum	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+A0A9R0WJR8	Triticum turgidum	Monocots	Active	66	True	True	True	4	6.06061	Poaceae	False	False	False
+A0A9R0X1U4	Triticum turgidum	Monocots	Active	65	False	True	True	4	6.15385	Poaceae	False	False	False
+A0A9R1FI51	Triticum aestivum	Monocots	Active	81	False	True		4	4.93827	Poaceae	False	False	False
+A0A9R1JWT0	Triticum aestivum	Monocots	Pseudo	80	False	True		5	6.25	Poaceae	False	False	False
+A0A9R1QAE1	Triticum turgidum	Monocots	Active	81	False	True		4	4.93827	Poaceae	False	False	False
+A0A9R1R0W8	Triticum turgidum	Monocots	Pseudo	64	False	True	True	8	12.5	Poaceae	True	False	True
+A0A9R1S875	Triticum turgidum	Monocots	Pseudo	80	False	True	True	5	6.25	Poaceae	False	True	True
+A0A9R1UCZ5	Lactuca sativa	Eudicots	Active	85	False	False		4	4.70588	Non-Poaceae	True	False	True
+A0A9R1UFZ6	Lactuca sativa	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0A9R1UH57	Lactuca sativa	Eudicots	Active	81	False	False		3	3.7037	Non-Poaceae	True	False	True
+A0A9R1UX40	Lactuca sativa	Eudicots	Active	94	False	True		4	4.25532	Non-Poaceae	False	False	False
+A0A9R1VXV0	Lactuca sativa	Eudicots	Active	139	True	True	True	4	2.8777	Non-Poaceae	False	False	False
+A0A9W3DS74	Raphanus sativus	Eudicots	Active	91	False	False		4	4.3956	Non-Poaceae	False	True	True
+A0A9W6BW11	Pleodorina starrii	Green algae	Active	294	False	False		1	0.340136	Non-Poaceae	False	False	False
+A0A9W7HCW6	Hibiscus trionum	Eudicots	Active	91	False	False		7	7.69231	Non-Poaceae	True	True	True
+A0A9W7II91	Hibiscus trionum	Eudicots	Active	93	True	True	True	4	4.30108	Non-Poaceae	False	False	False
+A0A9W7J5Y2	Hibiscus trionum	Eudicots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0A9W7J8C2	Hibiscus trionum	Eudicots	Active	106	False	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0A9W7JGZ1	Hibiscus trionum	Eudicots	Active	98	False	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0A9W7LUL2	Hibiscus trionum	Eudicots	Active	93	True	True	True	4	4.30108	Non-Poaceae	False	False	False
+A0A9W7M578	Hibiscus trionum	Eudicots	Active	96	False	True	True	6	6.25	Non-Poaceae	False	False	False
+A0AA35UP58	Lactuca saligna	Eudicots	Active	82	False	False		3	3.65854	Non-Poaceae	True	False	True
+A0AA35V580	Lactuca saligna	Eudicots	Active	88	False	False		5	5.68182	Non-Poaceae	True	False	True
+A0AA35V5G5	Lactuca saligna	Eudicots	Active	65	False	False		2	3.07692	Non-Poaceae	False	False	False
+A0AA36EFB9	Lactuca saligna	Eudicots	Active	94	False	True		4	4.25532	Non-Poaceae	False	False	False
+A0AA36EFM7	Lactuca saligna	Eudicots	Active	88	False	True		4	4.54545	Non-Poaceae	False	False	False
+A0AA36ENM3	Lactuca saligna	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0AA38S7Q8	Centaurea solstitialis	Eudicots	Active	209	False	False		5	2.39234	Non-Poaceae	False	False	False
+A0AA38T208	Centaurea solstitialis	Eudicots	Active	92	False	False		4	4.34783	Non-Poaceae	True	False	True
+A0AA38TKE4	Centaurea solstitialis	Eudicots	Active	95	False	False		4	4.21053	Non-Poaceae	True	False	True
+A0AA38TQG9	Centaurea solstitialis	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0AA38TTH1	Centaurea solstitialis	Eudicots	Active	112	False	True		4	3.57143	Non-Poaceae	False	False	False
+A0AA38U141	Centaurea solstitialis	Eudicots	Active	75	False	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0AA39S2L3	Acer saccharum	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0AA39SEY3	Acer saccharum	Eudicots	Active	59	False	False		1	1.69492	Non-Poaceae	False	False	False
+A0AA39SF64	Acer saccharum	Eudicots	Active	159	True	True	True	4	2.51572	Non-Poaceae	False	False	False
+A0AA39VQC1	Acer saccharum	Eudicots	Active	95	False	True		6	6.31579	Non-Poaceae	False	False	False
+A0AA39VTU1	Acer saccharum	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AA41VDM6	Papaver nudicaule	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AA41VK22	Papaver nudicaule	Eudicots	Active	107	True	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0AA86RKR9	Sphenostylis stenocarpa	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AA86VDY5	Sphenostylis stenocarpa	Eudicots	Active	98	False	True	True	4	4.08163	Non-Poaceae	False	False	False
+A0AA86VKI7	Sphenostylis stenocarpa	Eudicots	Active	116	False	True		5	4.31034	Non-Poaceae	False	False	False
+A0AA86VPF5	Sphenostylis stenocarpa	Eudicots	Active	82	False	False		4	4.87805	Non-Poaceae	False	False	False
+A0AA87ZV99	Ficus carica	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0AA88DAS0	Ficus carica	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AA88DAY0	Ficus carica	Eudicots	Active	110	True	True	True	5	4.54545	Non-Poaceae	False	False	False
+A0AA88DBV5	Ficus carica	Eudicots	Active	77	False	False		1	1.2987	Non-Poaceae	False	False	False
+A0AA88RN81	Escallonia rubra	Eudicots	Active	90	True	True	True	4	4.44444	Non-Poaceae	False	False	False
+A0AA88U5D0	Escallonia rubra	Eudicots	Active	21	False	False		2	9.52381	Non-Poaceae	False	False	False
+A0AA88V3F5	Escallonia herrerae	Eudicots	Active	148	True	True	True	5	3.37838	Non-Poaceae	False	False	False
+A0AA88WTV6	Escallonia herrerae	Eudicots	Active	97	False	True		5	5.15464	Non-Poaceae	False	False	False
+A0AA88WW38	Escallonia herrerae	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0AA89AJZ9	Escallonia herrerae	Eudicots	Active	105	True	True	True	5	4.7619	Non-Poaceae	False	False	False
+A0AAD1ZDJ7	Fraxinus pennsylvanica	Eudicots	Active	92	True	True	True	4	4.34783	Non-Poaceae	False	False	False
+A0AAD1ZQZ6	Fraxinus pennsylvanica	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AAD2EFH0	Fraxinus pennsylvanica	Eudicots	Active	79	False	False		1	1.26582	Non-Poaceae	False	False	False
+A0AAD4IYR6	Perilla frutescens	Eudicots	Active	47	False	False		1	2.12766	Non-Poaceae	False	False	False
+A0AAD4J2W3	Perilla frutescens	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAD4JBR8	Perilla frutescens	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAD4PBG0	Perilla frutescens	Eudicots	Active	99	False	True	True	6	6.06061	Non-Poaceae	False	False	False
+A0AAD4PC04	Perilla frutescens	Eudicots	Active	79	False	True	True	5	6.32911	Non-Poaceae	True	False	True
+A0AAD4SRV5	Papaver atlanticum	Eudicots	Active	107	True	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0AAD4T4U3	Papaver atlanticum	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAD4UVA2	Prunus dulcis	Eudicots	Active	102	False	False		5	4.90196	Non-Poaceae	False	False	False
+A0AAD5BY18	Ambrosia artemisiifolia	Eudicots	Active	60	True	True	True	5	8.33333	Non-Poaceae	False	False	False
+A0AAD5BYX1	Ambrosia artemisiifolia	Eudicots	Active	75	False	False		3	4	Non-Poaceae	True	False	True
+A0AAD5CD10	Ambrosia artemisiifolia	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0AAD5CHD4	Ambrosia artemisiifolia	Eudicots	Active	74	False	False		3	4.05405	Non-Poaceae	False	False	False
+A0AAD5CIV8	Ambrosia artemisiifolia	Eudicots	Active	72	False	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0AAD5CJ62	Ambrosia artemisiifolia	Eudicots	Active	70	False	True	True	4	5.71429	Non-Poaceae	False	False	False
+A0AAD5CJY9	Ambrosia artemisiifolia	Eudicots	Active	72	False	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0AAD5CQB8	Ambrosia artemisiifolia	Eudicots	Active	86	True	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0AAD5DTR3	Chlorella ohadii	Green algae	Active	172	False	False		4	2.32558	Non-Poaceae	False	False	False
+A0AAD5IU59	Acer negundo	Eudicots	Active	62	False	False		2	3.22581	Non-Poaceae	False	True	True
+A0AAD5IVL5	Acer negundo	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AAD5IYF3	Acer negundo	Eudicots	Active	71	True	True	True	5	7.04225	Non-Poaceae	True	False	True
+A0AAD5NRB7	Acer negundo	Eudicots	Active	172	True	True	True	4	2.32558	Non-Poaceae	False	False	False
+A0AAD5NRC9	Acer negundo	Eudicots	Active	58	False	False		1	1.72414	Non-Poaceae	False	False	False
+A0AAD5NTJ7	Acer negundo	Eudicots	Active	95	False	True		6	6.31579	Non-Poaceae	False	False	False
+A0AAD5ZAK0	Rhynchospora tenuis	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0AAD6EN75	Rhynchospora tenuis	Monocots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAD6ET44	Rhynchospora tenuis	Monocots	Active	100	False	True	True	5	5	Non-Poaceae	True	False	True
+A0AAD6KCD7	Salix udensis	Eudicots	Active	102	True	True	True	4	3.92157	Non-Poaceae	False	False	False
+A0AAD6KDM5	Salix udensis	Eudicots	Active	31	False	False		0	0	Non-Poaceae	False	False	False
+A0AAD6P6N3	Salix udensis	Eudicots	Active	89	True	True	True	5	5.61798	Non-Poaceae	True	False	True
+A0AAD6P6S6	Salix udensis	Eudicots	Active	87	False	True		5	5.74713	Non-Poaceae	True	False	True
+A0AAD7LPV2	Quillaja saponaria	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAD7M1H0	Quillaja saponaria	Eudicots	Active	79	False	False		5	6.32911	Non-Poaceae	False	False	False
+A0AAD7M1M4	Quillaja saponaria	Eudicots	Active	80	False	True	True	6	7.5	Non-Poaceae	False	False	False
+A0AAD7PU09	Quillaja saponaria	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0AAD7PUT8	Quillaja saponaria	Eudicots	Active	99	True	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0AAD7PUZ1	Quillaja saponaria	Eudicots	Active	68	False	False		4	5.88235	Non-Poaceae	False	False	False
+A0AAD8H2G5	Heracleum sosnowskyi	Eudicots	Active	141	False	True	True	4	2.83688	Non-Poaceae	False	False	False
+A0AAD8IZG2	Heracleum sosnowskyi	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAD8K1N8	Tagetes erecta	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAD8K2L7	Tagetes erecta	Eudicots	Active	138	False	True	True	4	2.89855	Non-Poaceae	False	False	False
+A0AAD8KP42	Tagetes erecta	Eudicots	Active	99	True	True	True	4	4.0404	Non-Poaceae	False	False	False
+A0AAD8KVG7	Tagetes erecta	Eudicots	Active	79	False	False		2	2.53165	Non-Poaceae	False	False	False
+A0AAD8KZY6	Tagetes erecta	Eudicots	Active	79	False	False		3	3.79747	Non-Poaceae	False	False	False
+A0AAD8L0C6	Tagetes erecta	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAD8LF18	Tagetes erecta	Eudicots	Active	90	False	True		4	4.44444	Non-Poaceae	False	False	False
+A0AAD8MB16	Heracleum sosnowskyi	Eudicots	Active	356	False	True	True	4	1.1236	Non-Poaceae	False	False	False
+A0AAD8N2S6	Heracleum sosnowskyi	Eudicots	Active	95	True	True	True	4	4.21053	Non-Poaceae	False	False	False
+A0AAD8NR31	Tagetes erecta	Eudicots	Active	76	False	False		4	5.26316	Non-Poaceae	False	False	False
+A0AAD8QGQ8	Lolium multiflorum	Monocots	Active	80	False	True	True	4	5	Poaceae	False	False	False
+A0AAD8RH80	Lolium multiflorum	Monocots	Pseudo	117	True	True	True	9	7.69231	Poaceae	True	False	True
+A0AAD8SCT7	Lolium multiflorum	Monocots	Pseudo	70	True	True	True	4	5.71429	Poaceae	False	False	False
+A0AAD8SD11	Lolium multiflorum	Monocots	Active	74	True	True	True	4	5.40541	Poaceae	False	False	False
+A0AAD8SEH8	Lolium multiflorum	Monocots	Active	68	True	False		3	4.41176	Poaceae	False	False	False
+A0AAD8WD27	Lolium multiflorum	Monocots	Pseudo	74	False	True	True	5	6.75676	Poaceae	False	False	False
+A0AAD8WD40	Lolium multiflorum	Monocots	Active	91	True	True	True	4	4.3956	Poaceae	False	False	False
+A0AAD8X707	Lolium multiflorum	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0AAD9UBA9	Dipteronia dyeriana	Eudicots	Active	65	True	True	True	4	6.15385	Non-Poaceae	False	False	False
+A0AAD9XMD7	Dipteronia dyeriana	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AAD9XPF0	Dipteronia dyeriana	Eudicots	Active	57	False	False		1	1.75439	Non-Poaceae	False	False	False
+A0AAD9XPQ6	Dipteronia dyeriana	Eudicots	Active	135	False	True	True	5	3.7037	Non-Poaceae	False	False	False
+A0AAD9ZLE9	Dipteronia sinensis	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AAD9ZMR5	Dipteronia sinensis	Eudicots	Active	106	True	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0AAD9ZMS8	Dipteronia sinensis	Eudicots	Active	69	False	False		1	1.44928	Non-Poaceae	False	False	False
+A0AAE0CTK2	Dipteronia dyeriana	Eudicots	Active	90	False	True		6	6.66667	Non-Poaceae	False	False	False
+A0AAE0DSZ4	Dipteronia sinensis	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0AAE0DY81	Dipteronia sinensis	Eudicots	Active	68	True	True	True	4	5.88235	Non-Poaceae	False	False	False
+A0AAE0FTS2	Cymbomonas tetramitiformis	Green algae	Active	114	False	False		3	2.63158	Non-Poaceae	False	False	False
+A0AAE0G026	Cymbomonas tetramitiformis	Green algae	Active	163	False	True	True	5	3.06748	Non-Poaceae	False	False	False
+A0AAE1JED1	Acacia crassicarpa	Eudicots	Pseudo	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAE1JFT8	Acacia crassicarpa	Eudicots	Pseudo	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAE1JN27	Acacia crassicarpa	Eudicots	Active	125	False	True	True	7	5.6	Non-Poaceae	True	True	True
+A0AAE1K814	Acacia crassicarpa	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAE1M5P0	Acacia crassicarpa	Eudicots	Active	83	False	False		4	4.81928	Non-Poaceae	False	True	True
+A0AAE1QUU1	Anisodus tanguticus	Eudicots	Active	276	False	True	True	5	1.81159	Non-Poaceae	False	True	True
+A0AAE1QVT3	Anisodus tanguticus	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0AAE1QXS1	Anisodus tanguticus	Eudicots	Active	96	False	True	True	5	5.20833	Non-Poaceae	False	True	True
+A0AAE1RHC1	Anisodus tanguticus	Eudicots	Active	48	True	True	True	4	8.33333	Non-Poaceae	False	False	False
+A0AAE1RN40	Anisodus tanguticus	Eudicots	Pseudo	60	False	False		2	3.33333	Non-Poaceae	False	False	False
+A0AAE1SPH2	Anisodus tanguticus	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAE1SZL6	Anisodus tanguticus	Eudicots	Active	70	False	False		4	5.71429	Non-Poaceae	False	True	True
+A0AAE1VA86	Anisodus tanguticus	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0AAE1XLZ6	Sesamum alatum	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0AAE1YNE4	Sesamum alatum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAE1YXN5	Sesamum alatum	Eudicots	Active	109	False	True		5	4.58716	Non-Poaceae	True	False	True
+A0AAE1YXN6	Sesamum alatum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0AAE1YYL8	Sesamum alatum	Eudicots	Active	104	False	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0AAE2BY03	Sesamum angolense	Eudicots	Active	106	False	True	True	4	3.77358	Non-Poaceae	False	False	False
+A0AAE2C1A4	Sesamum angolense	Eudicots	Active	54	False	False		3	5.55556	Non-Poaceae	False	False	False
+A0AAE2C6K9	Sesamum angolense	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0AAF0PUP5	Solanum verrucosum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAF0PX97	Solanum verrucosum	Eudicots	Active	100	False	True	True	5	5	Non-Poaceae	False	True	True
+A0AAF0TID7	Solanum verrucosum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAF0TSD9	Solanum verrucosum	Eudicots	Active	76	True	True	True	5	6.57895	Non-Poaceae	True	False	True
+A0AAF0WTM8	Daucus carota	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAF0X4J4	Daucus carota	Eudicots	Active	86	True	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0AAF0XAW8	Daucus carota	Eudicots	Active	91	False	True		6	6.59341	Non-Poaceae	False	False	False
+A0AAF0XD51	Daucus carota	Eudicots	Active	138	False	True	True	4	2.89855	Non-Poaceae	False	False	False
+A0AAF1AJN4	Daucus carota	Eudicots	Active	59	False	False		0	0	Non-Poaceae	False	False	False
+A0AAJ6TE26	Populus euphratica	Eudicots	Active	103	False	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0AAJ6TEX1	Populus euphratica	Eudicots	Active	104	False	True	True	7	6.73077	Non-Poaceae	True	True	True
+A0AAJ6UNX2	Populus euphratica	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAJ6V679	Populus euphratica	Eudicots	Active	96	False	True	True	6	6.25	Non-Poaceae	False	False	False
+A0AAJ6V6D9	Populus euphratica	Eudicots	Active	131	True	True	True	5	3.81679	Non-Poaceae	False	False	False
+A0AAJ6X2Q1	Populus euphratica	Eudicots	Active	91	True	True	True	5	5.49451	Non-Poaceae	True	False	True
+A0AAJ6X323	Populus euphratica	Eudicots	Active	87	True	True	True	5	5.74713	Non-Poaceae	True	False	True
+A0AAN7E6A2	Quercus rubra	Eudicots	Active	101	True	True	True	4	3.9604	Non-Poaceae	False	False	False
+A0AAN7E6J2	Quercus rubra	Eudicots	Active	64	False	False		0	0	Non-Poaceae	False	False	False
+A0AAN7EIS1	Quercus rubra	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0AAN7GQJ5	Trapa incisa	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAN7IX06	Quercus rubra	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAN7J026	Quercus rubra	Eudicots	Pseudo	81	True	False		5	6.17284	Non-Poaceae	False	False	False
+A0AAN7JZ40	Trapa incisa	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAN7K2M0	Trapa incisa	Eudicots	Active	109	False	True	True	6	5.50459	Non-Poaceae	True	True	True
+A0AAN7K4S3	Trapa incisa	Eudicots	Active	109	False	True	True	6	5.50459	Non-Poaceae	True	True	True
+A0AAN7K5D1	Trapa incisa	Eudicots	Active	82	False	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAN7KSV5	Trapa natans	Eudicots	Active	82	False	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAN7LP70	Trapa natans	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAN7M1D7	Trapa natans	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAN7RB32	Trapa natans	Eudicots	Active	109	False	True	True	6	5.50459	Non-Poaceae	True	True	True
+A0AAN8U642	Solanum bulbocastanum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAN8UG03	Solanum bulbocastanum	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	True	True
+A0AAN8UID6	Dillenia turbinata	Eudicots	Active	103	False	True		6	5.82524	Non-Poaceae	False	True	True
+A0AAN8UR39	Dillenia turbinata	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAN8VMF3	Dillenia turbinata	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAN8W3Z9	Dillenia turbinata	Eudicots	Active	88	False	True	True	6	6.81818	Non-Poaceae	False	False	False
+A0AAN8YMC8	Solanum bulbocastanum	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAN9EH42	Crotalaria pallida	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAN9HUF9	Crotalaria pallida	Eudicots	Active	105	False	True		10	9.52381	Non-Poaceae	True	True	True
+A0AAN9J6K9	Clitoria ternatea	Eudicots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0AAN9JNK0	Clitoria ternatea	Eudicots	Active	139	False	False		5	3.59712	Non-Poaceae	False	False	False
+A0AAN9JQK9	Clitoria ternatea	Eudicots	Active	89	False	True		6	6.74157	Non-Poaceae	False	False	False
+A0AAN9KL34	Clitoria ternatea	Eudicots	Active	176	False	False		9	5.11364	Non-Poaceae	True	True	True
+A0AAN9KMZ1	Clitoria ternatea	Eudicots	Active	95	False	True	True	5	5.26316	Non-Poaceae	False	False	False
+A0AAN9LBJ4	Phaseolus coccineus	Eudicots	Active	122	False	True		5	4.09836	Non-Poaceae	False	False	False
+A0AAN9LTD3	Canavalia gladiata	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAN9N378	Canavalia gladiata	Eudicots	Active	98	False	False		9	9.18367	Non-Poaceae	True	True	True
+A0AAN9N4K1	Canavalia gladiata	Eudicots	Active	97	False	True	True	4	4.12371	Non-Poaceae	False	False	False
+A0AAN9NN37	Phaseolus coccineus	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAN9Q7U7	Canavalia gladiata	Eudicots	Active	93	False	True		4	4.30108	Non-Poaceae	False	False	False
+A0AAN9QAV0	Canavalia gladiata	Eudicots	Pseudo	94	False	False		0	0	Non-Poaceae	False	False	False
+A0AAN9QEA1	Canavalia gladiata	Eudicots	Active	119	False	True	True	7	5.88235	Non-Poaceae	False	False	False
+A0AAN9RAU0	Phaseolus coccineus	Eudicots	Active	127	False	False		9	7.08661	Non-Poaceae	True	True	True
+A0AAN9RDS7	Phaseolus coccineus	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0AAN9SGJ9	Psophocarpus tetragonolobus	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0AAN9SVY2	Psophocarpus tetragonolobus	Eudicots	Active	131	False	True		9	6.87023	Non-Poaceae	False	True	True
+A0AAN9T4G9	Psophocarpus tetragonolobus	Eudicots	Active	99	False	True		7	7.07071	Non-Poaceae	False	True	True
+A0AAN9XNJ2	Psophocarpus tetragonolobus	Eudicots	Active	97	False	True	True	4	4.12371	Non-Poaceae	False	False	False
+A0AAN9XX35	Psophocarpus tetragonolobus	Eudicots	Active	88	False	False		6	6.81818	Non-Poaceae	True	True	True
+A0AAP0BXB2	Platanthera zijinensis	Monocots	Active	107	False	True	True	4	3.73832	Non-Poaceae	False	False	False
+A0AAP0C1C2	Platanthera zijinensis	Monocots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAP0CCJ0	Deinandra increscens	Eudicots	Active	100	True	True	True	4	4	Non-Poaceae	False	False	False
+A0AAP0CK42	Deinandra increscens	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0AAP0D6Z4	Deinandra increscens	Eudicots	Active	69	False	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0AAP0DJP8	Deinandra increscens	Eudicots	Active	79	False	False		3	3.79747	Non-Poaceae	True	False	True
+A0AAP0DML4	Deinandra increscens	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAP0HBX6	Deinandra increscens	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	True	False	True
+A0AAP0HSJ2	Stephania cephalantha	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAP0I8J6	Stephania japonica	Eudicots	Active	101	False	True	True	6	5.94059	Non-Poaceae	False	False	False
+A0AAP0IUP8	Stephania yunnanensis	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAP0JI47	Stephania yunnanensis	Eudicots	Active	104	False	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0AAP0K2S3	Stephania japonica	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAP0NLX1	Stephania cephalantha	Eudicots	Active	111	True	True	True	5	4.5045	Non-Poaceae	False	False	False
+A0AAP0PL42	Stephania japonica	Eudicots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0AAQ3JV62	Canna indica	Monocots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAQ3KDP1	Canna indica	Monocots	Active	94	True	True	True	4	4.25532	Non-Poaceae	False	False	False
+A0AAQ3MMB8	Vigna mungo	Eudicots	Active	122	False	True		5	4.09836	Non-Poaceae	False	False	False
+A0AAQ3N8T4	Vigna mungo	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAQ3P657	Vigna mungo	Eudicots	Active	62	False	False		1	1.6129	Non-Poaceae	False	False	False
+A0AAQ3P7K3	Vigna mungo	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0AAQ3Q0C9	Paspalum notatum	Monocots	Pseudo	70	False	True		6	8.57143	Poaceae	False	False	False
+A0AAQ3Q0D7	Paspalum notatum	Monocots	Pseudo	64	False	True	True	4	6.25	Poaceae	False	False	False
+A0AAQ3Q1Q1	Paspalum notatum	Monocots	Pseudo	66	False	True	True	7	10.6061	Poaceae	True	False	True
+A0AAQ3QIC4	Canna indica	Monocots	Active	65	True	True	True	4	6.15385	Non-Poaceae	False	False	False
+A0AAQ3SNP4	Paspalum notatum	Monocots	Active	64	True	True	True	4	6.25	Poaceae	False	False	False
+A0AAU9LSF6	Lactuca virosa	Eudicots	Active	139	True	True	True	4	2.8777	Non-Poaceae	False	False	False
+A0AAU9M0X7	Lactuca virosa	Eudicots	Active	89	True	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0AAU9MND7	Lactuca virosa	Eudicots	Active	141	False	False		4	2.83688	Non-Poaceae	False	False	False
+A0AAU9NTA5	Lactuca virosa	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAU9P4J4	Lactuca virosa	Eudicots	Active	85	False	False		4	4.70588	Non-Poaceae	True	False	True
+A0AAU9P4W2	Lactuca virosa	Eudicots	Active	81	False	False		3	3.7037	Non-Poaceae	True	False	True
+A0AAU9PJQ6	Lactuca virosa	Eudicots	Active	94	False	True		4	4.25532	Non-Poaceae	False	False	False
+A0AAU9RH83	Thlaspi arvense	Eudicots	Active	85	True	True	True	4	4.70588	Non-Poaceae	False	False	False
+A0AAU9RNB4	Thlaspi arvense	Eudicots	Active	86	True	False		4	4.65116	Non-Poaceae	False	True	True
+A0AAU9T2T5	Thlaspi arvense	Eudicots	Active	152	True	True	True	4	2.63158	Non-Poaceae	False	False	False
+A0AAV0C5V9	Cuscuta epithymum	Eudicots	Active	65	True	True	True	4	6.15385	Non-Poaceae	False	False	False
+A0AAV0CT33	Cuscuta epithymum	Eudicots	Active	92	False	True		5	5.43478	Non-Poaceae	False	False	False
+A0AAV0CX67	Cuscuta epithymum	Eudicots	Active	64	False	True	True	4	6.25	Non-Poaceae	False	False	False
+A0AAV0E059	Cuscuta epithymum	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV0IZ43	Linum tenue	Eudicots	Active	79	False	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAV0MGU9	Linum tenue	Eudicots	Active	64	True	True	True	5	7.8125	Non-Poaceae	False	False	False
+A0AAV0MHV8	Linum tenue	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV0MJ68	Linum tenue	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV0QR91	Linum tenue	Eudicots	Active	71	True	True	True	4	5.6338	Non-Poaceae	False	False	False
+A0AAV0Z018	Vicia faba	Eudicots	Active	96	False	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0AAV0Z103	Vicia faba	Eudicots	Pseudo	110	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV0Z1G8	Vicia faba	Eudicots	Active	86	False	False		4	4.65116	Non-Poaceae	False	False	False
+A0AAV1ASU9	Vicia faba	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAV1B5I1	Vicia faba	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+A0AAV1C8K4	Oldenlandia corymbosa	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAV1D4M9	Oldenlandia corymbosa	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0AAV1D875	Oldenlandia corymbosa	Eudicots	Active	89	False	True	True	4	4.49438	Non-Poaceae	False	False	False
+A0AAV1D8T0	Oldenlandia corymbosa	Eudicots	Active	98	False	True		8	8.16327	Non-Poaceae	False	False	False
+A0AAV1HW66	Coccomyxa viridis	Green algae	Active	120	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV1HXY2	Coccomyxa viridis	Green algae	Active	115	False	False		2	1.73913	Non-Poaceae	True	False	True
+A0AAV1IDA1	Coccomyxa viridis	Green algae	Active	230	False	False		2	0.869565	Non-Poaceae	False	False	False
+A0AAV1R7K2	Dovyalis caffra	Eudicots	Active	169	False	False		4	2.36686	Non-Poaceae	False	False	False
+A0AAV1R7M3	Dovyalis caffra	Eudicots	Active	59	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV1RNR8	Dovyalis caffra	Eudicots	Active	83	True	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAV1SCA5	Dovyalis caffra	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV1W0Z7	Lupinus luteus	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0AAV1WJF4	Lupinus luteus	Eudicots	Active	85	False	False		7	8.23529	Non-Poaceae	False	False	False
+A0AAV1WX81	Lupinus luteus	Eudicots	Active	126	False	False		10	7.93651	Non-Poaceae	True	True	True
+A0AAV1Y3F4	Lupinus luteus	Eudicots	Active	68	True	True	True	4	5.88235	Non-Poaceae	False	False	False
+A0AAV1YK18	Lupinus luteus	Eudicots	Active	113	False	True		5	4.42478	Non-Poaceae	False	False	False
+A0AAV1YLR5	Lupinus luteus	Eudicots	Pseudo	106	False	False		3	2.83019	Non-Poaceae	False	False	False
+A0AAV2D984	Linum trigynum	Eudicots	Active	83	False	True	True	4	4.81928	Non-Poaceae	False	False	False
+A0AAV2ET20	Linum trigynum	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV2FXQ2	Linum trigynum	Eudicots	Active	87	False	False		2	2.29885	Non-Poaceae	False	False	False
+A0AAV2FYU4	Linum trigynum	Eudicots	Active	102	False	False		2	1.96078	Non-Poaceae	False	False	False
+A0AAV2G4Q7	Linum trigynum	Eudicots	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV2G7R9	Linum trigynum	Eudicots	Active	151	True	True	True	5	3.31126	Non-Poaceae	False	False	False
+A0AAV3NMQ4	Lithospermum erythrorhizon	Eudicots	Active	62	True	True	True	4	6.45161	Non-Poaceae	False	False	False
+A0AAV3NYL3	Lithospermum erythrorhizon	Eudicots	Active	102	True	True	True	5	4.90196	Non-Poaceae	False	False	False
+A0AAV3P7M3	Lithospermum erythrorhizon	Eudicots	Active	185	False	True		4	2.16216	Non-Poaceae	False	False	False
+A0AAV3QEP6	Lithospermum erythrorhizon	Eudicots	Active	63	True	True	True	4	6.34921	Non-Poaceae	False	False	False
+A0AAV3R488	Lithospermum erythrorhizon	Eudicots	Active	32	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV3R7A9	Lithospermum erythrorhizon	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0AAV3S076	Lithospermum erythrorhizon	Eudicots	Pseudo	142	False	True		4	2.8169	Non-Poaceae	False	False	False
+A0AAV3S1D6	Lithospermum erythrorhizon	Eudicots	Active	103	False	True	True	4	3.8835	Non-Poaceae	False	False	False
+A0AAV5FYI6	Eleusine coracana	Monocots	Active	89	False	True	True	5	5.61798	Poaceae	False	False	False
+A0AAV5G0D3	Eleusine coracana	Monocots	Active	59	False	False		4	6.77966	Poaceae	False	False	False
+A0AAV5G113	Eleusine coracana	Monocots	Active	97	True	True	True	5	5.15464	Poaceae	False	False	False
+A0AAV5G1T2	Eleusine coracana	Monocots	Active	76	True	True	True	5	6.57895	Poaceae	False	False	False
+A0AAV5G1T9	Eleusine coracana	Monocots	Active	80	False	True	True	5	6.25	Poaceae	False	False	False
+A0AAV5G1Y3	Eleusine coracana	Monocots	Pseudo	66	False	True		4	6.06061	Poaceae	False	False	False
+A0AAV5G2L4	Eleusine coracana	Monocots	Active	95	False	True	True	5	5.26316	Poaceae	False	False	False
+A0AAV5G2V2	Eleusine coracana	Monocots	Active	91	True	True	True	5	5.49451	Poaceae	False	False	False
+A0AAV5G537	Eleusine coracana	Monocots	Pseudo	63	False	True	True	7	11.1111	Poaceae	False	False	False
+A0AAV5HIS4	Rubroshorea leprosula	Eudicots	Active	96	True	True	True	5	5.20833	Non-Poaceae	True	False	True
+A0AAV5IFV2	Rubroshorea leprosula	Eudicots	Active	101	False	False		4	3.9604	Non-Poaceae	False	True	True
+A0AAV5IK35	Rubroshorea leprosula	Eudicots	Active	37	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV5JUT3	Rubroshorea leprosula	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAV5LE48	Rubroshorea leprosula	Eudicots	Active	101	False	True		6	5.94059	Non-Poaceae	False	False	False
+A0AAV5LE92	Rubroshorea leprosula	Eudicots	Active	90	True	True	True	5	5.55556	Non-Poaceae	False	False	False
+A0AAV5M6R3	Rubroshorea leprosula	Eudicots	Active	79	True	True	True	5	6.32911	Non-Poaceae	False	False	False
+A0AAV6J0A4	Rhododendron griersonianum	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAV6K7N8	Rhododendron griersonianum	Eudicots	Active	141	True	True	True	5	3.5461	Non-Poaceae	False	False	False
+A0AAV6L0E0	Rhododendron griersonianum	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0AAV6L0L8	Rhododendron griersonianum	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAV6LKV7	Rhododendron griersonianum	Eudicots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAV6WLI2	Buddleja alternifolia	Eudicots	Active	86	False	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0AAV6WNY3	Buddleja alternifolia	Eudicots	Active	106	False	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0AAV6WP41	Buddleja alternifolia	Eudicots	Active	86	False	True	True	5	5.81395	Non-Poaceae	True	False	True
+A0AAV6XD39	Buddleja alternifolia	Eudicots	Active	94	True	True	True	4	4.25532	Non-Poaceae	False	False	False
+A0AAV6YFB1	Buddleja alternifolia	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAV7ERJ6	Aristolochia fimbriata	Basal angiosperms	Active	329	False	True	True	6	1.82371	Non-Poaceae	False	False	False
+A0AAV7EV11	Aristolochia fimbriata	Basal angiosperms	Pseudo	64	False	True		4	6.25	Non-Poaceae	False	False	False
+A0AAV7EV36	Aristolochia fimbriata	Basal angiosperms	Active	77	True	True	True	4	5.19481	Non-Poaceae	False	False	False
+A0AAV7EW15	Aristolochia fimbriata	Basal angiosperms	Pseudo	108	False	True	True	5	4.62963	Non-Poaceae	False	False	False
+A0AAV7GYR6	Dendrobium chrysotoxum	Monocots	Active	106	False	True	True	5	4.71698	Non-Poaceae	False	False	False
+A0AAV7HE79	Dendrobium chrysotoxum	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAV8DD18	Rhynchospora pubera	Monocots	Active	100	False	True	True	5	5	Non-Poaceae	True	False	True
+A0AAV8EGS6	Rhynchospora pubera	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0AAV8EZY7	Rhynchospora pubera	Monocots	Active	83	True	True	True	5	6.0241	Non-Poaceae	False	False	False
+A0AAV8PRD1	Ensete ventricosum	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAV8Q9R7	Ensete ventricosum	Monocots	Active	115	True	True	True	5	4.34783	Non-Poaceae	False	False	False
+A0AAV8REK6	Ensete ventricosum	Monocots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAV8RFR5	Ensete ventricosum	Monocots	Active	102	False	True	True	6	5.88235	Non-Poaceae	True	False	True
+A0AAV8SRG1	Erythroxylum novogranatense	Eudicots	Active	88	False	False		5	5.68182	Non-Poaceae	False	False	False
+A0AAV8SRY3	Erythroxylum novogranatense	Eudicots	Active	87	False	True		5	5.74713	Non-Poaceae	False	False	False
+A0AAV8SS87	Erythroxylum novogranatense	Eudicots	Active	110	False	False		6	5.45455	Non-Poaceae	False	False	False
+A0AAV8ST40	Erythroxylum novogranatense	Eudicots	Active	79	True	True	True	5	6.32911	Non-Poaceae	False	False	False
+A0AAV8STQ5	Erythroxylum novogranatense	Eudicots	Active	82	False	False		1	1.21951	Non-Poaceae	False	False	False
+A0AAV8U7N7	Erythroxylum novogranatense	Eudicots	Active	102	False	True	True	5	4.90196	Non-Poaceae	False	False	False
+A0AAV8UCZ2	Erythroxylum novogranatense	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0AAV9AB21	Acorus gramineus	Monocots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0AAV9BBI8	Acorus gramineus	Monocots	Pseudo	46	False	True	True	4	8.69565	Non-Poaceae	False	False	False
+A0AAV9CG29	Acorus calamus	Monocots	Active	98	True	True	True	5	5.10204	Non-Poaceae	False	False	False
+A0AAV9DZ41	Acorus calamus	Monocots	Pseudo	46	False	True	True	4	8.69565	Non-Poaceae	False	False	False
+A0AAV9DZ84	Acorus calamus	Monocots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAV9EIW6	Acorus calamus	Monocots	Active	95	True	True	True	5	5.26316	Non-Poaceae	False	False	False
+A0AAV9MA25	Solanum pinnatisectum	Eudicots	Active	81	True	True	True	5	6.17284	Non-Poaceae	True	True	True
+A0AAV9MN99	Solanum pinnatisectum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0AAV9MP28	Solanum pinnatisectum	Eudicots	Active	97	False	True	True	5	5.15464	Non-Poaceae	False	True	True
+A0AAV9MP32	Solanum pinnatisectum	Eudicots	Active	61	False	False		0	0	Non-Poaceae	False	False	False
+A0AAV9MPE5	Solanum pinnatisectum	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	True	True
+A0AAW0IYQ0	Quercus suber	Eudicots	Active	96	True	True	True	4	4.16667	Non-Poaceae	False	False	False
+A0AAW0KPW2	Quercus suber	Eudicots	Pseudo	97	True	True	True	4	4.12371	Non-Poaceae	False	False	False
+A0AAW0KQV1	Quercus suber	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+A0AAW1PCI8	Symbiochloris irregularis	Green algae	Active	272	False	False		1	0.367647	Non-Poaceae	False	False	False
+A0AAW1QIH5	Apatococcus lobatus	Green algae	Active	219	False	False		1	0.456621	Non-Poaceae	False	False	False
+A0AAW1QVL9	Apatococcus lobatus	Green algae	Pseudo	251	False	False		2	0.796813	Non-Poaceae	False	False	False
+A0AAW1R058	Elliptochloris bilobata	Green algae	Active	141	False	False		3	2.12766	Non-Poaceae	False	False	False
+A0AAW1SL61	Elliptochloris bilobata	Green algae	Active	95	False	False		1	1.05263	Non-Poaceae	False	False	False
+A0AAW1SMM8	Apatococcus fuscideae	Green algae	Active	66	False	False		2	3.0303	Non-Poaceae	False	False	False
+A0AAW1T5H1	Apatococcus fuscideae	Green algae	Active	170	False	False		1	0.588235	Non-Poaceae	False	False	False
+A0AAW1VVU8	Rubus argutus	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+A0AAW1W0B9	Rubus argutus	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+A0AAW2BST3	Lithocarpus litseifolius	Eudicots	Active	84	False	False		5	5.95238	Non-Poaceae	False	True	True
+A0AAW2BYI7	Lithocarpus litseifolius	Eudicots	Active	98	False	False		4	4.08163	Non-Poaceae	False	True	True
+A0AAW2CC47	Lithocarpus litseifolius	Eudicots	Active	92	True	True	True	4	4.34783	Non-Poaceae	False	False	False
+A0AAW2DCA4	Lithocarpus litseifolius	Eudicots	Pseudo	96	True	True	True	5	5.20833	Non-Poaceae	False	False	False
+A0AAX4PBB6	Chloropicon roscoffensis	Green algae	Active	81	False	False		0	0	Non-Poaceae	False	False	False
+A0AAX6DHP0	Iris pallida	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0AAX6DRX4	Iris pallida	Monocots	Active	105	True	True	True	5	4.7619	Non-Poaceae	False	False	False
+A0AAX6ICW1	Iris pallida	Monocots	Active	58	True	True	True	4	6.89655	Non-Poaceae	False	False	False
+A0AAX6IJP4	Iris pallida	Monocots	Active	69	True	True	True	4	5.7971	Non-Poaceae	False	False	False
+A0AB40B4U8	Dioscorea cayenensis	Monocots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0AB40BEC3	Dioscorea cayenensis	Monocots	Active	94	False	True	True	4	4.25532	Non-Poaceae	False	False	False
+A0AB40E5K5	Cannabis sativa	Eudicots	Active	76	True	True	True	5	6.57895	Non-Poaceae	True	False	True
+A0ABC8J3W9	Eruca vesicaria	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0ABC8L509	Eruca vesicaria	Eudicots	Active	94	False	False		4	4.25532	Non-Poaceae	False	True	True
+A0ABC8M1H6	Eruca vesicaria	Eudicots	Active	111	False	False		4	3.6036	Non-Poaceae	False	True	True
+A0ABC8S5E3	Ilex paraguariensis	Eudicots	Active	159	False	False		5	3.14465	Non-Poaceae	False	True	True
+A0ABC8STC4	Ilex paraguariensis	Eudicots	Active	84	True	True	True	4	4.7619	Non-Poaceae	False	False	False
+A0ABC8T6Q1	Ilex paraguariensis	Eudicots	Active	98	False	True		5	5.10204	Non-Poaceae	False	False	False
+A0ABC8WTC3	Urochloa decumbens	Monocots	Active	132	False	True	True	5	3.78788	Poaceae	False	False	False
+A0ABC8WTI2	Urochloa decumbens	Monocots	Active	96	True	True	True	4	4.16667	Poaceae	False	False	False
+A0ABC8WU13	Urochloa decumbens	Monocots	Pseudo	73	False	True	True	4	5.47945	Poaceae	False	False	False
+A0ABC8WU83	Urochloa decumbens	Monocots	Pseudo	69	False	True	True	8	11.5942	Poaceae	True	False	True
+A0ABC8XTC6	Urochloa decumbens	Monocots	Active	86	False	True		5	5.81395	Poaceae	False	True	True
+A0ABC8XWG4	Urochloa decumbens	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+A0ABD0UY06	Dendrobium thyrsiflorum	Monocots	Active	144	False	True	True	5	3.47222	Non-Poaceae	False	False	False
+A0ABD0VKJ4	Dendrobium thyrsiflorum	Monocots	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+A0ABD1A2W8	Cardamine amara	Eudicots	Active	88	True	True	True	4	4.54545	Non-Poaceae	False	False	False
+A0ABD1ALB6	Cardamine amara	Eudicots	Active	77	False	False		4	5.19481	Non-Poaceae	False	True	True
+A0ABD1BIC4	Cardamine amara	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0ABD1FMI2	Salvia divinorum	Eudicots	Active	75	True	True	True	4	5.33333	Non-Poaceae	False	False	False
+A0ABD1FQS3	Salvia divinorum	Eudicots	Active	58	True	True	True	4	6.89655	Non-Poaceae	False	False	False
+A0ABD1FR68	Salvia divinorum	Eudicots	Active	96	False	True	True	5	5.20833	Non-Poaceae	False	False	False
+A0ABD1HP41	Salvia divinorum	Eudicots	Active	36	False	False		1	2.77778	Non-Poaceae	False	False	False
+A0ABD1I2L6	Salvia divinorum	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0ABD1MPD9	Flemingia macrophylla	Eudicots	Active	135	True	True	True	4	2.96296	Non-Poaceae	False	False	False
+A0ABD1N1Y1	Flemingia macrophylla	Eudicots	Active	97	False	False		4	4.12371	Non-Poaceae	False	False	False
+A0ABD1N4H9	Flemingia macrophylla	Eudicots	Active	121	False	True		6	4.95868	Non-Poaceae	False	False	False
+A0ABD1N9E4	Flemingia macrophylla	Eudicots	Active	127	False	False		9	7.08661	Non-Poaceae	True	True	True
+A0ABD1P961	Abeliophyllum distichum	Eudicots	Active	68	False	True	True	5	7.35294	Non-Poaceae	False	False	False
+A0ABD1P970	Abeliophyllum distichum	Eudicots	Active	90	False	True	True	5	5.55556	Non-Poaceae	True	True	True
+A0ABD1PE89	Abeliophyllum distichum	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0ABD1QKZ7	Forsythia ovata	Eudicots	Active	68	False	True	True	5	7.35294	Non-Poaceae	False	False	False
+A0ABD1QL91	Forsythia ovata	Eudicots	Active	104	False	True	True	5	4.80769	Non-Poaceae	True	True	True
+A0ABD1QP92	Forsythia ovata	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0ABD1TGV3	Abeliophyllum distichum	Eudicots	Active	71	False	False		2	2.8169	Non-Poaceae	False	False	False
+A0ABD1VI37	Forsythia ovata	Eudicots	Active	84	False	False		2	2.38095	Non-Poaceae	False	False	False
+A0ABD1VIF9	Forsythia ovata	Eudicots	Active	71	False	False		2	2.8169	Non-Poaceae	False	False	False
+A0ABD1VJI2	Forsythia ovata	Eudicots	Active	62	False	False		1	1.6129	Non-Poaceae	False	False	False
+A0ABD1VTD5	Abeliophyllum distichum	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0ABD1X237	Forsythia ovata	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0ABD1XYN5	Riccia fluitans	Bryophytes	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0ABD2SD94	Solanum stoloniferum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0ABD2T229	Solanum stoloniferum	Eudicots	Active	112	False	True	True	5	4.46429	Non-Poaceae	False	True	True
+A0ABD2T235	Solanum stoloniferum	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0ABD2VMW4	Solanum stoloniferum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0ABD2VPC7	Solanum stoloniferum	Eudicots	Active	97	False	True	True	5	5.15464	Non-Poaceae	False	True	True
+A0ABD2ZB22	Cinchona calisaya	Eudicots	Active	106	False	True		4	3.77358	Non-Poaceae	False	False	False
+A0ABD2ZXE0	Cinchona calisaya	Eudicots	Active	86	True	True	True	4	4.65116	Non-Poaceae	False	False	False
+A0ABD3B0P5	Cinchona calisaya	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0ABD3B523	Cinchona calisaya	Eudicots	Active	151	False	True	True	9	5.96026	Non-Poaceae	False	False	False
+A0ABD3B555	Cinchona calisaya	Eudicots	Active	103	False	False		5	4.85437	Non-Poaceae	False	False	False
+A0ABD3B5N8	Cinchona calisaya	Eudicots	Active	105	False	True	True	4	3.80952	Non-Poaceae	False	False	False
+A0ABD3B5R6	Cinchona calisaya	Eudicots	Active	87	False	True	True	4	4.5977	Non-Poaceae	False	False	False
+A0ABD3BTV2	Castilleja foliolosa	Eudicots	Active	79	False	True	True	4	5.06329	Non-Poaceae	False	False	False
+A0ABD3BXJ4	Castilleja foliolosa	Eudicots	Active	91	True	True	True	4	4.3956	Non-Poaceae	False	False	False
+A0ABD3EDF7	Castilleja foliolosa	Eudicots	Active	76	True	True	True	4	5.26316	Non-Poaceae	False	False	False
+A0ABD3I9M7	Riccia sorocarpa	Bryophytes	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+A0ABD3J9N2	Eucalyptus globulus	Eudicots	Active	104	True	True	True	4	3.84615	Non-Poaceae	False	False	False
+A0ABD3JIS4	Eucalyptus globulus	Eudicots	Active	99	False	True	True	7	7.07071	Non-Poaceae	True	True	True
+A0ABD3KI47	Eucalyptus globulus	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+A0ABD3LZE0	Eucalyptus globulus	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0ABD3RNA2	Penstemon smallii	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0ABD3T8T3	Penstemon smallii	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+A0ABD3TCK0	Penstemon smallii	Eudicots	Active	87	True	True	True	4	4.5977	Non-Poaceae	False	False	False
+A0ABD3TLE3	Penstemon smallii	Eudicots	Active	80	True	True	True	5	6.25	Non-Poaceae	False	False	False
+A0ABD3U5N7	Penstemon smallii	Eudicots	Active	95	True	True	True	5	5.26316	Non-Poaceae	False	False	False
+A0ABM0NZV0	Prunus mume	Eudicots	Active	89	True	True		4	4.49438	Non-Poaceae	False	False	False
+A0ABM0P448	Prunus mume	Eudicots	Active	74	True	True		4	5.40541	Non-Poaceae	False	False	False
+A0ABM0PBI2	Prunus mume	Eudicots	Active	102	False	False		4	3.92157	Non-Poaceae	False	False	False
+A0ABM0PBY9	Prunus mume	Eudicots	Active	55	False	False		2	3.63636	Non-Poaceae	False	False	False
+A0ABM0UZ90	Camelina sativa	Eudicots	Active	158	True	True		4	2.53165	Non-Poaceae	False	False	False
+A0ABM0XD88	Camelina sativa	Eudicots	Active	94	False	False		4	4.25532	Non-Poaceae	False	True	True
+A0ABM0Y6W8	Camelina sativa	Eudicots	Active	81	True	True		4	4.93827	Non-Poaceae	False	False	False
+A0ABM1FWR5	Solanum pennellii	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	True	True
+A0ABM1GAG1	Solanum pennellii	Eudicots	Active	74	True	True		4	5.40541	Non-Poaceae	False	False	False
+A0ABM1GHI9	Solanum pennellii	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0ABM1GUW5	Solanum pennellii	Eudicots	Active	76	True	True		5	6.57895	Non-Poaceae	True	False	True
+A0ABM1HL52	Solanum pennellii	Eudicots	Active	98	False	True		6	6.12245	Non-Poaceae	False	True	True
+A0ABM1HL74	Solanum pennellii	Eudicots	Active	98	False	True		6	6.12245	Non-Poaceae	False	True	True
+A0ABM1HLU5	Solanum pennellii	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0ABM3INM6	Ziziphus jujuba	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ABM3KQK8	Cucumis melo	Eudicots	Active	92	False	False		5	5.43478	Non-Poaceae	True	True	True
+A0ABM4AHE7	Ziziphus jujuba	Eudicots	Active	92	False	True		7	7.6087	Non-Poaceae	True	False	True
+A0ABM4WD02	Coffea arabica	Eudicots	Active	105	False	True		6	5.71429	Non-Poaceae	False	False	False
+A0ABM4WI69	Coffea arabica	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ABP0U372	Sphagnum troendelagicum	Bryophytes	Active	71	False	True		4	5.6338	Non-Poaceae	False	False	False
+A0ABP0UF42	Sphagnum troendelagicum	Bryophytes	Active	63	True	True		4	6.34921	Non-Poaceae	False	False	False
+A0ABP0WVH7	Sphagnum jensenii	Bryophytes	Active	63	True	True		4	6.34921	Non-Poaceae	False	False	False
+A0ABP0XMT1	Citrullus colocynthis	Eudicots	Active	81	False	False		6	7.40741	Non-Poaceae	True	True	True
+A0ABP0YJ59	Citrullus colocynthis	Eudicots	Active	76	True	True		4	5.26316	Non-Poaceae	False	False	False
+A0ABP0Z339	Citrullus colocynthis	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ABP1B174	Sphagnum jensenii	Bryophytes	Active	244	False	True		4	1.63934	Non-Poaceae	False	False	False
+A0ABP1FHU2	Coccomyxa viridis	Green algae	Active	105	False	False		1	0.952381	Non-Poaceae	False	False	False
+A0ABP1FM48	Coccomyxa viridis	Green algae	Active	118	False	False		1	0.847458	Non-Poaceae	False	False	False
+A0ABP1FYX0	Coccomyxa viridis	Green algae	Active	211	False	False		1	0.473934	Non-Poaceae	False	False	False
+A0ABQ5RND3	Volvox africanus	Green algae	Active	277	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ7ABY2	Brassica cretica	Eudicots	Active	75	True	True		4	5.33333	Non-Poaceae	False	False	False
+A0ABQ7B4A7	Brassica cretica	Eudicots	Active	151	True	True		4	2.64901	Non-Poaceae	False	False	False
+A0ABQ7LLQ5	Brassica campestris	Eudicots	Active	74	True	True		4	5.40541	Non-Poaceae	False	False	False
+A0ABQ7M5C8	Brassica campestris	Eudicots	Active	91	False	False		4	4.3956	Non-Poaceae	False	True	True
+A0ABQ7NRH5	Brassica campestris	Eudicots	Active	121	False	False		4	3.30579	Non-Poaceae	False	True	True
+A0ABQ7NSQ9	Brassica campestris	Eudicots	Active	148	True	True		4	2.7027	Non-Poaceae	False	False	False
+A0ABQ7WR97	Solanum tuberosum	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0ABQ7WRI3	Solanum tuberosum	Eudicots	Active	39	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ7WRI6	Solanum tuberosum	Eudicots	Active	99	False	True		5	5.05051	Non-Poaceae	False	True	True
+A0ABQ7WU82	Solanum tuberosum	Eudicots	Active	76	True	True		5	6.57895	Non-Poaceae	True	False	True
+A0ABQ7X8V9	Brassica napus	Eudicots	Active	74	True	True		4	5.40541	Non-Poaceae	False	False	False
+A0ABQ8BBN1	Brassica napus	Eudicots	Active	151	True	True		4	2.64901	Non-Poaceae	False	False	False
+A0ABQ8D3G1	Brassica napus	Eudicots	Active	134	False	False		4	2.98507	Non-Poaceae	False	True	True
+A0ABQ8IG05	Xanthoceras sorbifolium	Eudicots	Active	106	True	True		4	3.77358	Non-Poaceae	False	False	False
+A0ABQ8IG22	Xanthoceras sorbifolium	Eudicots	Active	89	False	True		5	5.61798	Non-Poaceae	False	False	False
+A0ABQ8IJ16	Xanthoceras sorbifolium	Eudicots	Active	63	True	True		4	6.34921	Non-Poaceae	False	False	False
+A0ABQ9A727	Salix suchowensis	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0ABQ9B6A4	Salix suchowensis	Eudicots	Active	31	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ9B6S7	Salix suchowensis	Eudicots	Active	85	False	False		3	3.52941	Non-Poaceae	False	False	False
+A0ABQ9B6T2	Salix suchowensis	Eudicots	Active	56	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ9B7A1	Salix suchowensis	Eudicots	Active	77	False	True		5	6.49351	Non-Poaceae	True	False	True
+A0ABQ9B7B4	Salix suchowensis	Eudicots	Active	96	False	True		6	6.25	Non-Poaceae	False	False	False
+A0ABQ9B7N2	Salix suchowensis	Eudicots	Active	46	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ9L349	Hevea brasiliensis	Eudicots	Active	64	False	False		1	1.5625	Non-Poaceae	False	False	False
+A0ABQ9LBI6	Hevea brasiliensis	Eudicots	Active	82	True	True		4	4.87805	Non-Poaceae	False	False	False
+A0ABQ9LUF0	Hevea brasiliensis	Eudicots	Active	76	True	True		4	5.26316	Non-Poaceae	False	False	False
+A0ABQ9M3T5	Hevea brasiliensis	Eudicots	Active	90	False	False		0	0	Non-Poaceae	False	False	False
+A0ABQ9M5E5	Hevea brasiliensis	Eudicots	Active	135	False	True		8	5.92593	Non-Poaceae	False	False	False
+A0ABQ9M5Y0	Hevea brasiliensis	Eudicots	Active	112	False	True		4	3.57143	Non-Poaceae	False	False	False
+A0ABQ9M786	Hevea brasiliensis	Eudicots	Pseudo	135	False	False		7	5.18519	Non-Poaceae	False	False	False
+A0ABQ9M7J2	Hevea brasiliensis	Eudicots	Active	111	True	True		5	4.5045	Non-Poaceae	False	False	False
+A0ABR0CK71	Penstemon davidsonii	Eudicots	Active	91	False	False		5	5.49451	Non-Poaceae	False	False	False
+A0ABR0CV65	Penstemon davidsonii	Eudicots	Active	83	True	True		4	4.81928	Non-Poaceae	False	False	False
+A0ABR0DH60	Penstemon davidsonii	Eudicots	Active	77	True	True		4	5.19481	Non-Poaceae	False	False	False
+A0ABR0DJX6	Penstemon davidsonii	Eudicots	Active	85	True	True		4	4.70588	Non-Poaceae	False	False	False
+A0ABR0DPN6	Penstemon davidsonii	Eudicots	Active	69	False	False		1	1.44928	Non-Poaceae	False	False	False
+A0ABR0DPQ6	Penstemon davidsonii	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0ABR0DQG5	Penstemon davidsonii	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	False	False	False
+A0ABR0MCV5	Gossypium arboreum	Eudicots	Active	94	False	True		6	6.38298	Non-Poaceae	False	False	False
+A0ABR0MTX0	Gossypium arboreum	Eudicots	Active	72	True	True		5	6.94444	Non-Poaceae	True	False	True
+A0ABR0QFW8	Gossypium arboreum	Eudicots	Active	93	False	True		5	5.37634	Non-Poaceae	False	False	False
+A0ABR0QFZ0	Gossypium arboreum	Eudicots	Active	90	True	True		4	4.44444	Non-Poaceae	False	False	False
+A0ABR0QXQ0	Gossypium arboreum	Eudicots	Active	86	False	True		4	4.65116	Non-Poaceae	False	False	False
+A0ABR0UA67	Rehmannia glutinosa	Eudicots	Active	69	True	True		4	5.7971	Non-Poaceae	False	False	False
+A0ABR0VMN0	Rehmannia glutinosa	Eudicots	Active	85	True	True		4	4.70588	Non-Poaceae	False	False	False
+A0ABR0VNE6	Rehmannia glutinosa	Eudicots	Active	109	False	True		5	4.58716	Non-Poaceae	False	False	False
+A0ABR0XCD0	Rehmannia glutinosa	Eudicots	Active	95	False	True		5	5.26316	Non-Poaceae	True	False	True
+A0ABR0XD45	Rehmannia glutinosa	Eudicots	Active	96	False	True		4	4.16667	Non-Poaceae	False	False	False
+A0ABR2A644	Hibiscus sabdariffa	Eudicots	Active	91	True	True		5	5.49451	Non-Poaceae	True	True	True
+A0ABR2CAX4	Hibiscus sabdariffa	Eudicots	Active	94	True	True		4	4.25532	Non-Poaceae	False	False	False
+A0ABR2CHE8	Hibiscus sabdariffa	Eudicots	Active	91	False	False		6	6.59341	Non-Poaceae	False	True	True
+A0ABR2D222	Hibiscus sabdariffa	Eudicots	Active	105	False	True		5	4.7619	Non-Poaceae	False	False	False
+A0ABR2D4P5	Hibiscus sabdariffa	Eudicots	Active	50	False	False		0	0	Non-Poaceae	False	False	False
+A0ABR2D7H4	Hibiscus sabdariffa	Eudicots	Active	90	False	False		6	6.66667	Non-Poaceae	False	True	True
+A0ABR2MCR0	Platanthera guangdongensis	Monocots	Active	76	True	True		4	5.26316	Non-Poaceae	False	False	False
+A0ABR2MV26	Platanthera guangdongensis	Monocots	Active	107	False	True		5	4.6729	Non-Poaceae	False	True	True
+A0ABR2QV15	Hibiscus sabdariffa	Eudicots	Active	69	False	True		4	5.7971	Non-Poaceae	False	False	False
+A0ABR2QV70	Hibiscus sabdariffa	Eudicots	Active	106	False	True		4	3.77358	Non-Poaceae	False	False	False
+A0ABR2R4U2	Hibiscus sabdariffa	Eudicots	Active	98	False	True		4	4.08163	Non-Poaceae	False	False	False
+A0ABR2TAT5	Hibiscus sabdariffa	Eudicots	Active	71	True	True		4	5.6338	Non-Poaceae	False	False	False
+A0ABR2U374	Hibiscus sabdariffa	Eudicots	Active	96	False	True		6	6.25	Non-Poaceae	False	False	False
+A0ABS8RS36	Datura stramonium	Eudicots	Active	54	False	True		5	9.25926	Non-Poaceae	False	True	True
+A0ABS8RS73	Datura stramonium	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+A0ABS8RSC3	Datura stramonium	Eudicots	Active	98	False	True		5	5.10204	Non-Poaceae	False	True	True
+A0ABS8T1X9	Datura stramonium	Eudicots	Active	75	True	True		4	5.33333	Non-Poaceae	False	False	False
+A0ABS8VA73	Datura stramonium	Eudicots	Active	76	True	True		4	5.26316	Non-Poaceae	False	False	False
+A0ABU6QA05	Stylosanthes scabra	Eudicots	Active	73	False	True		5	6.84932	Non-Poaceae	False	False	False
+A0ABU6QA32	Stylosanthes scabra	Eudicots	Pseudo	86	False	False		5	5.81395	Non-Poaceae	True	True	True
+A0ABU6UMF8	Stylosanthes scabra	Eudicots	Active	106	False	True		6	5.66038	Non-Poaceae	False	False	False
+A0ABU6UR47	Stylosanthes scabra	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ABU6Y3N3	Stylosanthes scabra	Eudicots	Active	82	False	True		5	6.09756	Non-Poaceae	False	False	False
+A0ABU6Y3Q9	Stylosanthes scabra	Eudicots	Pseudo	88	False	False		6	6.81818	Non-Poaceae	True	True	True
+A0ABU6YFW9	Stylosanthes scabra	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ABY8TM83	Tetradesmus obliquus	Green algae	Active	29	False	False		0	0	Non-Poaceae	False	False	False
+A0ABY8U9A1	Tetradesmus obliquus	Green algae	Active	27	False	False		0	0	Non-Poaceae	False	False	False
+A0AC58S9Z3	Nicotiana tabacum	Eudicots	Active	68	False	False		4	5.88235	Non-Poaceae	False	False	False
+A0AC58UVK8	Nicotiana tabacum	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0ACB0IMA4	Trifolium pratense	Eudicots	Pseudo	27	False	False		0	0	Non-Poaceae	False	False	False
+A0ACB0JV58	Trifolium pratense	Eudicots	Pseudo	165	False	False		0	0	Non-Poaceae	False	False	False
+A0ACB0JYD4	Trifolium pratense	Eudicots	Active	86	False	False		4	4.65116	Non-Poaceae	False	False	False
+A0ACB0JZ58	Trifolium pratense	Eudicots	Active	116	False	True		6	5.17241	Non-Poaceae	True	True	True
+A0ACB0LMZ5	Trifolium pratense	Eudicots	Active	73	True	True		4	5.47945	Non-Poaceae	False	False	False
+A0ACB0M9Y4	Trifolium pratense	Eudicots	Active	100	False	False		8	8	Non-Poaceae	True	False	True
+A0ACB7GZN7	Manihot esculenta	Eudicots	Active	107	False	False		5	4.6729	Non-Poaceae	False	False	False
+A0ACB7HDQ0	Manihot esculenta	Eudicots	Active	118	False	True		6	5.08475	Non-Poaceae	False	False	False
+A0ACB7HDW9	Manihot esculenta	Eudicots	Active	103	True	True		5	4.85437	Non-Poaceae	False	False	False
+A0ACB7HEK2	Manihot esculenta	Eudicots	Active	121	False	True		5	4.13223	Non-Poaceae	False	False	False
+A0ACB7HHP0	Manihot esculenta	Eudicots	Pseudo	128	False	False		5	3.90625	Non-Poaceae	False	False	False
+A0ACB7W7F7	Dioscorea alata	Monocots	Active	94	False	True		4	4.25532	Non-Poaceae	False	False	False
+A0ACB7WHT5	Dioscorea alata	Monocots	Active	72	True	True		4	5.55556	Non-Poaceae	False	False	False
+A0ACB7WYC9	Vaccinium darrowii	Eudicots	Active	70	False	False		5	7.14286	Non-Poaceae	False	True	True
+A0ACB7XG06	Vaccinium darrowii	Eudicots	Active	78	True	True		4	5.12821	Non-Poaceae	False	False	False
+A0ACB7Y8V1	Vaccinium darrowii	Eudicots	Active	77	True	True		4	5.19481	Non-Poaceae	False	False	False
+A0ACB7YLV4	Vaccinium darrowii	Eudicots	Active	82	True	True		4	4.87805	Non-Poaceae	False	False	False
+A0ACB7YQW6	Vaccinium darrowii	Eudicots	Active	82	True	True		4	4.87805	Non-Poaceae	False	False	False
+A0ACB7ZI69	Vaccinium darrowii	Eudicots	Active	78	False	True		5	6.41026	Non-Poaceae	False	False	False
+A0ACB7ZJZ0	Vaccinium darrowii	Eudicots	Active	78	False	True		6	7.69231	Non-Poaceae	False	False	False
+A0ACB7ZKX2	Vaccinium darrowii	Eudicots	Active	105	True	True		5	4.7619	Non-Poaceae	False	False	False
+A0ACB8IKT9	Citrus sinensis	Eudicots	Active	92	False	True		7	7.6087	Non-Poaceae	False	False	False
+A0ACB8KGE5	Citrus sinensis	Eudicots	Active	99	False	True		5	5.05051	Non-Poaceae	False	False	False
+A0ACB8LAF8	Citrus sinensis	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0ACB8XVW0	Smallanthus sonchifolius	Eudicots	Active	77	False	True		4	5.19481	Non-Poaceae	False	False	False
+A0ACB8XXS5	Smallanthus sonchifolius	Eudicots	Active	68	False	False		2	2.94118	Non-Poaceae	False	False	False
+A0ACB8ZHY8	Arctium lappa	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACB8ZWV3	Arctium lappa	Eudicots	Active	95	False	False		6	6.31579	Non-Poaceae	True	True	True
+A0ACB9A7X2	Smallanthus sonchifolius	Eudicots	Active	83	True	True		4	4.81928	Non-Poaceae	False	False	False
+A0ACB9ADW4	Cichorium intybus	Eudicots	Active	81	False	False		3	3.7037	Non-Poaceae	True	False	True
+A0ACB9B1P2	Arctium lappa	Eudicots	Active	227	False	False		7	3.0837	Non-Poaceae	False	False	False
+A0ACB9CXZ0	Cichorium intybus	Eudicots	Active	79	True	True		4	5.06329	Non-Poaceae	False	False	False
+A0ACB9DBL6	Smallanthus sonchifolius	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0ACB9DX95	Cichorium intybus	Eudicots	Active	87	True	True		4	4.5977	Non-Poaceae	False	False	False
+A0ACB9E2A6	Cichorium intybus	Eudicots	Active	94	False	True		5	5.31915	Non-Poaceae	False	False	False
+A0ACB9E8N7	Smallanthus sonchifolius	Eudicots	Active	88	False	False		3	3.40909	Non-Poaceae	False	False	False
+A0ACB9EGQ1	Arctium lappa	Eudicots	Active	87	True	True		4	4.5977	Non-Poaceae	False	False	False
+A0ACB9F0G2	Cichorium intybus	Eudicots	Active	122	True	True		4	3.27869	Non-Poaceae	False	False	False
+A0ACB9FFT2	Arctium lappa	Eudicots	Active	121	False	True		6	4.95868	Non-Poaceae	True	False	True
+A0ACB9GZN4	Cichorium intybus	Eudicots	Active	144	False	False		4	2.77778	Non-Poaceae	False	False	False
+A0ACB9HMJ5	Smallanthus sonchifolius	Eudicots	Active	71	True	True		4	5.6338	Non-Poaceae	False	False	False
+A0ACB9IBQ6	Smallanthus sonchifolius	Eudicots	Active	79	False	False		4	5.06329	Non-Poaceae	True	False	True
+A0ACB9J4D5	Smallanthus sonchifolius	Eudicots	Active	102	False	False		4	3.92157	Non-Poaceae	False	False	False
+A0ACB9J7Z5	Smallanthus sonchifolius	Eudicots	Active	137	False	True		5	3.64964	Non-Poaceae	False	False	False
+A0ACB9K3V2	Smallanthus sonchifolius	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACB9K6G0	Smallanthus sonchifolius	Eudicots	Active	76	False	False		2	2.63158	Non-Poaceae	False	False	False
+A0ACB9KGP6	Bauhinia variegata	Eudicots	Active	161	False	True		9	5.59006	Non-Poaceae	False	False	False
+A0ACB9KGT2	Bauhinia variegata	Eudicots	Active	67	False	True		4	5.97015	Non-Poaceae	False	False	False
+A0ACB9KP74	Bauhinia variegata	Eudicots	Active	106	False	True		8	7.54717	Non-Poaceae	False	False	False
+A0ACB9KPI2	Bauhinia variegata	Eudicots	Active	93	False	True		4	4.30108	Non-Poaceae	False	False	False
+A0ACB9MMV9	Melastoma candidum	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACB9NZV6	Melastoma candidum	Eudicots	Active	135	False	True		8	5.92593	Non-Poaceae	True	False	True
+A0ACB9Q0Z5	Bauhinia variegata	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACB9QRS0	Melastoma candidum	Eudicots	Active	67	True	True		4	5.97015	Non-Poaceae	False	False	False
+A0ACB9ZIU2	Catharanthus roseus	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACC0ALR6	Catharanthus roseus	Eudicots	Active	1029	False	False		30	2.91545	Non-Poaceae	False	True	True
+A0ACC0APN2	Catharanthus roseus	Eudicots	Active	73	False	True		4	5.47945	Non-Poaceae	False	False	False
+A0ACC0BCH3	Catharanthus roseus	Eudicots	Active	88	True	True		4	4.54545	Non-Poaceae	False	False	False
+A0ACC0H1V6	Camellia lanceoleosa	Eudicots	Active	87	True	True		4	4.5977	Non-Poaceae	False	False	False
+A0ACC0IKF5	Camellia lanceoleosa	Eudicots	Active	78	True	True		4	5.12821	Non-Poaceae	False	False	False
+A0ACC0IL15	Camellia lanceoleosa	Eudicots	Active	68	False	False		5	7.35294	Non-Poaceae	False	True	True
+A0ACC0IT04	Camellia lanceoleosa	Eudicots	Pseudo	78	False	False		4	5.12821	Non-Poaceae	False	False	False
+A0ACC0LUE0	Rhododendron molle	Eudicots	Pseudo	89	False	False		5	5.61798	Non-Poaceae	False	True	True
+A0ACC0NPW6	Rhododendron molle	Eudicots	Active	79	False	True		8	10.1266	Non-Poaceae	False	False	False
+A0ACC0NQH1	Rhododendron molle	Eudicots	Active	141	True	True		5	3.5461	Non-Poaceae	False	False	False
+A0ACC0PG63	Rhododendron molle	Eudicots	Active	67	True	True		4	5.97015	Non-Poaceae	False	False	False
+A0ACC0Q5C6	Rhododendron molle	Eudicots	Active	111	True	True		5	4.5045	Non-Poaceae	False	False	False
+A0ACC0RRE1	Populus trichocarpa	Eudicots	Active	130	True	True		5	3.84615	Non-Poaceae	False	False	False
+A0ACC0RRI1	Populus trichocarpa	Eudicots	Active	144	True	True		4	2.77778	Non-Poaceae	False	False	False
+A0ACC0S7Q8	Populus trichocarpa	Eudicots	Active	87	True	True		5	5.74713	Non-Poaceae	True	False	True
+A0ACC0X7Y3	Pistacia integerrima	Eudicots	Active	105	False	True		5	4.7619	Non-Poaceae	False	False	False
+A0ACC0XER1	Pistacia integerrima	Eudicots	Pseudo	74	False	True		5	6.75676	Non-Poaceae	True	False	True
+A0ACC0ZI08	Pistacia integerrima	Eudicots	Active	67	True	True		5	7.46269	Non-Poaceae	True	False	True
+A0ACC0ZKT4	Pistacia integerrima	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0ACC1CB85	Pistacia atlantica	Eudicots	Active	67	True	True		5	7.46269	Non-Poaceae	True	False	True
+A0ACC1CBF5	Pistacia atlantica	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0ACC1XZN2	Melia azedarach	Eudicots	Active	69	False	False		3	4.34783	Non-Poaceae	False	False	False
+A0ACC1Y0H0	Melia azedarach	Eudicots	Active	84	True	True		4	4.7619	Non-Poaceae	False	False	False
+A0ACC1Y121	Melia azedarach	Eudicots	Active	128	False	True		5	3.90625	Non-Poaceae	False	False	False
+A0ACC1Y1K5	Melia azedarach	Eudicots	Active	96	False	True		4	4.16667	Non-Poaceae	False	False	False
+A0ACC1YUB5	Melia azedarach	Eudicots	Active	54	True	True		4	7.40741	Non-Poaceae	False	False	False
+A0ACC1YZJ9	Melia azedarach	Eudicots	Active	81	True	True		4	4.93827	Non-Poaceae	False	False	False
+A0ACC2BYW1	Diphasiastrum complanatum	Lycophytes and ferns	Active	83	True	True		4	4.81928	Non-Poaceae	False	False	False
+A0ACC2EH67	Diphasiastrum complanatum	Lycophytes and ferns	Active	70	False	False		5	7.14286	Non-Poaceae	False	True	True
+A0ACC2EH88	Diphasiastrum complanatum	Lycophytes and ferns	Active	53	False	False		4	7.54717	Non-Poaceae	False	True	True
+A0ACC2KVH4	Persea americana	Basal angiosperms	Active	100	True	True		5	5	Non-Poaceae	False	False	False
+A0ACC2LK65	Persea americana	Basal angiosperms	Active	61	True	True		4	6.55738	Non-Poaceae	False	False	False
+A0ACC3KUY2	Eucalyptus grandis	Eudicots	Active	83	True	True		4	4.81928	Non-Poaceae	False	False	False
+A0ACC3M986	Eucalyptus grandis	Eudicots	Active	87	True	True		4	4.5977	Non-Poaceae	False	False	False
+A0ACC4ANB8	Populus alba	Eudicots	Active	101	True	True		4	3.9604	Non-Poaceae	False	False	False
+A0ACC4ANU4	Populus alba	Eudicots	Active	97	False	True		6	6.18557	Non-Poaceae	True	True	True
+A0ACC4APL2	Populus alba	Eudicots	Active	99	False	True		4	4.0404	Non-Poaceae	False	False	False
+A0ACC4AZV5	Populus alba	Eudicots	Active	80	True	True		4	5	Non-Poaceae	False	False	False
+A0ACC4BBD7	Populus alba	Eudicots	Active	85	True	True		5	5.88235	Non-Poaceae	True	False	True
+A0ACD5TI00	Avena sativa	Monocots	Active	65	True	True		5	7.69231	Poaceae	False	False	False
+A0ACD5WNQ3	Avena sativa	Monocots	Active	30	False	False		4	13.3333	Poaceae	False	False	False
+A0ACD5WRX2	Avena sativa	Monocots	Active	75	False	True		4	5.33333	Poaceae	False	False	False
+A0ACD5WXB7	Avena sativa	Monocots	Pseudo	69	False	True		6	8.69565	Poaceae	False	True	True
+A0ACD5XG82	Avena sativa	Monocots	Pseudo	68	False	True		7	10.2941	Poaceae	False	False	False
+A0ACD5XL34	Avena sativa	Monocots	Pseudo	70	True	True		4	5.71429	Poaceae	False	False	False
+A0ACD5XQH8	Avena sativa	Monocots	Pseudo	68	False	True		7	10.2941	Poaceae	False	False	False
+A0ACD5Y3D1	Avena sativa	Monocots	Active	54	False	False		0	0	Poaceae	False	False	False
+A0ACD5YF21	Avena sativa	Monocots	Active	91	True	True		5	5.49451	Poaceae	False	False	False
+A0ACD5YKI4	Avena sativa	Monocots	Pseudo	68	False	True		7	10.2941	Poaceae	False	False	False
+A0ACD5YL45	Avena sativa	Monocots	Active	82	False	True		4	4.87805	Poaceae	False	False	False
+A0ACD5YLR2	Avena sativa	Monocots	Active	64	True	True		4	6.25	Poaceae	False	False	False
+A0ACD6AGX8	Avena sativa	Monocots	Pseudo	68	False	True		7	10.2941	Poaceae	False	False	False
+A2XHH8	Oryza sativa	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+A2XHI1	Oryza sativa	Monocots	Active	108	False	True	True	6	5.55556	Poaceae	False	True	True
+A2XHI5	Oryza sativa	Monocots	Active	88	True	True	True	4	4.54545	Poaceae	False	False	False
+A9PFA4	Populus trichocarpa	Eudicots	Active	78	True	True	True	4	5.12821	Non-Poaceae	False	False	False
+B6SUK0	Zea mays	Monocots	Pseudo	72	False	True	True	7	9.72222	Poaceae	True	False	True
+B9RA22	Ricinus communis	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+B9SIN7	Ricinus communis	Eudicots	Active	74	False	True		4	5.40541	Non-Poaceae	False	False	False
+B9SIN8	Ricinus communis	Eudicots	Active	103	False	True		6	5.82524	Non-Poaceae	False	False	False
+B9SIP2	Ricinus communis	Eudicots	Active	95	False	False		2	2.12766	Non-Poaceae	False	False	False
+B9SKF8	Ricinus communis	Eudicots	Active	87	True	True	True	4	4.5977	Non-Poaceae	False	False	False
+C5WRG5	Sorghum bicolor	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+C5WXQ4	Sorghum bicolor	Monocots	Active	100	True	True	True	5	5	Poaceae	False	False	False
+C5WXQ6	Sorghum bicolor	Monocots	Pseudo	74	False	True	True	8	10.8108	Poaceae	True	False	True
+C5YSL0	Sorghum bicolor	Monocots	Pseudo	31	False	False		0	0	Poaceae	False	False	False
+D7MGJ4	Arabidopsis lyrata	Eudicots	Active	118	True	True	True	4	3.38983	Non-Poaceae	False	False	False
+D7MR90	Arabidopsis lyrata	Eudicots	Active	90	False	False		4	4.44444	Non-Poaceae	False	True	True
+D8RZ15	Selaginella moellendorffii	Lycophytes and ferns	Active	65	True	True	True	4	6.15385	Non-Poaceae	False	False	False
+D8TNV9	Volvox carteri	Green algae	Active	174	False	False		0	0	Non-Poaceae	False	False	False
+F2DF43	Hordeum vulgare	Monocots	Active	72	True	True	True	4	5.55556	Poaceae	False	False	False
+F2DG57	Hordeum vulgare	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+F2DSN7	Hordeum vulgare	Monocots	Active	65	True	True	True	4	6.15385	Poaceae	False	False	False
+F2EH48	Hordeum vulgare	Monocots	Active	94	True	True	True	5	5.31915	Poaceae	False	False	False
+G7INX3	Medicago truncatula	Eudicots	Active	87	False	False		4	4.5977	Non-Poaceae	False	False	False
+G7IPJ0	Medicago truncatula	Eudicots	Pseudo	109	False	False		1	0.917431	Non-Poaceae	False	False	False
+G7IPJ2	Medicago truncatula	Eudicots	Active	115	False	True		5	4.34783	Non-Poaceae	False	False	False
+G7JCS0	Medicago truncatula	Eudicots	Active	115	False	True		10	8.69565	Non-Poaceae	True	False	True
+I0YU67	Coccomyxa subellipsoidea	Green algae	Active	216	False	False		1	0.462963	Non-Poaceae	False	False	False
+I0Z1T1	Coccomyxa subellipsoidea	Green algae	Active	97	False	False		0	0	Non-Poaceae	False	False	False
+I0Z430	Coccomyxa subellipsoidea	Green algae	Active	22	False	False		0	0	Non-Poaceae	False	False	False
+I1H4W4	Brachypodium distachyon	Monocots	Active	102	False	True	True	4	3.92157	Poaceae	False	False	False
+I1H4W5	Brachypodium distachyon	Monocots	Active	85	False	True	True	4	4.70588	Poaceae	False	False	False
+I1H4W7	Brachypodium distachyon	Monocots	Active	73	True	True	True	4	5.47945	Poaceae	False	False	False
+I1H4W8	Brachypodium distachyon	Monocots	Active	70	True	True	True	4	5.71429	Poaceae	False	False	False
+I1H4W9	Brachypodium distachyon	Monocots	Pseudo	70	False	True	True	7	10	Poaceae	False	True	True
+I1J6A8	Glycine max	Eudicots	Active	70	True	True	True	4	5.71429	Non-Poaceae	False	False	False
+I1LX49	Glycine max	Eudicots	Active	100	False	True	True	4	4	Non-Poaceae	False	False	False
+I1PBW6	Oryza glaberrima	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+I1PBW9	Oryza glaberrima	Monocots	Active	88	True	True	True	4	4.54545	Poaceae	False	False	False
+I1QW16	Oryza glaberrima	Monocots	Active	67	True	True		5	10.2041	Poaceae	False	False	False
+J3LPD7	Oryza brachyantha	Monocots	Active	55	False	False		2	3.63636	Poaceae	True	False	True
+K4AB17	Setaria italica	Monocots	Active	109	False	True	True	4	3.66972	Poaceae	False	False	False
+K4ABG3	Setaria italica	Monocots	Pseudo	73	False	True	True	5	6.84932	Poaceae	False	True	True
+K4ABI7	Setaria italica	Monocots	Active	88	True	True	True	5	5.68182	Poaceae	False	False	False
+K4ABP9	Setaria italica	Monocots	Active	81	False	True	True	5	6.17284	Poaceae	False	False	False
+K4ABQ1	Setaria italica	Monocots	Pseudo	73	False	True	True	5	6.84932	Poaceae	False	True	True
+K4ABX4	Setaria italica	Monocots	Pseudo	69	False	True	True	7	10.1449	Poaceae	True	False	True
+K4ABY5	Setaria italica	Monocots	Active	63	True	True	True	4	6.34921	Poaceae	False	False	False
+K4B2A1	Solanum lycopersicum	Eudicots	Active	95	False	True	True	6	6.31579	Non-Poaceae	False	True	True
+K7L5D3	Glycine max	Eudicots	Active	136	False	True		10	7.35294	Non-Poaceae	False	True	True
+K7L7D7	Glycine max	Eudicots	Active	90	False	False		4	4.44444	Non-Poaceae	False	False	False
+K7LAK3	Glycine max	Eudicots	Active	72	True	True	True	4	5.55556	Non-Poaceae	False	False	False
+K7LXW0	Glycine max	Eudicots	Active	105	False	True	True	4	3.80952	Non-Poaceae	False	False	False
+K7M9R8	Glycine max	Eudicots	Active	159	False	True		7	4.40252	Non-Poaceae	False	False	False
+K7M9S1	Glycine max	Eudicots	Active	116	False	True		7	6.03448	Non-Poaceae	False	False	False
+K7VCW5	Zea mays	Monocots	Active	99	False	True		4	4.0404	Poaceae	False	False	False
+K7VHC2	Zea mays	Monocots	Active	96	True	True	True	7	7.29167	Poaceae	True	False	True
+K7VXY4	Zea mays	Monocots	Active	63	True	True	True	5	7.93651	Poaceae	False	False	False
+M1A2U8	Solanum tuberosum	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+M1AXU4	Solanum tuberosum	Eudicots	Active	61	False	False		0	0	Non-Poaceae	False	False	False
+M1AXU6	Solanum tuberosum	Eudicots	Active	98	False	True	True	5	5.10204	Non-Poaceae	False	True	True
+M4DBK4	Brassica campestris	Eudicots	Active	148	True	True	True	4	2.7027	Non-Poaceae	False	False	False
+M4E673	Brassica campestris	Eudicots	Active	113	False	False		4	3.53982	Non-Poaceae	False	True	True
+M4ESZ9	Brassica campestris	Eudicots	Active	108	False	False		4	3.7037	Non-Poaceae	False	True	True
+M4EUE8	Brassica campestris	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+M5VZ51	Prunus persica	Eudicots	Active	119	False	True	True	6	5.04202	Non-Poaceae	False	False	False
+M5W2S5	Prunus persica	Eudicots	Active	102	False	False		5	4.90196	Non-Poaceae	False	False	False
+M5X0D9	Prunus persica	Eudicots	Active	74	True	True	True	4	5.40541	Non-Poaceae	False	False	False
+M5XIN3	Prunus persica	Eudicots	Active	70	False	False		5	7.14286	Non-Poaceae	True	False	True
+M7ZG79	Triticum urartu	Monocots	Active	66	True	True	True	4	6.06061	Poaceae	False	False	False
+Q75LQ1	Oryza sativa	Monocots	Pseudo	84	False	True	True	5	5.95238	Poaceae	False	False	False
+Q7XJE5	Arabidopsis thaliana	Eudicots	Active	115	True	True	True	4	3.47826	Non-Poaceae	False	False	False
+Q7XJE6	Arabidopsis thaliana	Eudicots	Active	79	True	True	True	4	5.06329	Non-Poaceae	False	False	False
+Q9FMG1	Arabidopsis thaliana	Eudicots	Active	89	False	False		4	4.49438	Non-Poaceae	False	True	True
+R0F4K5	Capsella rubella	Eudicots	Active	129	True	True	True	5	3.87597	Non-Poaceae	True	False	True
+R0GPG4	Capsella rubella	Eudicots	Active	82	True	True	True	4	4.87805	Non-Poaceae	False	False	False
+R0GPQ5	Capsella rubella	Eudicots	Active	80	False	False		4	5	Non-Poaceae	False	True	True
+S8EAA8	Genlisea aurea	Eudicots	Active	66	True	True	True	4	6.06061	Non-Poaceae	False	False	False
+U5CXH3	Amborella trichopoda	Basal angiosperms	Active	93	True	True	True	4	4.30108	Non-Poaceae	False	False	False
+V4KMF6	Eutrema salsugineum	Eudicots	Active	80	True	True	True	4	5	Non-Poaceae	False	False	False
+V4KVR5	Eutrema salsugineum	Eudicots	Active	88	False	False		4	4.54545	Non-Poaceae	False	True	True
+V4MP61	Eutrema salsugineum	Eudicots	Active	147	True	True	True	4	2.72109	Non-Poaceae	False	False	False
+V4SEH0	Citrus clementina	Eudicots	Active	99	False	True	True	5	5.05051	Non-Poaceae	False	False	False
+V4SIZ2	Citrus clementina	Eudicots	Active	44	False	False		2	4.54545	Non-Poaceae	False	False	False
+V4VD22	Citrus clementina	Eudicots	Active	81	True	True	True	4	4.93827	Non-Poaceae	False	False	False
+V7BTN0	Phaseolus vulgaris	Eudicots	Active	122	False	True		4	3.27869	Non-Poaceae	False	False	False
+V7BV04	Phaseolus vulgaris	Eudicots	Active	122	False	True		4	3.27869	Non-Poaceae	False	False	False
+V7CQ98	Phaseolus vulgaris	Eudicots	Active	94	False	True	True	4	4.25532	Non-Poaceae	False	False	False
+W0U0F4	Triticum urartu	Monocots	Active	67	True	True	True	5	7.46269	Poaceae	False	False	False
+W1P244	Amborella trichopoda	Basal angiosperms	Active	73	True	True	True	4	5.47945	Non-Poaceae	False	False	False
+W9R3G3	Morus notabilis	Eudicots	Active	71	False	False		1	1.40845	Non-Poaceae	False	False	False
+W9R5Z1	Morus notabilis	Eudicots	Active	110	True	True	True	4	3.63636	Non-Poaceae	False	False	False
+W9SC54	Morus notabilis	Eudicots	Active	77	True	True	True	5	6.49351	Non-Poaceae	False	False	False

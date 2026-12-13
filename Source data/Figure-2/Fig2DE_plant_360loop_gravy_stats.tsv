@@ -1,0 +1,2 @@
+feature	comparison	n_active	n_pseudo	median_active	median_pseudo	mean_active	mean_pseudo	protein_p	species_n	species_median_diff	species_p	q25_active	q75_active	min_active	max_active	q25_pseudo	q75_pseudo	min_pseudo	max_pseudo
+loop360_kd_gravy	All plants (Active vs Pseudo)	1370	97	0.3875	0.055	0.188935	-0.0170103	7.6207e-05	62	-0.252	0.00482481	-0.225	0.67	-2.292	1.45	-0.253	0.305	-2.22	1.03

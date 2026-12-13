@@ -1,0 +1,1556 @@
+acc	clade	status	in_prodomain	in_360loop	in_full_length	pro_run_lt50	loop_mean_plddt	loop_pct_lt50
+A0A022PQ96	Eudicots	Active	True	True	True	66	37.1505	95
+A0A022PW76	Eudicots	Active	True	True	True	28	52.0568	63.1579
+A0A022PZ38	Eudicots	Active	True	True	True	10	43.9062	78.125
+A0A022RFH8	Eudicots	Active	True	False	False	28		
+A0A022RMZ8	Eudicots	Active	True	True	True	4	47.5617	63.3333
+A0A061DV10	Eudicots	Active	True	True	True	29	43.6404	66.6667
+A0A061DWW1	Eudicots	Active	True	False	False	13		
+A0A061E359	Eudicots	Active	True	False	False	50		
+A0A061E929	Eudicots	Active	True	True	True	30	48.9805	55
+A0A061E940	Eudicots	Active	True	True	True	15	53.776	15
+A0A061FZR1	Eudicots	Active	True	True	True	37	42.4039	95.6522
+A0A061G040	Eudicots	Active	True	True	True	15	40.6179	93.9394
+A0A067JF71	Eudicots	Active	True	True	True	38	40.7292	96
+A0A067K1H5	Eudicots	Active	True	True	True	13	40.9439	100
+A0A067KXH3	Eudicots	Active	True	True	True	63	58.1035	5.88235
+A0A067KXN3	Eudicots	Active	True	True	True	21	50.7071	70.5882
+A0A067L8T0	Eudicots	Active	True	True	True	8	44.9128	72.2222
+A0A067L9W1	Eudicots	Active	True	True	True	46	48.9259	59.0909
+A0A068TM75	Eudicots	Active	True	True	True	46	49.0626	63.1579
+A0A068TMG8	Eudicots	Active	True	True	True	61	48.435	50
+A0A068TN36	Eudicots	Active	True	True	True	59	48.2065	60
+A0A068TPZ4	Eudicots	Active	True	True	True	31	51.9784	57.8947
+A0A068ULQ6	Eudicots	Active	True	True	True	36	43.1078	77.7778
+A0A068UZL2	Eudicots	Active	True	True	True	3	40.9592	95.8333
+A0A072TYB8	Eudicots	Active	True	True	True	28	39.4296	96.4286
+A0A072UNC8	Eudicots	Active	True	True	True	54	40.5343	100
+A0A077RQL6	Monocots	Active	True	True	True	23	37.2005	95.2381
+A0A077RY88	Monocots	Pseudo	True	True	True	28	38.288	100
+A0A078F671	Eudicots	Active	True	True	True	22	43.5714	72.4138
+A0A078GXV0	Eudicots	Active	True	True	True	17	50.6756	55.5556
+A0A078J970	Eudicots	Active	True	True	True	19	50.3711	55.5556
+A0A087GE14	Eudicots	Active	True	True	True	13	50.5354	46.1538
+A0A087GGK0	Eudicots	Active	True	True	True	41	43.602	71.4286
+A0A087GTE6	Eudicots	Active	True	True	True	14	41.0762	90.4762
+A0A087HKD9	Eudicots	Active	True	True	True	25	43.625	67.8571
+A0A087SFB4	Green algae	Active	True	True	True	74	28.225	100
+A0A0A0K220	Eudicots	Active	True	True	True	73	52.4965	29.4118
+A0A0A0KWD2	Eudicots	Active	True	True	True	57	50.6392	56
+A0A0A0L401	Eudicots	Active	True	True	True	35	36.4815	96.2963
+A0A0B0P1E4	Eudicots	Active	True	True	True	26	40.49	83.871
+A0A0B2S3L7	Eudicots	Active	True	True	True	47	39.125	100
+A0A0B2S4W6	Eudicots	Active	True	True	True	60	55.6319	31.25
+A0A0B2S9V4	Eudicots	Active	True	True	True	62	45.5967	71.4286
+A0A0D2MZE0	Eudicots	Active	True	False	False	26		
+A0A0D2NGK0	Eudicots	Active	True	False	False	24		
+A0A0D2QYN3	Eudicots	Active	True	False	False	37		
+A0A0D2RJS7	Eudicots	Active	True	True	True	22	47.7355	75
+A0A0D2RRF5	Eudicots	Active	True	True	True	19	54.6595	28.5714
+A0A0D2S996	Eudicots	Active	True	True	True	42	58.0511	27.7778
+A0A0D2T499	Eudicots	Active	True	False	False	26		
+A0A0D3A663	Eudicots	Active	True	True	True	103	45.6449	64.8649
+A0A0D3AYN3	Eudicots	Active	True	True	True	42	48.79	55.5556
+A0A0D3BF61	Eudicots	Active	True	True	True	63	56.2346	30.7692
+A0A0D3DYR9	Eudicots	Active	True	True	True	23	44.085	71.875
+A0A0D3FJA8	Monocots	Pseudo	True	True	True	26	38.19	95
+A0A0D3FJB0	Monocots	Active	True	True	True	67	35.8129	95.8333
+A0A0D3FJB4	Monocots	Active	False	True	False		44.8545	90
+A0A0D3HGQ3	Monocots	Active	True	True	True	1	42.5989	75
+A0A0D9VUS1	Monocots	Active	True	True	True	63	35.5682	95.4545
+A0A0D9XMK3	Monocots	Active	True	True	True	32	43.475	67.8571
+A0A0D9Z8A7	Monocots	Pseudo	True	True	True	26	38.2755	95
+A0A0D9Z8B1	Monocots	Active	True	True	True	27	36.3958	91.6667
+A0A0D9Z8B7	Monocots	Active	True	True	True	42	50.412	40
+A0A0E0BDW0	Monocots	Active	True	True	True	22	33.5936	96.4286
+A0A0E0D1G8	Monocots	Pseudo	True	True	True	27	40.165	95
+A0A0E0D1G9	Monocots	Active	True	True	True	28	37.2879	91.6667
+A0A0E0D1H0	Monocots	Active	False	True	False		35.9229	95.8333
+A0A0E0D1H2	Monocots	Active	True	True	True	61	51.3195	40
+A0A0E0EGL6	Monocots	Active	True	True	True	91	43.8171	67.8571
+A0A0E0GNJ0	Monocots	Pseudo	True	True	True	26	38.3825	95
+A0A0E0GNJ3	Monocots	Active	True	True	True	86	32.0463	100
+A0A0E0GNJ7	Monocots	Active	True	True	True	25	50.688	40
+A0A0E0IWL6	Monocots	Active	True	True	True	78	35.7396	96.4286
+A0A0E0KEI8	Monocots	Active	False	False	False			
+A0A0E0KEI9	Monocots	Active	False	True	False		50.6545	45
+A0A0E0MAV5	Monocots	Active	True	True	True	90	30.1596	100
+A0A0E0NVZ9	Monocots	Pseudo	True	True	True	26	40.0375	95
+A0A0E0NW01	Monocots	Active	True	True	True	32	34.665	95.8333
+A0A0E0NW06	Monocots	Active	True	True	True	37	35.947	100
+A0A0E0R2L2	Monocots	Active	True	True	True	29	44.815	64.2857
+A0A0K9NMK8	Monocots	Active	True	True	True	38	39.6415	96.2963
+A0A0K9NPF1	Monocots	Active	True	True	True	49	40.1368	90.9091
+A0A0K9P028	Monocots	Active	False	False	False			
+A0A0K9P7I0	Monocots	Active	True	True	True	58	41.7986	78.5714
+A0A0K9PH36	Monocots	Active	False	True	False		42.541	90
+A0A0K9PHB3	Monocots	Active	False	True	False		47.5204	70.8333
+A0A0K9PJ48	Monocots	Active	False	False	False			
+A0A0K9PU27	Monocots	Pseudo	False	True	False		48.4326	65.2174
+A0A0P0XYC7	Monocots	Active	True	True	True	68	40.9239	85.7143
+A0A0R0G3K1	Eudicots	Active	True	True	True	60	45.3979	78.5714
+A0A0R0G7L6	Eudicots	Active	True	False	False	60		
+A0A0R0IIB0	Eudicots	Active	True	True	True	46	41.7344	100
+A0A0S3R033	Eudicots	Active	True	True	True	60	55.0014	14.2857
+A0A0S3R069	Eudicots	Active	True	True	True	110	54.3375	37.5
+A0A0S3RVC8	Eudicots	Active	True	True	True	25	43.2038	76.9231
+A0A0S3S208	Eudicots	Active	True	False	False	43		
+A0A0S3S227	Eudicots	Active	True	True	True	48	46.9963	68.75
+A0A103S3Y5	Eudicots	Active	True	False	False	70		
+A0A103XUP7	Eudicots	Active	True	False	False	25		
+A0A103YKX7	Eudicots	Active	True	True	True	48	52.9942	33.3333
+A0A118JZY3	Eudicots	Active	True	True	True	33	41.9519	84.375
+A0A118K0T7	Eudicots	Active	True	False	False	43		
+A0A124SCD0	Eudicots	Active	True	True	True	88	45.4133	66.6667
+A0A150GSU3	Green algae	Active	False	True	False		33.9807	96.4286
+A0A151SWR1	Eudicots	Active	True	True	True	9	43.4082	67.8571
+A0A151T0H6	Eudicots	Active	False	False	False			
+A0A151T0I9	Eudicots	Active	True	False	False	45		
+A0A151T267	Eudicots	Active	True	False	False	120		
+A0A151T280	Eudicots	Active	True	True	True	61	44.1448	100
+A0A1B6QMU4	Monocots	Pseudo	True	True	True	7	35.7815	100
+A0A1D6K4U4	Monocots	Pseudo	True	True	True	7	33.238	100
+A0A1D6K4U8	Monocots	Active	True	True	True	36	54.1455	20
+A0A1E5UTT5	Monocots	Active	True	True	True	18	43.415	67.8571
+A0A1E5WIK8	Monocots	Pseudo	True	True	True	11	37.287	100
+A0A1E5WIL2	Monocots	Active	True	True	True	36	44.8285	95
+A0A1E5WIN4	Monocots	Active	True	True	True	35	39.283	95
+A0A1E5WJD0	Monocots	Active	True	False	False	18		
+A0A1J6IDC9	Eudicots	Active	True	True	True	27	53.8372	48
+A0A1J6IDS8	Eudicots	Active	True	False	False	12		
+A0A1J6JDU0	Eudicots	Active	True	True	True	25	42.79	75.8621
+A0A1J6JRL8	Eudicots	Active	True	True	True	57	55.3067	33.3333
+A0A1J7I0P3	Eudicots	Active	True	True	True	29	44.9043	73.3333
+A0A1Q3BU59	Eudicots	Active	True	True	True	20	46.744	64
+A0A1Q3BZT0	Eudicots	Active	True	True	True	29	40.3948	88.8889
+A0A1R3G2N0	Eudicots	Active	True	True	True	34	40.8083	95.8333
+A0A1R3HH96	Eudicots	Active	True	True	True	31	37.511	100
+A0A1R3IWS3	Eudicots	Active	True	False	False	51		
+A0A1R3IWS5	Eudicots	Active	True	True	True	15	44.4186	76.1905
+A0A1R3IWT7	Eudicots	Active	True	True	True	23	42.628	90
+A0A1R3JIX0	Eudicots	Active	True	True	True	26	41.0971	91.6667
+A0A1R3JJ21	Eudicots	Active	True	False	False	15		
+A0A1R3KIE3	Eudicots	Active	True	True	True	47	48.0945	65
+A0A1R3L677	Monocots	Active	False	True	False		48.059	52.381
+A0A1S2X9G1	Eudicots	Active	True	True	True	45	54.3374	57.8947
+A0A1S2X9G2	Eudicots	Active	True	True	True	43	41.0011	83.3333
+A0A1S2XBW4	Eudicots	Pseudo	True	True	True	98	37.3239	88.8889
+A0A1S2XNU6	Eudicots	Active	True	True	True	9	43.9561	64.2857
+A0A1S2YHB1	Eudicots	Active	True	True	True	56	44.9648	71.4286
+A0A1S2YI48	Eudicots	Active	True	True	True	62	50.5539	66.6667
+A0A1S3AWN8	Eudicots	Active	True	True	True	16	39.4841	96.2963
+A0A1S3BXB3	Eudicots	Active	True	True	True	27	44.2524	72
+A0A1S3VCA6	Eudicots	Active	True	True	True	62	50.3671	28.5714
+A0A1S3VCR6	Eudicots	Active	True	True	True	117	55.1962	37.5
+A0A1S3VI20	Eudicots	Active	True	True	True	45	52.9771	41.1765
+A0A1S3VLD4	Eudicots	Active	True	True	True	44	42.0483	72.2222
+A0A1S3VXZ9	Eudicots	Active	True	True	True	13	43.0558	76.9231
+A0A1S4B358	Eudicots	Active	True	True	True	63	58.7122	33.3333
+A0A1S4BAA4	Eudicots	Active	True	True	True	14	49.5848	56
+A0A1S4CJ33	Eudicots	Active	True	True	True	36	40.5392	92
+A0A1S4CLU4	Eudicots	Active	True	True	True	50	51.7644	55.5556
+A0A1S4CLX5	Eudicots	Active	True	True	True	53	54.4867	33.3333
+A0A1S4CMP0	Eudicots	Active	True	False	False	44		
+A0A1S4DST4	Eudicots	Active	True	True	True	35	38.944	92
+A0A1U7V7A1	Eudicots	Active	True	True	True	58	58.6756	33.3333
+A0A1U7W9C1	Eudicots	Active	True	True	True	39	40.4928	96
+A0A1U7WYM0	Eudicots	Active	True	True	True	27	52.438	44
+A0A1U7XG69	Eudicots	Active	True	True	True	13	50.396	56
+A0A1U7XGN6	Eudicots	Active	True	True	True	51	51.9333	55.5556
+A0A1U7XKA6	Eudicots	Active	True	True	True	58	52.1756	44.4444
+A0A1U7XQ17	Eudicots	Active	True	True	True	32	42.5266	79.3103
+A0A1U7XU80	Eudicots	Active	True	False	False	45		
+A0A1U8AQC9	Eudicots	Active	True	True	True	18	43.5664	76
+A0A1U8AX17	Eudicots	Active	True	True	True	59	44.5727	95.4545
+A0A1U8B2J4	Eudicots	Active	True	True	True	31	40.8337	92.5926
+A0A1U8BD33	Eudicots	Active	True	True	True	38	45.426	63.3333
+A0A1U8E604	Eudicots	Pseudo	True	True	True	117	41.6737	100
+A0A1U8GW29	Eudicots	Active	True	True	True	42	42.1568	92
+A0A1U8HMB2	Eudicots	Active	True	True	True	20	59.3114	9.52381
+A0A1U8IE80	Eudicots	Active	True	False	False	40		
+A0A1U8JNB9	Eudicots	Active	True	True	True	20	52.2075	35
+A0A1U8JU01	Eudicots	Active	True	True	True	20	56.5524	14.2857
+A0A1U8KSG2	Eudicots	Active	True	False	False	49		
+A0A1U8LM22	Eudicots	Active	True	False	False	17		
+A0A1U8LPX5	Eudicots	Active	True	True	True	27	40.9181	83.871
+A0A1U8M8W9	Eudicots	Active	True	False	False	43		
+A0A1U8NBZ4	Eudicots	Active	True	False	False	27		
+A0A1Y1IC29	Green algae	Active	True	True	True	78	46.0336	78.7879
+A0A1Z5S9H4	Monocots	Active	True	True	True	42	40.515	95
+A0A200QF95	Eudicots	Active	True	True	True	59	45.0024	80.9524
+A0A200QQM4	Eudicots	Active	True	True	True	28	44.5471	66.6667
+A0A218VTB9	Eudicots	Active	True	True	True	71	46.3542	58.3333
+A0A251QEN8	Eudicots	Active	False	True	False		46.1464	66.6667
+A0A251RZB5	Eudicots	Active	True	True	True	68	58.045	25
+A0A251S0X9	Eudicots	Active	True	True	True	39	39.3554	95.8333
+A0A251SX19	Eudicots	Active	True	True	True	56	50.0285	69.2308
+A0A251TAF3	Eudicots	Active	True	True	True	27	54.0058	33.3333
+A0A251TBI6	Eudicots	Active	True	True	True	15	53.4983	33.3333
+A0A251TVC1	Eudicots	Active	True	True	True	19	46.4452	71.4286
+A0A251TVU7	Eudicots	Active	True	True	True	22	40.4821	95.8333
+A0A251V6G9	Eudicots	Active	True	True	True	42	52.1562	46.1538
+A0A251VNJ6	Eudicots	Active	True	True	True	32	44.8376	69.697
+A0A2C9VI11	Eudicots	Active	True	True	True	36	42.605	70
+A0A2C9VJF1	Eudicots	Active	True	False	False	21		
+A0A2C9VQG5	Eudicots	Active	True	True	True	37	40.4891	91.3043
+A0A2C9WPM7	Eudicots	Active	True	True	True	26	40.5108	96
+A0A2G2VAK5	Eudicots	Active	True	False	False	47		
+A0A2G2VAL9	Eudicots	Pseudo	True	True	True	59	53.7313	43.75
+A0A2G2VAM1	Eudicots	Pseudo	True	False	False	93		
+A0A2G2VAS1	Eudicots	Active	True	False	False	35		
+A0A2G2VAU6	Eudicots	Active	True	False	False	53		
+A0A2G2VS93	Eudicots	Active	True	False	False	21		
+A0A2G2WTJ6	Eudicots	Active	True	True	True	35	39.9429	95.8333
+A0A2G2X617	Eudicots	Active	True	True	True	42	41.7008	92
+A0A2G2XT40	Eudicots	Active	True	True	True	17	46.7367	63.3333
+A0A2G2XY81	Eudicots	Active	False	False	False			
+A0A2G2Y325	Eudicots	Pseudo	True	False	False	44		
+A0A2G2Y336	Eudicots	Active	True	False	False	53		
+A0A2G2Y337	Eudicots	Active	True	False	False	49		
+A0A2G2Y375	Eudicots	Active	True	True	True	17	55.1033	33.3333
+A0A2G2ZJF8	Eudicots	Active	False	True	False		46.006	60
+A0A2G2ZJH4	Eudicots	Active	True	True	True	33	39.0067	95.8333
+A0A2G3AM36	Eudicots	Active	True	False	False	13		
+A0A2G5CMJ1	Eudicots	Active	True	True	True	16	43.1736	92
+A0A2G5DIX1	Eudicots	Active	True	True	True	34	38.823	90
+A0A2G9G2B7	Eudicots	Active	True	True	True	22	44.543	74.0741
+A0A2G9GE51	Eudicots	Active	True	True	True	7	42.5825	85
+A0A2G9GEC2	Eudicots	Active	True	False	False	60		
+A0A2G9GUB1	Eudicots	Active	True	True	True	54	46.9935	70
+A0A2G9H0D4	Eudicots	Active	True	True	True	22	42.9311	68.4211
+A0A2G9HMK1	Eudicots	Active	True	True	True	8	41.011	79.3103
+A0A2G9HVA5	Eudicots	Active	True	False	False	51		
+A0A2G9HVA7	Eudicots	Pseudo	True	False	False	35		
+A0A2G9HVA8	Eudicots	Active	True	True	True	42	46.9405	65
+A0A2H5Q7K8	Eudicots	Active	True	True	True	30	41.19	71.7949
+A0A2H5Q9W8	Eudicots	Active	True	False	False	58		
+A0A2H5QSI3	Eudicots	Active	True	True	True	25	45.8694	83.3333
+A0A2I0ACN5	Monocots	Active	True	True	True	16	40.3367	95.8333
+A0A2I0L3J5	Eudicots	Active	True	True	True	14	45.4082	67.8571
+A0A2I0WZV5	Monocots	Active	True	True	True	54	44.995	100
+A0A2I0X0Y0	Monocots	Active	True	True	True	15	40.4104	96
+A0A2I4EIG8	Eudicots	Active	True	True	True	9	39.7604	100
+A0A2I4EMA6	Eudicots	Active	True	True	True	41	47.7525	70
+A0A2I4EMB0	Eudicots	Active	True	True	True	39	46.9835	70
+A0A2I4EMB1	Eudicots	Active	True	True	True	84	49.445	70
+A0A2I4EMB2	Eudicots	Active	True	True	True	69	54.2025	40
+A0A2I4EMB4	Eudicots	Active	True	True	True	28	41.923	80
+A0A2I4FYZ4	Eudicots	Active	True	False	False	74		
+A0A2I4HAA6	Eudicots	Active	True	True	True	74	56.9621	33.3333
+A0A2J7ZSS0	Green algae	Active	False	True	False		34.4161	96.4286
+A0A2K1IGD5	Bryophytes	Active	True	True	True	169	41.462	95
+A0A2K1J4E1	Bryophytes	Active	True	True	True	28	44.4677	69.2308
+A0A2K1X3J6	Eudicots	Active	True	False	False	60		
+A0A2K1X3J7	Eudicots	Active	True	True	True	37	47.9671	76.4706
+A0A2K1X3K5	Eudicots	Active	True	True	True	37	59.8953	5.88235
+A0A2K1YC72	Eudicots	Active	True	True	True	51	42.6538	83.3333
+A0A2K2D0W7	Monocots	Active	True	True	True	48	42.6603	73.3333
+A0A2K3D3W9	Green algae	Active	True	True	True	73	35.9573	90.9091
+A0A2P5C4G1	Eudicots	Active	True	True	True	56	38.0285	95
+A0A2P5C4H4	Eudicots	Active	True	True	True	77	42.7976	90.4762
+A0A2P5CD02	Eudicots	Active	True	True	True	17	46.3816	80
+A0A2P5DCU9	Eudicots	Active	True	True	True	37	41.4121	91.6667
+A0A2P5E8N3	Eudicots	Active	True	True	True	77	46.749	80.9524
+A0A2P5E8N9	Eudicots	Active	True	True	True	38	38.9726	91.3043
+A0A2P5F3U1	Eudicots	Active	True	True	True	34	44.0787	70.8333
+A0A2P5FPQ2	Eudicots	Active	True	True	True	18	46.4808	68
+A0A2P5XUK0	Eudicots	Active	True	True	True	40	59.0106	22.2222
+A0A2P6PR12	Eudicots	Active	True	True	True	59	58.1205	9.52381
+A0A2P6PR15	Eudicots	Active	True	False	False	92		
+A0A2P6Q4W8	Eudicots	Active	True	False	False	39		
+A0A2P6SEI4	Eudicots	Active	True	True	True	23	43.129	74.359
+A0A2P6SEJ5	Eudicots	Active	True	True	True	54	35.8661	100
+A0A2P6SEJ9	Eudicots	Pseudo	True	True	True	48	51.3521	36.8421
+A0A2P6SEM2	Eudicots	Active	True	False	False	17		
+A0A2P6SEN6	Eudicots	Pseudo	True	False	False	39		
+A0A2P6SM10	Eudicots	Active	True	True	True	26	44.8183	65.2174
+A0A2P6TG10	Green algae	Active	True	False	False	175		
+A0A2P6TGU1	Green algae	Active	True	True	True	153	43.1356	73.5294
+A0A2P6VI06	Green algae	Active	True	True	True	131	37.3286	92.8571
+A0A2R6QPL2	Eudicots	Active	True	True	True	17	44.4096	79.1667
+A0A2R6R1W0	Eudicots	Active	True	True	True	41	49.5844	77.7778
+A0A2R6RC92	Eudicots	Active	True	True	True	64	43.1257	100
+A0A2R6RGS3	Eudicots	Active	True	False	False	49		
+A0A2R6RR02	Eudicots	Active	True	True	True	10	42.2804	75
+A0A2R6RWK0	Eudicots	Active	True	True	True	22	46.1483	62.5
+A0A2R6WX59	Bryophytes	Active	True	True	True	31	47.8217	47.8261
+A0A2T7C9P3	Monocots	Active	True	True	True	16	44.7168	64.2857
+A0A2T7CBX1	Monocots	Active	True	True	True	37	55.968	25
+A0A2T7CBY2	Monocots	Active	True	True	True	30	38.7375	95
+A0A2T7CBY6	Monocots	Pseudo	True	True	True	8	35.611	95
+A0A2T7CBY8	Monocots	Active	True	True	True	44	38.1485	95
+A0A2U1KBZ4	Eudicots	Active	True	False	False	82		
+A0A2U1LVH8	Eudicots	Active	True	True	True	11	44.7194	58.0645
+A0A2U1LVI2	Eudicots	Active	True	True	True	15	49.4771	51.6129
+A0A2U1M7W0	Eudicots	Active	False	False	False			
+A0A2U1MYY4	Eudicots	Active	True	True	True	10	54.1177	38.4615
+A0A2U1NH20	Eudicots	Active	True	True	True	35	50.5225	58.3333
+A0A2U1P7F7	Eudicots	Active	True	True	True	51	51.7717	33.3333
+A0A2U1PKI7	Eudicots	Active	True	True	True	11	53.8493	42.8571
+A0A2U1QBI4	Eudicots	Active	False	True	False		51.535	37.5
+A0A2V0PFG6	Green algae	Active	True	True	True	52	33.9837	93.4783
+A0A2Z6LYA2	Eudicots	Active	True	True	True	40	40.9193	85.7143
+A0A2Z6MLA5	Eudicots	Active	False	True	False		36.6922	94.4444
+A0A2Z6MRQ7	Eudicots	Active	True	True	True	38	40.0448	100
+A0A2Z6N4M7	Eudicots	Active	True	True	True	194	37.7547	88.2353
+A0A2Z6NCT8	Eudicots	Active	True	False	False	65		
+A0A2Z6PHA6	Eudicots	Active	True	True	True	11	43.6943	67.8571
+A0A2Z7B9I9	Eudicots	Active	True	True	True	31	45.9188	65.3846
+A0A2Z7BRT1	Eudicots	Active	True	False	False	40		
+A0A2Z7D5T0	Eudicots	Active	True	False	False	34		
+A0A2Z7DD78	Eudicots	Active	True	True	True	19	42.3254	78.5714
+A0A314KYQ9	Eudicots	Active	True	True	True	21	42.41	92
+A0A314LCB2	Eudicots	Active	True	False	False	44		
+A0A314LEY0	Eudicots	Active	True	True	True	48	55.0589	33.3333
+A0A314UAT4	Eudicots	Active	True	True	True	41	43.2092	74.359
+A0A314UNB3	Eudicots	Active	False	True	False		47.3535	52.1739
+A0A314UPI8	Eudicots	Active	True	True	True	26	40.0635	95.6522
+A0A314URS5	Eudicots	Active	True	True	True	43	38.1825	83.3333
+A0A314Z3E5	Eudicots	Active	False	True	False		52.075	40
+A0A328D1F7	Eudicots	Active	True	True	True	37	47.2573	63.6364
+A0A328DTJ4	Eudicots	Active	True	True	True	36	38.5713	96.6667
+A0A328DUT4	Eudicots	Active	True	True	True	52	55.5833	50
+A0A328E4I5	Eudicots	Active	True	False	False	16		
+A0A371EMB2	Eudicots	Active	True	False	False	40		
+A0A371I2L4	Eudicots	Active	True	True	True	11	42.3569	96.5517
+A0A383V5B5	Green algae	Active	True	True	True	77	34.322	98
+A0A383VCD7	Green algae	Active	False	False	False			
+A0A383W573	Green algae	Active	True	True	True	76	33.1759	93.4783
+A0A388JMG5	Green algae	Active	False	False	False			
+A0A388JMN1	Green algae	Active	False	False	False			
+A0A388K3K4	Green algae	Active	True	True	True	34	47.0389	64.8649
+A0A392M6X6	Eudicots	Active	True	False	False	95		
+A0A392M7A1	Eudicots	Active	False	True	False		54.8425	25
+A0A3B5Y197	Monocots	Active	True	True	True	23	41.7293	82.7586
+A0A3B5Y7A2	Monocots	Active	True	True	True	42	52.117	30
+A0A3B5YXK4	Monocots	Active	True	True	True	20	43.1697	72.4138
+A0A3B5Z6I9	Monocots	Active	True	True	True	41	53.599	20
+A0A3B5ZV33	Monocots	Active	True	True	True	22	44.5952	65.5172
+A0A3B6A264	Monocots	Active	True	True	True	42	55.5205	20
+A0A3B6EFW0	Monocots	Active	True	True	True	21	37.2871	95.2381
+A0A3B6ENI2	Monocots	Pseudo	True	True	True	28	36.4065	100
+A0A3B6GRZ7	Monocots	Active	True	True	True	23	37.46	95.2381
+A0A3B6HYW5	Monocots	Active	True	True	True	28	43.5429	91.6667
+A0A3B6IM95	Monocots	Active	True	True	True	32	45.0725	75
+A0A3B6JF60	Monocots	Active	True	True	True	26	46.1575	79.1667
+A0A3B6JQ28	Monocots	Pseudo	True	True	True	11	38.891	90
+A0A3B6MNT5	Monocots	Active	True	True	True	23	53.3317	25
+A0A3L6S614	Monocots	Active	True	True	True	38	51.2165	35
+A0A3L6S6U2	Monocots	Active	True	True	True	22	40.1555	95
+A0A3L6S9J4	Monocots	Pseudo	True	True	True	9	35.4455	100
+A0A3L6THS1	Monocots	Active	True	True	True	24	39.474	95
+A0A3L6TRG6	Monocots	Active	True	True	True	57	39.656	95
+A0A3N7FUA2	Eudicots	Active	True	True	True	45	41.83	82.1429
+A0A3N7G435	Eudicots	Active	False	True	False		51.5359	58.8235
+A0A3N7HT51	Eudicots	Active	True	True	True	32	46.1941	76.4706
+A0A3Q7EJD0	Eudicots	Active	True	True	True	30	39.6033	96.6667
+A0A3Q7ER59	Eudicots	Active	True	False	False	46		
+A0A3Q7GBA2	Eudicots	Active	True	True	True	33	43.452	76
+A0A3Q7GNR8	Eudicots	Active	True	True	True	36	40.0615	92.3077
+A0A3S3MBM8	Basal angiosperms	Active	True	True	True	11	45.7176	68
+A0A3S3N205	Basal angiosperms	Active	True	False	False	3		
+A0A3S3NFR9	Basal angiosperms	Active	True	False	False	18		
+A0A3S3PAN3	Basal angiosperms	Active	True	True	True	2	51.679	51.7241
+A0A3S4P7R6	Basal angiosperms	Active	True	True	True	34	33.7791	88.5714
+A0A443P9G2	Basal angiosperms	Active	True	True	True	17	44.4336	72
+A0A443Q4K4	Basal angiosperms	Active	True	False	False	22		
+A0A443Q4M3	Basal angiosperms	Active	True	False	False	34		
+A0A444WZ20	Eudicots	Active	True	True	True	32	40.3668	84.2105
+A0A445BAK2	Eudicots	Active	True	True	True	23	44.5905	80.9524
+A0A445BAK7	Eudicots	Pseudo	True	False	False	80		
+A0A445BAL6	Eudicots	Active	True	True	True	35	45.9621	73.6842
+A0A445CUR1	Eudicots	Active	True	True	True	33	47.2761	60.7143
+A0A445DMT2	Eudicots	Active	True	True	True	56	52.9471	52.9412
+A0A445E792	Eudicots	Active	True	True	True	63	55.4696	17.3913
+A0A445GPE3	Eudicots	Active	True	True	True	81	49.4193	78.5714
+A0A445GPP6	Eudicots	Active	True	True	True	42	49.1544	75
+A0A445HBB9	Eudicots	Active	True	True	True	63	37.7894	88.8889
+A0A445JBD5	Eudicots	Active	True	False	False	26		
+A0A445JG61	Eudicots	Active	True	True	True	36	47.8805	68.4211
+A0A445JNU1	Eudicots	Active	True	True	True	15	43.2427	70
+A0A445M0U9	Eudicots	Active	True	True	True	12	46.0169	59.375
+A0A452YVA8	Monocots	Active	True	True	True	59	42.1755	75.8621
+A0A453A3E6	Monocots	Active	True	True	True	43	53.5025	20
+A0A453GDD3	Monocots	Pseudo	True	True	True	28	38.156	100
+A0A453HCR8	Monocots	Active	True	True	True	28	46.1271	75
+A0A453JBW4	Monocots	Pseudo	True	True	True	15	40.7655	95
+A0A453JZT0	Monocots	Active	True	True	True	22	48.1375	62.5
+A0A484KRT1	Eudicots	Active	True	True	True	45	50.2544	61.1111
+A0A484L992	Eudicots	Active	True	True	True	14	41.5255	79.3103
+A0A484LMC3	Eudicots	Active	True	True	True	21	40.1539	85.7143
+A0A484MB04	Eudicots	Active	True	True	True	29	36.891	96.6667
+A0A484ML92	Eudicots	Active	True	False	False	38		
+A0A498IXS7	Eudicots	Active	True	False	False	63		
+A0A498J064	Eudicots	Pseudo	True	False	False	86		
+A0A498J0N0	Eudicots	Active	True	True	True	61	49.61	60
+A0A498JCS6	Eudicots	Active	True	True	True	33	42.3567	76.1905
+A0A498JMH0	Eudicots	Active	True	True	True	43	34.0596	100
+A0A498JWR6	Eudicots	Active	True	True	True	233	43.3959	76.4706
+A0A498K215	Eudicots	Active	True	True	True	63	45.1067	66.6667
+A0A498K3Q8	Eudicots	Active	True	False	False	41		
+A0A498KH53	Eudicots	Active	True	True	True	13	39.8405	82.5
+A0A498KSL2	Eudicots	Active	True	True	True	33	44.1174	82.6087
+A0A4D6KIL2	Eudicots	Active	True	True	True	59	32.2128	100
+A0A4D6L6L1	Eudicots	Active	True	True	True	61	42.2857	100
+A0A4D6L6Q2	Eudicots	Active	True	False	False	114		
+A0A4P1QPI5	Eudicots	Active	True	True	True	40	44.3733	77.7778
+A0A4P1QRZ8	Eudicots	Active	True	False	False	104		
+A0A4P1RLM8	Eudicots	Active	True	True	True	41	47.0319	68.75
+A0A4P1RLY9	Eudicots	Pseudo	True	True	True	64	53.387	20
+A0A4P1RM29	Eudicots	Pseudo	True	True	True	102	49.276	50
+A0A4S4E215	Eudicots	Active	True	True	True	17	44.7152	64
+A0A4S4EFY8	Eudicots	Active	True	False	False	7		
+A0A4S4EUT7	Eudicots	Pseudo	True	False	False	67		
+A0A4S8IE43	Monocots	Active	False	False	False			
+A0A4S8JMH3	Monocots	Active	True	False	False	69		
+A0A4S8JQJ8	Monocots	Active	True	True	True	10	45.2032	68
+A0A4S8JQM7	Monocots	Active	True	True	True	32	43.992	92
+A0A4U6T011	Monocots	Active	True	True	True	19	42.7079	75
+A0A4U6T2J6	Monocots	Active	True	True	True	28	36.1945	95
+A0A4U6T509	Monocots	Pseudo	True	True	True	14	37.332	84
+A0A4U6T526	Monocots	Active	True	True	True	40	49.0405	45
+A0A4U6T538	Monocots	Pseudo	True	True	True	19	40.263	90
+A0A4U6T6R0	Monocots	Active	True	True	True	33	38.9635	95
+A0A4V3WQL1	Eudicots	Active	True	True	True	39	39.5333	94.4444
+A0A4V4H2J3	Monocots	Active	True	False	False	42		
+A0A4Y7JK55	Eudicots	Active	False	True	False		45.373	85
+A0A4Y7KAA5	Eudicots	Active	True	True	True	25	45.1056	70.3704
+A0A540KV16	Eudicots	Active	True	True	True	62	47.6665	80
+A0A540KVC1	Eudicots	Active	True	False	False	61		
+A0A540MBW3	Eudicots	Active	True	True	True	35	40.7076	82.3529
+A0A540MBW8	Eudicots	Active	True	True	True	34	45.6409	69.5652
+A0A540MHI0	Eudicots	Active	True	True	True	31	40.32	79.4872
+A0A540MIG1	Eudicots	Active	True	True	True	30	43.77	83.3333
+A0A540NG55	Eudicots	Active	True	True	True	83	48.1359	76.4706
+A0A540NG65	Eudicots	Active	True	True	True	82	51.3018	52.9412
+A0A565AUM1	Eudicots	Active	False	True	False		45.5651	65.7143
+A0A565C6R3	Eudicots	Active	True	True	True	10	40.9305	90
+A0A5A7PBS0	Eudicots	Active	True	True	True	22	54.5873	45.4545
+A0A5A7QVW8	Eudicots	Active	True	True	True	9	39.1746	83.3333
+A0A5A7QZI8	Eudicots	Active	False	True	False		50.0636	42.8571
+A0A5B6VFR7	Eudicots	Active	True	True	True	33	36.1909	82.6087
+A0A5B6VK84	Eudicots	Active	True	True	True	29	44.5832	70.9677
+A0A5B6WMY3	Eudicots	Active	True	True	True	19	38.5015	90
+A0A5B6WNZ2	Eudicots	Active	True	True	True	20	50.578	33.3333
+A0A5B6X406	Eudicots	Active	True	False	False	52		
+A0A5B8MEG7	Green algae	Active	True	True	True	17	32.9995	92.3077
+A0A5C7HAD9	Eudicots	Active	True	False	False	6		
+A0A5C7HAP7	Eudicots	Active	True	True	True	39	48.8911	78.9474
+A0A5C7HAX5	Eudicots	Active	True	False	False	29		
+A0A5C7HBN2	Eudicots	Active	True	True	True	76	45.37	85.7143
+A0A5C7HZW8	Eudicots	Active	True	True	True	27	48.8307	65.5172
+A0A5D2BLP0	Eudicots	Active	True	True	True	26	44.7681	74.1935
+A0A5D2DG94	Eudicots	Active	True	True	True	20	40.734	90
+A0A5D2DI38	Eudicots	Active	True	True	True	20	58.809	9.52381
+A0A5D2DJC4	Eudicots	Active	True	False	False	58		
+A0A5D2DX69	Eudicots	Active	True	True	True	41	59.6033	22.2222
+A0A5D2EC58	Eudicots	Active	True	True	True	23	45.9067	71.4286
+A0A5D2H8V1	Eudicots	Active	True	False	False	23		
+A0A5D2HUN3	Eudicots	Active	True	True	True	42	59.3128	22.2222
+A0A5D2JVG3	Eudicots	Active	True	True	True	26	44.6139	70.9677
+A0A5D2M1I4	Eudicots	Active	True	True	True	20	57.3657	9.52381
+A0A5D2M3Z7	Eudicots	Active	True	False	False	17		
+A0A5D2N0T5	Eudicots	Active	True	False	False	23		
+A0A5D2RB23	Eudicots	Active	True	True	True	41	50.4845	50
+A0A5D2RLL0	Eudicots	Active	True	False	False	43		
+A0A5D2RYW0	Eudicots	Active	True	False	False	42		
+A0A5D2SIF0	Eudicots	Active	True	True	True	25	46.3271	61.9048
+A0A5D2TZ21	Eudicots	Active	True	True	True	26	44.5274	70.9677
+A0A5D2VZM2	Eudicots	Active	True	True	True	19	58.1057	14.2857
+A0A5D2VZW6	Eudicots	Active	True	True	True	19	49.464	60
+A0A5D2W222	Eudicots	Active	True	False	False	48		
+A0A5D2WWT7	Eudicots	Active	False	True	False		45.5476	71.4286
+A0A5D3AAB8	Eudicots	Active	True	False	False	43		
+A0A5E4E515	Eudicots	Active	True	True	True	27	41.3996	95.6522
+A0A5E4E599	Eudicots	Active	True	True	True	38	38.8963	79.1667
+A0A5E4GDV8	Eudicots	Active	True	True	True	45	48.5045	70
+A0A5E4GFA5	Eudicots	Active	True	True	True	94	44.5441	82.3529
+A0A5J4ZB53	Eudicots	Active	True	False	False	65		
+A0A5J4ZSQ2	Eudicots	Active	True	True	True	21	37.5053	88.2353
+A0A5J5AWQ3	Eudicots	Active	True	True	True	42	39.9108	92
+A0A5J5B1I4	Eudicots	Active	True	False	False	68		
+A0A5J5B2J4	Eudicots	Active	True	True	True	30	42.8229	76.4706
+A0A5J5B3R9	Eudicots	Active	True	False	False	38		
+A0A5J5B968	Eudicots	Active	True	True	True	10	41.9358	75
+A0A5J5BCV7	Eudicots	Active	True	True	True	40	41.3385	92.3077
+A0A5J5BR19	Eudicots	Active	True	False	False	39		
+A0A5J5BSD6	Eudicots	Active	True	True	True	59	44.6665	82.3529
+A0A5J5QF10	Eudicots	Active	True	True	True	28	40.0226	90.3226
+A0A5J5SII8	Eudicots	Active	True	False	False	18		
+A0A5J5SIT6	Eudicots	Active	True	False	False	48		
+A0A5J5SL53	Eudicots	Active	True	True	True	18	54.5957	28.5714
+A0A5J5SM94	Eudicots	Active	True	True	True	40	39.6255	90
+A0A5J5TD09	Eudicots	Active	True	True	True	21	46.7029	61.9048
+A0A5J5WHI9	Eudicots	Active	True	False	False	19		
+A0A5J9V694	Monocots	Active	True	True	True	15	43.6863	88.8889
+A0A5J9WDK4	Monocots	Pseudo	True	True	True	10	43.37	84.2105
+A0A5J9WHD5	Monocots	Pseudo	True	True	True	30	37.696	95
+A0A5N5JAD5	Eudicots	Active	True	False	False	33		
+A0A5N5JC82	Eudicots	Active	True	True	True	39	57.7728	5.55556
+A0A5N5JDZ4	Eudicots	Active	True	True	True	37	48.3347	70.5882
+A0A5N5JFG7	Eudicots	Active	True	True	True	39	57.4439	16.6667
+A0A5N5JFH6	Eudicots	Active	True	True	True	58	40.8295	100
+A0A5N5JFK9	Eudicots	Active	True	True	True	5	55.3106	16.6667
+A0A5N5KB68	Eudicots	Active	True	True	True	30	40.65	92.8571
+A0A5N5KPA7	Eudicots	Active	True	True	True	44	42.1925	87.5
+A0A5N5KPF0	Eudicots	Active	True	True	True	23	43.8356	80
+A0A5N6LE76	Eudicots	Active	True	False	False	57		
+A0A5N6LLF2	Eudicots	Active	True	True	True	62	49.5522	55.5556
+A0A5N6M0C7	Eudicots	Active	True	True	True	47	55.805	37.5
+A0A5N6NDE2	Eudicots	Active	True	True	True	21	41.3738	91.6667
+A0A5N6NQU4	Eudicots	Active	True	True	True	53	33.7353	100
+A0A5N6P186	Eudicots	Active	True	True	True	29	41.7806	78.7879
+A0A5N6QSB7	Eudicots	Active	True	True	True	57	46.1914	92.8571
+A0A5N6R9V7	Eudicots	Active	True	True	True	25	40.3904	95.8333
+A0A5P1F9K5	Monocots	Active	False	False	False			
+A0A5P1FDY2	Monocots	Active	True	True	True	26	45.3568	86.3636
+A0A660KQ12	Eudicots	Active	True	True	True	31	45.7444	62.963
+A0A6A1UUU9	Eudicots	Active	True	True	True	45	44.1704	75
+A0A6A1V2Q2	Eudicots	Active	True	False	False	38		
+A0A6A1V4P0	Eudicots	Active	True	True	True	44	57.1075	0
+A0A6A2WQ28	Eudicots	Active	True	True	True	28	38.7457	95.2381
+A0A6A2XM72	Eudicots	Active	True	True	True	31	41.359	76.6667
+A0A6A2XMT2	Eudicots	Active	True	True	True	15	40.353	80
+A0A6A2XZU5	Eudicots	Active	True	True	True	36	44.278	65
+A0A6A2Y7X8	Eudicots	Active	True	True	True	43	54.1444	33.3333
+A0A6A2Y8W0	Eudicots	Active	True	False	False	53		
+A0A6A2YBB8	Eudicots	Active	True	True	True	42	54.4162	28.5714
+A0A6A2YQI7	Eudicots	Active	True	False	False	83		
+A0A6A2ZKC5	Eudicots	Active	True	True	True	77	51.749	42.8571
+A0A6A3A175	Eudicots	Active	True	True	True	48	53.6462	28.5714
+A0A6A3BYM9	Eudicots	Active	True	True	True	47	42.206	75
+A0A6A3CFW0	Eudicots	Active	True	True	True	31	40.9507	76.6667
+A0A6A4KZL4	Eudicots	Active	True	False	False	40		
+A0A6A4KZM4	Eudicots	Active	True	True	True	67	37.0056	100
+A0A6A4NIA3	Eudicots	Active	True	True	True	30	42.8794	72.2222
+A0A6A4PEA2	Eudicots	Pseudo	True	True	True	94	38.497	100
+A0A6A4PEY9	Eudicots	Active	True	True	True	41	50.0075	50
+A0A6A4QWV0	Eudicots	Active	True	True	True	24	40.8523	76.6667
+A0A6A4R841	Eudicots	Active	True	False	False	13		
+A0A6A5MWY2	Eudicots	Active	True	True	True	101	58.3141	29.4118
+A0A6A6KZU5	Eudicots	Pseudo	False	True	False		48.8709	68.1818
+A0A6A6L1H8	Eudicots	Active	False	True	False		45.6167	72.2222
+A0A6A6L1L9	Eudicots	Pseudo	True	False	False	104		
+A0A6A6L339	Eudicots	Active	True	True	True	19	48.1741	70.5882
+A0A6A6N595	Eudicots	Active	False	False	False			
+A0A6D2HXY3	Eudicots	Active	True	True	True	21	43.8037	66.6667
+A0A6D2J765	Eudicots	Active	True	True	True	10	51.714	50
+A0A6D2JDD6	Eudicots	Active	True	True	True	62	41.3369	84.6154
+A0A6G1CI04	Monocots	Active	True	True	True	33	34.4864	95.4545
+A0A6G1DHI2	Monocots	Pseudo	True	True	True	18	38.3225	95
+A0A6G1EZV6	Monocots	Active	True	True	True	16	45.3737	62.963
+A0A6I9QZ12	Monocots	Active	True	True	True	45	48.1342	73.6842
+A0A6I9RXM1	Monocots	Active	True	True	True	18	44.4283	78.2609
+A0A6I9SCJ1	Monocots	Active	True	True	True	23	43.29	92
+A0A6I9T021	Eudicots	Active	True	True	True	36	39.7664	88
+A0A6I9TP45	Eudicots	Active	True	True	True	65	38.7358	94.7368
+A0A6I9TQB8	Eudicots	Active	True	True	True	36	53.2455	45.4545
+A0A6I9TSP8	Eudicots	Active	True	True	True	54	50.4518	63.6364
+A0A6I9TVX7	Eudicots	Active	True	True	True	33	50.4445	54.5455
+A0A6I9TWD0	Eudicots	Active	True	True	True	37	40.639	93.5484
+A0A6I9TYZ1	Eudicots	Active	True	False	False	47		
+A0A6I9U223	Eudicots	Active	True	True	True	50	48.5589	61.1111
+A0A6J0LI52	Eudicots	Active	True	True	True	50	48.3577	61.5385
+A0A6J0MIP6	Eudicots	Active	True	True	True	22	43.0286	72.973
+A0A6J0P039	Eudicots	Active	True	True	True	23	45.3784	68.75
+A0A6J0ZZX6	Eudicots	Active	True	False	False	15		
+A0A6J1ABP4	Eudicots	Active	True	False	False	53		
+A0A6J1AJW0	Eudicots	Active	True	True	True	38	38.5661	95.6522
+A0A6J1AR04	Eudicots	Active	True	True	True	57	42.4395	85
+A0A6J1CJK0	Eudicots	Active	False	True	False		55.8348	36
+A0A6J1CKM7	Eudicots	Active	True	True	True	57	44.6595	70
+A0A6J1CZT6	Eudicots	Active	True	True	True	31	49.6855	45.1613
+A0A6J1E3I8	Eudicots	Active	True	True	True	37	42.424	92
+A0A6J1EFN1	Eudicots	Active	True	True	True	16	41.4585	92.3077
+A0A6J1EME3	Eudicots	Active	True	False	False	57		
+A0A6J1FS44	Eudicots	Active	True	True	True	21	39.295	100
+A0A6J1HLA2	Eudicots	Active	True	True	True	57	49.6612	70.5882
+A0A6J1HUB0	Eudicots	Active	True	True	True	56	48.8135	70.5882
+A0A6J1IH65	Eudicots	Active	True	True	True	26	41.6615	80.7692
+A0A6J1IZ01	Eudicots	Active	True	True	True	28	48.2189	59.2593
+A0A6J1JBU6	Eudicots	Active	True	True	True	45	43.9844	72
+A0A6J1JNG9	Eudicots	Active	True	True	True	59	49.6147	76.4706
+A0A6J5WHF4	Eudicots	Active	False	True	False		45.5974	69.2308
+A0A6J5WIJ7	Eudicots	Active	True	True	True	28	42.9352	86.9565
+A0A6J5Y1T5	Eudicots	Active	True	True	True	46	43.6765	85
+A0A6J5Y2I2	Eudicots	Active	True	False	False	65		
+A0A6P4AWE6	Eudicots	Active	True	True	True	51	48.568	70
+A0A6P4BUU7	Eudicots	Active	True	True	True	24	44.0562	76.1905
+A0A6P4C4V3	Eudicots	Pseudo	True	False	False	39		
+A0A6P4C8R1	Eudicots	Active	True	True	True	25	41.6168	84.2105
+A0A6P4CVH6	Eudicots	Active	True	True	True	56	55.3259	41.1765
+A0A6P4DPB3	Eudicots	Active	True	True	True	18	46.1843	67.8571
+A0A6P5EIX6	Monocots	Active	True	True	True	41	53.05	35
+A0A6P5EW30	Monocots	Active	True	True	True	11	40.7224	100
+A0A6P5H722	Monocots	Active	True	True	True	32	49.3	54.1667
+A0A6P5S1C4	Eudicots	Active	True	True	True	55	48.173	70
+A0A6P5S754	Eudicots	Active	True	True	True	28	48.175	70
+A0A6P5T6B7	Eudicots	Active	True	True	True	30	37.1684	94.7368
+A0A6P5TH71	Eudicots	Active	True	True	True	91	55.4111	22.2222
+A0A6P5TMX4	Eudicots	Active	True	True	True	28	40.5222	95.6522
+A0A6P5TMZ2	Eudicots	Active	True	True	True	51	36.5517	83.3333
+A0A6P5XD68	Eudicots	Active	True	True	True	48	53.8835	23.5294
+A0A6P5YV41	Eudicots	Active	True	True	True	47	55.885	27.7778
+A0A6P5YV66	Eudicots	Active	True	True	True	45	50.8053	52.6316
+A0A6P5YVW4	Eudicots	Active	True	True	True	47	58.5378	27.7778
+A0A6P5Z7U5	Eudicots	Active	True	True	True	26	52.0911	36.8421
+A0A6P5ZVP4	Eudicots	Active	True	True	True	31	42.2414	75.8621
+A0A6P6AC03	Eudicots	Active	True	True	True	30	47.4155	70
+A0A6P6AC73	Eudicots	Active	True	True	True	33	56.2782	5.88235
+A0A6P6BH50	Eudicots	Active	True	True	True	24	40.3106	88.2353
+A0A6P6VT69	Eudicots	Active	True	True	True	46	49.1721	63.1579
+A0A6P6VT78	Eudicots	Active	True	False	False	64		
+A0A6P6VUK7	Eudicots	Active	True	True	True	61	48.9375	62.5
+A0A6P6VUP0	Eudicots	Active	True	False	False	64		
+A0A6P8CLH5	Eudicots	Active	True	True	True	69	52.0829	47.0588
+A0A6P8CXV8	Eudicots	Active	True	True	True	79	45.6092	66.6667
+A0A6P8DL08	Eudicots	Active	True	True	True	20	44.9725	67.8571
+A0A6P9F3E6	Eudicots	Active	True	True	True	45	40.1828	84
+A0A7I8IP99	Monocots	Active	True	False	False	40		
+A0A7I8J4S7	Monocots	Active	True	False	False	27		
+A0A7I8K6Q5	Monocots	Active	True	True	True	30	51.5352	41.3793
+A0A7I8KBR7	Monocots	Active	True	True	True	17	38.1039	83.3333
+A0A7I8KT74	Monocots	Active	True	True	True	31	43.01	90
+A0A7J0EAY7	Eudicots	Active	True	False	False	10		
+A0A7J0EZB5	Eudicots	Active	True	False	False	44		
+A0A7J0FQ76	Eudicots	Active	True	True	True	16	43.3092	91.6667
+A0A7J6E8T6	Eudicots	Active	True	True	True	23	42.892	76.6667
+A0A7J6FSM2	Eudicots	Active	True	True	True	77	32.8352	100
+A0A7J6FYM4	Eudicots	Active	True	False	False	74		
+A0A7J6VEQ8	Eudicots	Active	True	False	False	54		
+A0A7J6XEJ2	Eudicots	Active	True	True	True	28	49.8474	48.1481
+A0A7J7CCT0	Eudicots	Active	True	False	False	71		
+A0A7J7CFI9	Eudicots	Active	True	True	True	32	45.2375	64.2857
+A0A7J7CH22	Eudicots	Active	True	True	True	59	52.2286	31.8182
+A0A7J7DBI9	Eudicots	Active	True	True	True	16	44.0471	91.6667
+A0A7J7DD89	Eudicots	Active	True	True	True	16	42.9679	75
+A0A7J7G8N3	Eudicots	Active	True	True	True	35	41.1972	83.3333
+A0A7J7GBU4	Eudicots	Pseudo	True	False	False	68		
+A0A7J7H0Y7	Eudicots	Active	True	True	True	21	54.1376	40
+A0A7J7H414	Eudicots	Active	True	True	True	18	45.7484	64
+A0A7J7HG50	Eudicots	Active	False	True	False		52.1857	57.1429
+A0A7J7KYN8	Eudicots	Active	True	False	False	36		
+A0A7J7LD28	Eudicots	Active	True	True	True	61	40.7414	85.7143
+A0A7J7LGC8	Eudicots	Active	False	False	False			
+A0A7J8RBJ6	Eudicots	Active	True	True	True	15	44.0768	70.9677
+A0A7J8RKD8	Eudicots	Active	True	False	False	23		
+A0A7J8S5J9	Eudicots	Active	True	True	True	21	47.2238	61.9048
+A0A7J8SZY2	Eudicots	Active	True	False	False	41		
+A0A7J8TS87	Eudicots	Active	False	False	False			
+A0A7J8U7G9	Eudicots	Active	True	True	True	14	41.2345	80.6452
+A0A7J8UG62	Eudicots	Active	True	True	True	24	55.1205	19.0476
+A0A7J8V274	Eudicots	Active	True	True	True	20	45.31	71.4286
+A0A7J8VYB2	Eudicots	Active	True	False	False	41		
+A0A7J8WZB0	Eudicots	Active	True	True	True	28	41.8484	74.1935
+A0A7J8XQ54	Eudicots	Active	True	True	True	29	44.4671	76.1905
+A0A7J8YSU6	Eudicots	Active	True	False	False	17		
+A0A7J8ZCE7	Eudicots	Active	True	True	True	28	45.3477	70.9677
+A0A7J8ZJB5	Eudicots	Active	True	True	True	15	43.0395	80
+A0A7J9A394	Eudicots	Active	True	True	True	21	47.259	61.9048
+A0A7J9ATU7	Eudicots	Active	True	False	False	41		
+A0A7J9BAR7	Eudicots	Active	False	False	False			
+A0A7J9C775	Eudicots	Active	True	True	True	23	46.0719	71.4286
+A0A7J9CST6	Eudicots	Active	True	False	False	41		
+A0A7J9DDS8	Eudicots	Active	False	False	False			
+A0A7J9DS59	Eudicots	Active	True	True	True	26	43.5781	70.9677
+A0A7J9E003	Eudicots	Active	True	True	True	24	53.7981	28.5714
+A0A7J9EJI9	Eudicots	Active	True	True	True	25	48.9005	68.1818
+A0A7J9G256	Eudicots	Active	False	False	False			
+A0A7J9GH51	Eudicots	Active	True	False	False	17		
+A0A7J9GNC2	Eudicots	Active	True	False	False	20		
+A0A7J9H962	Eudicots	Active	True	True	True	22	45.9124	66.6667
+A0A7J9I0R2	Eudicots	Active	True	False	False	41		
+A0A7J9IYP5	Eudicots	Active	True	True	True	22	40.6416	80.6452
+A0A7J9J3H0	Eudicots	Active	False	True	False		48.9385	80
+A0A7J9JL93	Eudicots	Active	True	True	True	33	45.9664	68.1818
+A0A7J9L7K1	Eudicots	Active	True	True	True	26	40.7635	80.6452
+A0A7J9LVY6	Eudicots	Active	True	True	True	23	46.0071	66.6667
+A0A7J9MVG0	Eudicots	Active	True	False	False	41		
+A0A7N0T184	Eudicots	Active	True	True	True	42	34.0427	100
+A0A7N0UDY6	Eudicots	Pseudo	True	True	True	64	40.636	95
+A0A7N0UPL2	Eudicots	Active	True	True	True	15	39.2255	96.5517
+A0A7N0VFP1	Eudicots	Active	True	False	False	28		
+A0A7N0VLG3	Eudicots	Active	False	False	False			
+A0A7N0ZWZ6	Eudicots	Active	True	True	True	29	44.6641	82.3529
+A0A7N1A7S9	Eudicots	Active	True	False	False	21		
+A0A7N2LDB2	Eudicots	Pseudo	True	True	True	34	42.8448	74.0741
+A0A7N2LDD4	Eudicots	Pseudo	True	True	True	32	41.7478	81.4815
+A0A7N2MIJ0	Eudicots	Active	True	True	True	23	43.8542	88.4615
+A0A7N2MX88	Eudicots	Active	True	True	True	33	53.2256	25
+A0A7N2MX92	Eudicots	Active	True	True	True	47	41.9085	90
+A0A7N2R2T3	Eudicots	Active	True	True	True	13	42.956	72
+A0A803P1M5	Eudicots	Active	False	True	False		48.9962	54.1667
+A0A803Q940	Eudicots	Active	True	False	False	84		
+A0A804HQR3	Monocots	Active	True	True	True	44	51.9375	40
+A0A804HTL8	Monocots	Active	True	True	True	32	39.0988	92
+A0A804HTM0	Monocots	Active	True	True	True	37	41.8048	92
+A0A804I101	Monocots	Active	True	True	True	41	52.0415	30
+A0A804I4S4	Monocots	Active	True	True	True	29	42.8972	80
+A0A811MF44	Monocots	Active	True	True	True	36	38.965	95
+A0A811MFV4	Monocots	Pseudo	True	True	True	6	33.897	100
+A0A811MGS0	Monocots	Active	True	True	True	17	43.0754	71.4286
+A0A811MP59	Monocots	Active	True	True	True	38	39.018	95
+A0A811MQH9	Monocots	Active	True	True	True	14	44.0011	64.2857
+A0A811MU94	Monocots	Active	True	True	True	36	50.425	40
+A0A816XSH3	Eudicots	Active	True	True	True	45	42.4185	67.6471
+A0A830BZS5	Eudicots	Active	True	True	True	33	43.2569	71.875
+A0A830C009	Eudicots	Active	False	True	False		53.7196	33.3333
+A0A830CHG0	Eudicots	Active	True	True	True	32	52.5145	63.6364
+A0A830CUL1	Eudicots	Active	True	True	True	62	38.9674	89.4737
+A0A830HI20	Green algae	Active	True	True	True	22	35.2698	87.037
+A0A830I354	Green algae	Active	True	False	False	82		
+A0A833QCP5	Monocots	Active	True	True	True	47	50.837	40
+A0A833RIS7	Monocots	Active	True	True	True	23	40.4481	96.1538
+A0A833VGB2	Monocots	Active	True	True	True	40	42.8588	88
+A0A834G7M7	Eudicots	Active	True	False	False	31		
+A0A834GKI2	Eudicots	Active	True	True	True	63	39.6288	92
+A0A834GX08	Eudicots	Active	False	False	False			
+A0A834H6E7	Eudicots	Active	True	True	True	35	50.3944	61.1111
+A0A834H7T9	Eudicots	Active	True	True	True	15	42.7463	83.3333
+A0A834H7Z1	Eudicots	Active	True	True	True	65	42.6872	94.4444
+A0A834LN31	Eudicots	Active	True	True	True	40	52.1895	60
+A0A834LWK4	Eudicots	Active	True	True	True	24	45.9955	65.5172
+A0A834SHL6	Eudicots	Active	True	False	False	57		
+A0A834TQD1	Eudicots	Active	True	False	False	31		
+A0A834XGT7	Eudicots	Active	True	True	True	79	43.51	78.9474
+A0A834YDA3	Eudicots	Active	True	True	True	47	43.652	85
+A0A835BBQ5	Monocots	Active	True	True	True	15	44.4004	64.2857
+A0A835BFQ5	Monocots	Active	True	True	True	25	37.6981	95.2381
+A0A835BIU8	Monocots	Active	True	True	True	51	40.976	90
+A0A835CHY0	Eudicots	Active	True	True	True	49	49.6957	52.381
+A0A835CK32	Eudicots	Active	True	True	True	49	49.9642	68.4211
+A0A835CYI6	Eudicots	Active	True	True	True	65	40.0735	90
+A0A835CYY3	Eudicots	Active	True	True	True	49	43.8023	72.7273
+A0A835D0W6	Eudicots	Pseudo	True	False	False	86		
+A0A835EJA5	Monocots	Active	True	True	True	30	38.7995	95.2381
+A0A835F5J5	Monocots	Active	True	True	True	27	36.4976	100
+A0A835H6Z5	Eudicots	Active	True	True	True	56	41.8495	90
+A0A835J2L1	Eudicots	Active	True	True	True	25	56.4328	22.2222
+A0A835J4Z1	Eudicots	Active	True	True	True	48	40.005	92.8571
+A0A835J5G7	Eudicots	Active	True	True	True	13	43.3167	88.8889
+A0A835J6I1	Eudicots	Active	True	True	True	25	57.1117	5.55556
+A0A835JDW2	Eudicots	Active	True	True	True	29	47.2508	61.5385
+A0A835JIF1	Eudicots	Active	True	True	False	62	34.2587	100
+A0A835KJE7	Monocots	Pseudo	True	True	True	10	38.963	100
+A0A835MBD6	Eudicots	Active	True	True	True	17	45.4443	64.2857
+A0A835MEP3	Eudicots	Active	True	True	True	38	48.8847	76.4706
+A0A835MH39	Eudicots	Active	False	False	False			
+A0A835MJP8	Eudicots	Active	True	True	True	59	46.95	86.3636
+A0A835MPN1	Eudicots	Active	True	True	True	43	46.1608	64
+A0A835PRM9	Monocots	Active	True	True	True	8	42.22	96
+A0A835TA36	Green algae	Active	True	False	False	207		
+A0A835V4I7	Monocots	Active	True	True	True	55	46.6248	80.9524
+A0A835WAL0	Green algae	Active	True	False	False	39		
+A0A835WDV4	Green algae	Active	False	True	False		36.5873	90.9091
+A0A835YJZ9	Green algae	Active	True	True	True	130	44.3222	69.5652
+A0A836BCA8	Green algae	Active	True	True	True	123	37.6509	90.9091
+A0A843U0S3	Monocots	Active	True	False	False	17		
+A0A843VZL9	Monocots	Active	True	True	True	20	49.4364	44
+A0A843W0T2	Monocots	Active	False	True	False		38.216	95.7447
+A0A8B7BVI0	Monocots	Active	True	True	True	34	39.3813	100
+A0A8B7CMQ7	Monocots	Active	True	True	True	17	44.1096	88
+A0A8B8K0N1	Eudicots	Active	True	True	True	17	44.9854	67.8571
+A0A8B8K5V0	Eudicots	Active	True	True	True	85	42.9544	83.3333
+A0A8B8K7M6	Eudicots	Active	True	True	True	46	56.2965	11.7647
+A0A8B8K8G3	Eudicots	Active	True	True	True	35	42.2317	83.3333
+A0A8B8KX04	Eudicots	Active	True	True	True	58	39.0676	100
+A0A8B8KXF0	Eudicots	Active	True	True	True	102	57.5794	23.5294
+A0A8B8MNG0	Eudicots	Active	True	True	True	54	43.2029	76.4706
+A0A8B8PE38	Eudicots	Active	True	True	True	22	41.9329	91.6667
+A0A8B8PWG7	Eudicots	Active	True	True	True	55	47.0147	76.4706
+A0A8B8PY45	Eudicots	Active	True	True	True	64	38.2215	90
+A0A8B9ANE6	Monocots	Active	True	True	True	38	39.9637	94.7368
+A0A8I6WXF0	Monocots	Active	True	True	True	18	34.1323	95.4545
+A0A8I6X6C8	Monocots	Pseudo	True	True	True	34	37.763	100
+A0A8I6XM30	Monocots	Pseudo	True	True	True	10	38.5975	95
+A0A8J4QP91	Eudicots	Pseudo	True	True	True	40	39.0407	100
+A0A8J4QRC1	Eudicots	Active	True	True	True	18	40.6708	92
+A0A8J4QZR7	Eudicots	Active	True	True	True	18	59.8865	5
+A0A8J4RMU9	Eudicots	Active	True	True	True	22	42.2115	88.4615
+A0A8J4VL09	Eudicots	Active	True	True	True	47	41.1015	85
+A0A8J5I861	Monocots	Active	True	True	True	11	45.1944	64
+A0A8J5KI29	Monocots	Active	True	True	True	10	42.6112	88
+A0A8J5LL05	Monocots	Active	True	True	True	41	49.0657	47.619
+A0A8J5SCF2	Monocots	Active	True	True	True	32	41.3852	95.6522
+A0A8J5V7A1	Monocots	Pseudo	True	False	False	19		
+A0A8J5W7F4	Monocots	Active	True	True	True	19	40.3359	92.5926
+A0A8J5Y885	Eudicots	Active	True	False	False	41		
+A0A8J5YEK0	Eudicots	Active	True	True	True	24	43.3571	85.7143
+A0A8J5YPE4	Eudicots	Active	True	True	True	34	42.1467	76.6667
+A0A8J5Z1A4	Eudicots	Active	True	True	True	17	56.2443	19.0476
+A0A8J5ZUD6	Eudicots	Active	True	True	True	21	49.437	60
+A0A8J6A1D1	Eudicots	Active	True	False	False	65		
+A0A8J6BW91	Monocots	Active	True	True	True	40	46.156	85
+A0A8K0DSA5	Eudicots	Active	True	False	False	20		
+A0A8K0DWF2	Eudicots	Active	True	False	False	27		
+A0A8K0H4D7	Eudicots	Active	True	True	True	17	44.327	62.963
+A0A8K0N863	Monocots	Active	True	True	True	30	42.7357	78.2609
+A0A8R7P867	Monocots	Active	True	True	True	42	54.0365	30
+A0A8R7PNY6	Monocots	Active	True	True	True	21	36.3462	95.2381
+A0A8R7PZ63	Monocots	Pseudo	True	True	True	28	38.0055	100
+A0A8R7U430	Monocots	Active	True	True	True	28	42.0471	91.6667
+A0A8R7UN74	Monocots	Pseudo	True	True	True	22	37.6775	95
+A0A8S0QPA6	Eudicots	Active	True	True	True	62	51.0905	55
+A0A8S0R1V0	Eudicots	Active	True	True	True	15	44.8375	71.4286
+A0A8S0RAF0	Eudicots	Active	True	False	False	24		
+A0A8S0RTL2	Eudicots	Active	True	True	True	13	37.7589	96.4286
+A0A8S0S4C9	Eudicots	Active	True	True	True	78	40.1395	94.7368
+A0A8S0TP03	Eudicots	Active	True	True	True	44	40.7908	91.6667
+A0A8S0UMF7	Eudicots	Active	True	False	False	33		
+A0A8S0V5G4	Eudicots	Active	True	True	True	72	40.9839	94.4444
+A0A8S1IVN8	Green algae	Active	False	True	False		56.3696	20
+A0A8S1J3S9	Green algae	Active	True	True	True	104	44.7605	81.8182
+A0A8S1ZB28	Eudicots	Active	True	True	True	18	39.0233	93.3333
+A0A8S2AQ64	Eudicots	Active	True	True	True	33	43.5077	79.4872
+A0A8S2BA73	Eudicots	Active	True	True	True	2	51.9292	46.1538
+A0A8T0IHC5	Bryophytes	Active	True	True	True	95	42.744	85
+A0A8T0ISP7	Bryophytes	Active	True	True	True	34	44.7534	68.9655
+A0A8T0MPU0	Monocots	Active	True	True	True	22	43.0868	71.4286
+A0A8T0MT43	Monocots	Active	True	False	False	29		
+A0A8T0MUC8	Monocots	Pseudo	True	True	True	8	36.678	95
+A0A8T0MW33	Monocots	Active	True	True	True	33	37.614	95
+A0A8T0MXM0	Monocots	Active	True	True	True	32	55.057	25
+A0A8T0NPZ7	Monocots	Active	True	True	True	34	53.408	25
+A0A8T0NRQ0	Monocots	Pseudo	False	True	False		34.935	95
+A0A8T0NU35	Monocots	Active	True	True	True	29	38.545	95
+A0A8T1NF71	Eudicots	Active	True	True	True	28	46.3604	68
+A0A8T1PRG4	Eudicots	Active	True	True	True	43	38.497	91.3043
+A0A8T1QC89	Eudicots	Active	False	False	False			
+A0A8T1QC92	Eudicots	Active	True	True	True	71	53.8265	35
+A0A8T1QE80	Eudicots	Active	True	True	True	30	53.54	43.4783
+A0A8T1QEM4	Eudicots	Active	True	True	True	17	44.7548	76.1905
+A0A8T1QEP0	Eudicots	Active	False	True	False		58.1252	26.087
+A0A8T1QF53	Eudicots	Active	True	True	True	24	56.4648	34.7826
+A0A8T1QF55	Eudicots	Active	True	True	True	32	54.3387	52.1739
+A0A8T1YJ63	Eudicots	Active	True	True	True	30	44.8187	69.2308
+A0A8T2C7T8	Eudicots	Active	True	True	True	21	42.292	83.3333
+A0A8T2DS81	Eudicots	Active	True	True	True	38	56.2308	30.7692
+A0A8T2RAH1	Lycophytes and ferns	Active	True	True	True	27	44.2904	83.3333
+A0A8T2WRY9	Eudicots	Active	True	False	False	33		
+A0A8T2WT11	Eudicots	Active	True	True	True	63	45.6195	90.9091
+A0A8T2WT92	Eudicots	Active	True	True	True	43	52.5118	35.2941
+A0A8T2WVR1	Eudicots	Active	True	True	True	45	56.2465	17.6471
+A0A8T2WWB1	Eudicots	Active	True	True	True	37	50.0453	70.5882
+A0A8T2X3Z5	Eudicots	Active	True	True	True	29	44.5368	71.4286
+A0A8T2XGR6	Eudicots	Active	True	True	True	44	44.2254	91.6667
+A0A8T2XHR7	Eudicots	Active	True	True	True	22	41.2996	79.1667
+A0A8T3BB38	Monocots	Active	True	True	True	55	47.3995	75
+A0A8T3BSC0	Monocots	Active	True	True	True	15	44.5116	72
+A0A8X7P6W8	Eudicots	Active	True	True	True	35	45.7908	64.8649
+A0A8X7PDU1	Eudicots	Active	True	True	True	104	43.8638	67.5676
+A0A8X7RA27	Eudicots	Active	True	True	True	23	49.1856	55.5556
+A0A8X7RQS6	Eudicots	Active	True	True	True	20	54.01	46.1538
+A0A8X7TZ42	Eudicots	Active	True	True	True	23	40.1319	96.875
+A0A8X7V3N8	Eudicots	Active	True	True	True	26	52.4233	55.5556
+A0A8X7WCY4	Eudicots	Active	True	True	True	38	55.4317	41.6667
+A0A8X7XY99	Eudicots	Active	True	True	True	52	37.4847	82.3529
+A0A8X7Y256	Eudicots	Active	True	True	True	48	52.6982	17.6471
+A0A8X7Y337	Eudicots	Active	True	True	True	32	50.4953	41.1765
+A0A8X7Y371	Eudicots	Active	True	True	True	32	42.5518	82.3529
+A0A8X7Y3X2	Eudicots	Active	True	True	True	48	52.0756	27.7778
+A0A8X7Y5E0	Eudicots	Active	True	True	True	37	47.4356	81.25
+A0A8X7YIC2	Eudicots	Active	True	True	True	42	40.3233	95.8333
+A0A8X7YJC9	Eudicots	Active	True	True	True	23	42.6504	87.5
+A0A8X7YY98	Eudicots	Active	True	True	True	39	38.4692	87.5
+A0A8X8C3G3	Eudicots	Active	True	True	True	37	42.7413	81.25
+A0A8X8C4N9	Eudicots	Active	True	True	True	60	47.0405	77.2727
+A0A8X8C5A6	Eudicots	Active	True	True	True	49	47.5168	72.7273
+A0A8X8CB98	Eudicots	Active	True	True	True	18	42.543	96.2963
+A0A8X8XAE5	Eudicots	Active	True	True	True	48	45.8826	68.4211
+A0A8X8XWQ8	Eudicots	Active	True	True	True	11	38.7782	96.4286
+A0A8X8Y392	Eudicots	Active	True	False	False	15		
+A0A8X8Y574	Eudicots	Active	True	True	True	30	55.9091	45.4545
+A0A8X8Y7N7	Eudicots	Active	True	True	True	19	46.31	54.5455
+A0A8X8Z142	Eudicots	Active	True	True	True	29	50.3173	61.5385
+A0A8X8ZR32	Eudicots	Active	True	True	True	60	39.1085	85
+A0A8X8ZVD8	Eudicots	Active	True	True	True	24	40.8585	80
+A0A9C6TS64	Eudicots	Active	True	True	True	63	56.3218	18.1818
+A0A9D3U6U4	Eudicots	Active	True	True	True	41	58.46	17.6471
+A0A9D3VAV1	Eudicots	Active	True	False	False	25		
+A0A9D3VYT3	Eudicots	Active	True	True	True	39	51.27	55
+A0A9D3W1A8	Eudicots	Active	True	True	True	33	41.4019	80.6452
+A0A9D3W9D9	Eudicots	Active	True	False	False	59		
+A0A9D3WCF7	Eudicots	Active	True	False	False	41		
+A0A9D4AA49	Eudicots	Active	True	True	True	20	56.3919	23.8095
+A0A9D4TZB4	Green algae	Active	True	False	False	38		
+A0A9D4VLN8	Eudicots	Active	False	True	False		45.1967	80.9524
+A0A9D4YXJ4	Green algae	Active	True	True	True	133	45.5896	68
+A0A9D4ZUF8	Eudicots	Active	True	True	True	56	40.009	100
+A0A9D5B1M8	Eudicots	Active	True	True	True	24	43.0013	70
+A0A9D5BRK2	Eudicots	Active	True	True	True	34	42.3606	83.3333
+A0A9D5CCR9	Monocots	Active	True	True	True	22	39.6188	96
+A0A9D5DB06	Monocots	Active	True	True	True	39	41.2333	95.2381
+A0A9D5H0T0	Eudicots	Active	True	True	True	61	56.3195	15.7895
+A0A9D5H0X4	Eudicots	Pseudo	True	False	False	100		
+A0A9E7EBB0	Monocots	Active	True	True	True	37	39.8912	92
+A0A9E7EC64	Monocots	Active	True	False	False	69		
+A0A9E7F2V5	Monocots	Active	True	False	False	42		
+A0A9E7F9M3	Monocots	Active	True	False	False	28		
+A0A9E7J9R8	Monocots	Active	True	False	False	49		
+A0A9J5Z5B6	Eudicots	Active	True	True	True	37	48.3827	57.6923
+A0A9J5ZVV8	Eudicots	Active	True	True	True	36	44.3268	72
+A0A9J6ALC1	Eudicots	Active	True	True	True	48	44.4867	77.7778
+A0A9J6AN16	Eudicots	Active	True	True	True	56	57.33	33.3333
+A0A9J6ASK9	Eudicots	Active	True	True	True	17	37.452	96.6667
+A0A9K3N814	Eudicots	Active	False	True	False		48.3652	71.4286
+A0A9N7NMA9	Eudicots	Active	True	True	True	30	44.3907	85.7143
+A0A9N7R2K3	Eudicots	Active	True	True	True	79	40.5705	80.9524
+A0A9N7RBF4	Eudicots	Active	True	True	True	8	46.9293	64.2857
+A0A9N7RNR7	Eudicots	Active	False	True	False		56.2082	45.4545
+A0A9P0YIL3	Eudicots	Active	True	True	True	18	49.2155	63.6364
+A0A9P0Z084	Eudicots	Active	True	True	True	56	53.6144	55.5556
+A0A9P1E0I7	Eudicots	Active	True	True	True	14	40.06	83.3333
+A0A9P1EKN8	Eudicots	Active	True	True	True	35	37.5921	96.9697
+A0A9Q0CFZ3	Monocots	Active	True	True	True	43	43.8616	80
+A0A9Q0CH27	Monocots	Active	True	True	True	13	41.7572	96
+A0A9Q0CSZ3	Monocots	Active	True	False	False	49		
+A0A9Q0F3I0	Eudicots	Pseudo	True	True	False	42	36.297	100
+A0A9Q0F9K1	Eudicots	Active	True	True	True	33	51.9206	41.1765
+A0A9Q0FB07	Eudicots	Active	True	True	True	62	51.675	40.9091
+A0A9Q0FB46	Eudicots	Active	True	True	True	43	43.5372	72.2222
+A0A9Q0GDG7	Eudicots	Active	True	False	False	19		
+A0A9Q0GT66	Eudicots	Active	True	True	True	69	48.2155	60
+A0A9Q0GWJ3	Eudicots	Active	False	False	False			
+A0A9Q0GWQ7	Eudicots	Active	True	True	True	31	42.854	88
+A0A9Q0H1L9	Eudicots	Active	True	True	True	14	42.4404	76
+A0A9Q0NLQ8	Eudicots	Active	True	True	True	49	40.5825	91.6667
+A0A9Q0NLQ9	Eudicots	Active	False	True	False		40.712	80
+A0A9Q0NLW6	Eudicots	Active	True	True	True	35	37.7408	95.8333
+A0A9Q0P8J0	Eudicots	Active	True	True	True	26	58.8383	5.55556
+A0A9Q0P8J1	Eudicots	Active	True	True	True	10	46.5007	64.2857
+A0A9Q0P8K5	Eudicots	Active	False	True	False		48.9091	68.1818
+A0A9Q0P8R6	Eudicots	Pseudo	True	True	True	24	57.6506	11.1111
+A0A9Q0P8V1	Eudicots	Active	True	False	False	42		
+A0A9Q0PMQ6	Eudicots	Active	True	True	True	56	46.3232	86.3636
+A0A9Q0SG69	Eudicots	Active	True	True	True	12	40.5807	92.8571
+A0A9Q0SJJ1	Eudicots	Active	True	True	True	24	42.349	82.7586
+A0A9Q0SMV7	Eudicots	Active	True	False	False	15		
+A0A9Q0SV32	Eudicots	Active	True	True	True	23	56.3522	11.1111
+A0A9Q0SVL8	Eudicots	Active	True	True	True	27	58.3565	0
+A0A9Q0SVS2	Eudicots	Active	True	True	True	16	44.8593	78.5714
+A0A9Q0SVZ6	Eudicots	Pseudo	True	True	True	12	56.0861	16.6667
+A0A9Q0UQF0	Eudicots	Active	False	True	False		43.4264	100
+A0A9Q0UQI9	Eudicots	Active	True	True	True	61	46.3405	86.3636
+A0A9Q0UQX8	Eudicots	Active	True	True	True	16	52.6441	29.4118
+A0A9Q0VGI9	Eudicots	Active	True	False	False	31		
+A0A9Q0VGP6	Eudicots	Active	False	True	False		39.4267	95.8333
+A0A9Q0WEV2	Eudicots	Active	True	False	False	36		
+A0A9Q0Z628	Eudicots	Active	True	True	True	33	40.5055	96.5517
+A0A9Q1AAV9	Eudicots	Active	True	True	True	32	40.854	80
+A0A9Q1L6J2	Eudicots	Active	True	True	True	51	54.6111	33.3333
+A0A9Q1L7B6	Eudicots	Active	True	True	True	47	56.7811	33.3333
+A0A9Q1L9G7	Eudicots	Active	True	False	False	48		
+A0A9Q1LHG5	Eudicots	Active	True	True	True	8	39.6584	92
+A0A9Q1LPP4	Eudicots	Active	False	True	False		46.722	56
+A0A9Q1LTU3	Eudicots	Active	True	True	True	34	38.2348	92
+A0A9Q1MZZ9	Eudicots	Active	True	True	True	51	59.7081	37.5
+A0A9Q1RPV6	Eudicots	Active	True	True	True	33	39.6819	83.871
+A0A9R0QWJ8	Monocots	Active	True	True	True	19	37.2498	84.0909
+A0A9R0R603	Monocots	Active	True	True	True	42	54.404	20
+A0A9R0RY76	Monocots	Pseudo	True	True	True	22	36.67	100
+A0A9R0SH79	Monocots	Active	True	True	True	32	40.7192	91.6667
+A0A9R0T0J9	Monocots	Active	True	True	True	27	41.725	87.5
+A0A9R0WJR8	Monocots	Active	True	True	True	22	54.3446	29.1667
+A0A9R0X1U4	Monocots	Active	True	False	False	21		
+A0A9R1QAE1	Monocots	Active	True	True	True	23	36.5252	95.2381
+A0A9R1R0W8	Monocots	Pseudo	True	True	True	7	40.229	100
+A0A9R1S875	Monocots	Pseudo	True	True	True	33	35.8875	100
+A0A9R1UCZ5	Eudicots	Active	True	False	False	63		
+A0A9R1UFZ6	Eudicots	Active	True	True	True	20	39.5335	96.1538
+A0A9R1UH57	Eudicots	Active	True	False	False	59		
+A0A9R1UX40	Eudicots	Active	True	True	True	55	47.2475	58.3333
+A0A9R1VXV0	Eudicots	Active	True	True	True	45	37.1411	88.8889
+A0A9R1WI78	Eudicots	Active	True	False	False	30		
+A0A9W3DS74	Eudicots	Active	True	True	True	13	54.6854	38.4615
+A0A9W6BW11	Green algae	Active	True	True	True	68	43.2236	89.2857
+A0A9W7HCW6	Eudicots	Active	True	True	True	37	50.1595	61.9048
+A0A9W7II91	Eudicots	Active	True	True	True	20	42.899	70.9677
+A0A9W7J5Y2	Eudicots	Active	True	True	True	14	45.1452	76.1905
+A0A9W7J8C2	Eudicots	Active	True	False	False	55		
+A0A9W7JGZ1	Eudicots	Active	True	True	True	56	45.741	70
+A0A9W7LUL2	Eudicots	Active	True	True	True	37	41.231	76.6667
+A0A9W7M578	Eudicots	Active	True	True	True	48	50.3017	50
+A0AA35UP58	Eudicots	Active	True	True	True	41	52.9262	46.1538
+A0AA35V580	Eudicots	Active	True	True	True	66	49.6469	53.8462
+A0AA35V5G5	Eudicots	Active	True	True	True	43	55.7108	38.4615
+A0AA35Y675	Eudicots	Active	True	False	False	60		
+A0AA36EFB9	Eudicots	Active	True	True	True	57	47.8933	66.6667
+A0AA36EFM7	Eudicots	Active	True	False	False	49		
+A0AA36ENM3	Eudicots	Active	True	True	True	25	39.8126	93.5484
+A0AA38GD03	Gymnosperms	Active	True	False	False	23		
+A0AA38S7Q8	Eudicots	Active	True	True	True	65	47.92	58.3333
+A0AA38T208	Eudicots	Active	True	False	False	65		
+A0AA38TKE4	Eudicots	Active	True	True	True	56	53.3838	38.4615
+A0AA38TQG9	Eudicots	Active	True	True	True	28	42.4703	83.871
+A0AA38TTH1	Eudicots	Active	True	False	False	71		
+A0AA38U141	Eudicots	Active	True	True	True	37	47.1958	66.6667
+A0AA39S2L3	Eudicots	Active	True	True	True	29	50.8897	55.1724
+A0AA39SEY3	Eudicots	Active	True	False	False	38		
+A0AA39SF64	Eudicots	Active	True	True	True	80	47.0471	76.1905
+A0AA39VQC1	Eudicots	Active	True	True	True	39	49.3621	78.9474
+A0AA39VTU1	Eudicots	Active	True	True	True	39	40.5187	95.6522
+A0AA41VDM6	Eudicots	Active	True	True	True	27	45.4389	67.8571
+A0AA41VK22	Eudicots	Active	True	True	True	61	38.9045	95
+A0AA86RKR9	Eudicots	Active	True	True	True	22	43.8697	68.9655
+A0AA86V666	Eudicots	Active	False	True	False		57.2588	35.2941
+A0AA86VDY5	Eudicots	Active	True	False	False	61		
+A0AA86VH04	Eudicots	Active	True	False	False	50		
+A0AA86VKI7	Eudicots	Active	True	True	True	48	55.9012	41.1765
+A0AA86VPF5	Eudicots	Active	True	True	True	40	47.4126	68.4211
+A0AA87ZV99	Eudicots	Active	True	True	True	29	43.4575	79.1667
+A0AA88DAS0	Eudicots	Active	True	True	True	8	41.4246	92.8571
+A0AA88DAY0	Eudicots	Active	True	False	False	65		
+A0AA88DBV5	Eudicots	Active	True	False	False	34		
+A0AA88QNK5	Eudicots	Active	True	True	True	47	38.4521	78.5714
+A0AA88RG23	Eudicots	Active	True	False	False	56		
+A0AA88RN81	Eudicots	Active	True	False	False	41		
+A0AA88U5D0	Eudicots	Active	False	False	False			
+A0AA88V3F5	Eudicots	Active	True	False	False	53		
+A0AA88WDW7	Eudicots	Active	False	False	False			
+A0AA88WTV6	Eudicots	Active	True	True	True	48	44.3464	71.4286
+A0AA88WW38	Eudicots	Active	True	True	True	44	45.2029	71.4286
+A0AA88XA20	Eudicots	Active	True	True	True	63	33.9419	100
+A0AA89AH61	Eudicots	Active	True	False	False	60		
+A0AA89AJZ9	Eudicots	Active	True	False	False	56		
+A0AA89ART0	Eudicots	Active	False	False	False			
+A0AAD1ZDJ7	Eudicots	Active	True	True	True	53	40.9808	80
+A0AAD1ZQZ6	Eudicots	Active	True	True	True	29	40.7004	91.6667
+A0AAD2AAS1	Eudicots	Active	True	False	False	67		
+A0AAD2DSE2	Eudicots	Active	True	False	False	58		
+A0AAD2EFH0	Eudicots	Active	True	False	False	60		
+A0AAD4IYR6	Eudicots	Active	True	True	True	33	37.8405	85
+A0AAD4J2W3	Eudicots	Active	True	True	True	13	50.3477	46.6667
+A0AAD4JBR8	Eudicots	Active	True	True	True	32	44.0333	85.1852
+A0AAD4PBG0	Eudicots	Active	True	True	True	53	46.33	73.6842
+A0AAD4PC04	Eudicots	Active	True	True	True	37	57.1436	27.2727
+A0AAD4SRV5	Eudicots	Active	True	True	True	61	40.949	90
+A0AAD4T4U3	Eudicots	Active	True	True	True	28	39.7496	92.5926
+A0AAD4UVA2	Eudicots	Active	True	False	False	99		
+A0AAD4ZFG3	Eudicots	Active	False	True	False		46.0524	65.7895
+A0AAD5BR09	Eudicots	Active	False	True	False		49.5875	45.8333
+A0AAD5BY18	Eudicots	Active	True	False	False	22		
+A0AAD5BYX1	Eudicots	Active	True	True	True	54	49.6415	69.2308
+A0AAD5CD10	Eudicots	Active	True	True	True	25	40.9994	75
+A0AAD5CGY2	Eudicots	Active	True	False	False	27		
+A0AAD5CHD4	Eudicots	Active	True	True	True	36	51.2391	45.4545
+A0AAD5CIV8	Eudicots	Active	True	True	True	10	55.7533	25
+A0AAD5CJ62	Eudicots	Active	True	True	True	25	58.9867	25
+A0AAD5CJY9	Eudicots	Active	True	True	True	4	55.1983	33.3333
+A0AAD5CPH4	Eudicots	Active	True	True	True	71	50.8058	58.3333
+A0AAD5CQB8	Eudicots	Active	True	True	True	40	39.3246	95.8333
+A0AAD5DTR3	Green algae	Active	True	False	False	67		
+A0AAD5G568	Eudicots	Active	True	True	True	34	42.1987	87.5
+A0AAD5IU59	Eudicots	Active	True	True	True	34	59.0542	0
+A0AAD5IVL5	Eudicots	Active	True	False	False	41		
+A0AAD5IYF3	Eudicots	Active	True	True	True	28	51.6062	51.7241
+A0AAD5NRB7	Eudicots	Active	True	True	True	72	48.2276	76.1905
+A0AAD5NRC9	Eudicots	Active	True	False	False	36		
+A0AAD5NTJ7	Eudicots	Active	True	True	True	39	43.8117	83.3333
+A0AAD5ZAK0	Monocots	Active	True	True	True	26	40.0192	96
+A0AAD6EN75	Monocots	Active	True	True	True	44	43.0542	91.6667
+A0AAD6ET44	Monocots	Active	True	True	True	46	52.3665	40
+A0AAD6KC16	Eudicots	Active	True	False	False	52		
+A0AAD6KCD7	Eudicots	Active	True	True	True	57	48.4073	68.1818
+A0AAD6KDM5	Eudicots	Active	True	True	True	25	59.5033	0
+A0AAD6P6J5	Eudicots	Active	True	False	False	46		
+A0AAD6P6N3	Eudicots	Active	True	True	True	26	38.0458	91.6667
+A0AAD6P6S6	Eudicots	Active	True	True	True	45	42.9708	79.1667
+A0AAD6P8Q5	Eudicots	Pseudo	True	True	True	10	47.8664	57.1429
+A0AAD7LPV2	Eudicots	Active	True	True	True	30	46.6642	62.5
+A0AAD7M1H0	Eudicots	Active	True	True	True	46	45.8524	64.7059
+A0AAD7M1M4	Eudicots	Active	True	False	False	44		
+A0AAD7PU09	Eudicots	Active	True	True	True	36	47.6056	77.7778
+A0AAD7PUT8	Eudicots	Active	True	True	True	55	38.2557	85.7143
+A0AAD7PUZ1	Eudicots	Active	True	True	True	45	51.1788	47.0588
+A0AAD7PVB9	Eudicots	Active	False	True	False		51.25	52.9412
+A0AAD8GYF7	Eudicots	Active	False	False	False			
+A0AAD8H1I2	Eudicots	Active	False	True	False		47.7615	69.2308
+A0AAD8H2G5	Eudicots	Active	True	False	False	92		
+A0AAD8IZG2	Eudicots	Active	True	True	True	31	40.99	83.3333
+A0AAD8K1N8	Eudicots	Active	True	True	True	15	39.6052	93.5484
+A0AAD8K2L7	Eudicots	Active	True	False	False	103		
+A0AAD8KP42	Eudicots	Active	True	True	True	40	35.9457	100
+A0AAD8KVG7	Eudicots	Active	True	True	True	59	54.6993	35.7143
+A0AAD8KZY6	Eudicots	Active	True	True	True	57	50.2323	69.2308
+A0AAD8L0C6	Eudicots	Active	True	True	True	32	40.3583	95.8333
+A0AAD8LF18	Eudicots	Active	True	True	True	53	55.19	25
+A0AAD8MB16	Eudicots	Active	True	False	False	187		
+A0AAD8N2S6	Eudicots	Active	True	True	True	51	44.628	68
+A0AAD8NR31	Eudicots	Active	True	True	True	53	44.7623	69.2308
+A0AAD8QGQ8	Monocots	Active	True	True	True	22	34.3327	95.4545
+A0AAD8RH80	Monocots	Pseudo	True	False	False	39		
+A0AAD8SCT7	Monocots	Pseudo	True	True	True	25	39.8428	80
+A0AAD8SD11	Monocots	Active	True	True	True	29	51.2183	41.6667
+A0AAD8SEH8	Monocots	Active	True	True	True	27	48.7158	70.8333
+A0AAD8WD27	Monocots	Pseudo	True	True	True	16	36.26	100
+A0AAD8WD40	Monocots	Active	True	True	True	37	47.212	65
+A0AAD8X707	Monocots	Active	True	True	True	15	40.1938	82.7586
+A0AAD9INK4	Green algae	Active	False	True	False		32.3243	94.2857
+A0AAD9UBA9	Eudicots	Active	True	True	True	17	46.4293	66.6667
+A0AAD9XMD7	Eudicots	Active	True	True	True	40	41.4313	95.6522
+A0AAD9XNU0	Eudicots	Active	True	False	False	18		
+A0AAD9XPF0	Eudicots	Active	True	False	False	29		
+A0AAD9XPQ6	Eudicots	Active	True	True	True	92	43.8524	85.7143
+A0AAD9ZLE9	Eudicots	Active	True	True	True	47	36.6135	100
+A0AAD9ZMR5	Eudicots	Active	True	True	True	40	48.8886	61.9048
+A0AAD9ZMS8	Eudicots	Active	True	True	True	22	55.2947	15.7895
+A0AAE0CTK2	Eudicots	Active	True	True	True	44	44.4816	73.6842
+A0AAE0DSZ4	Eudicots	Active	True	False	False	37		
+A0AAE0DY81	Eudicots	Active	True	True	True	18	49.368	53.3333
+A0AAE0FTS2	Green algae	Active	True	False	False	4		
+A0AAE0G026	Green algae	Active	True	False	False	124		
+A0AAE1INI9	Eudicots	Active	True	True	True	63	35.3364	100
+A0AAE1JED1	Eudicots	Pseudo	True	True	True	34	35.104	98.7179
+A0AAE1JFT8	Eudicots	Pseudo	True	True	True	28	37.9291	97.2973
+A0AAE1JN27	Eudicots	Active	True	True	True	59	47.6863	68.75
+A0AAE1K814	Eudicots	Active	True	True	True	10	41.1853	86.6667
+A0AAE1M5P0	Eudicots	Active	True	True	True	80	41.5616	78.9474
+A0AAE1QUU1	Eudicots	Active	True	True	True	42	52.5244	44.4444
+A0AAE1QVT3	Eudicots	Active	True	True	True	47	58.5325	37.5
+A0AAE1QXS1	Eudicots	Active	True	True	True	51	54.8256	33.3333
+A0AAE1RHC1	Eudicots	Active	True	True	True	8	42.3584	84
+A0AAE1RN40	Eudicots	Pseudo	True	True	True	26	40.0548	100
+A0AAE1SPH2	Eudicots	Active	True	True	True	30	39.2723	83.871
+A0AAE1SZL6	Eudicots	Active	True	False	False	57		
+A0AAE1VA86	Eudicots	Active	True	True	True	30	40.436	92
+A0AAE1XLZ6	Eudicots	Active	True	True	True	38	43.1294	74.1935
+A0AAE1YNE4	Eudicots	Active	True	True	True	32	41.1548	92
+A0AAE1YXN5	Eudicots	Active	True	True	True	60	52.1382	63.6364
+A0AAE1YXN6	Eudicots	Active	True	True	True	48	48.7722	61.1111
+A0AAE1YYL8	Eudicots	Active	True	True	True	65	36.7415	90
+A0AAE2BY03	Eudicots	Active	True	True	True	63	40.9211	89.4737
+A0AAE2C1A4	Eudicots	Active	True	True	True	48	49.0332	63.1579
+A0AAE2C6K9	Eudicots	Active	True	True	True	38	42.2229	93.5484
+A0AAF0PUP5	Eudicots	Active	True	False	False	34		
+A0AAF0PX97	Eudicots	Active	True	True	True	56	58.02	33.3333
+A0AAF0PXD2	Eudicots	Active	True	True	True	55	42.35	77.7778
+A0AAF0TID7	Eudicots	Active	True	True	True	36	43.692	72
+A0AAF0TSD9	Eudicots	Active	True	True	True	37	48.6312	57.6923
+A0AAF0WTM8	Eudicots	Active	True	True	True	26	37.99	100
+A0AAF0X4J4	Eudicots	Active	True	True	True	47	43.2608	76
+A0AAF0XAW8	Eudicots	Active	True	True	True	46	48.2323	69.2308
+A0AAF0XD51	Eudicots	Active	True	False	False	90		
+A0AAF1AJN4	Eudicots	Active	True	False	False	35		
+A0AAJ6TE26	Eudicots	Active	True	True	True	33	55.0911	38.8889
+A0AAJ6TEX1	Eudicots	Active	True	True	True	35	49.6124	52.9412
+A0AAJ6UNX2	Eudicots	Active	True	True	True	29	44.7438	88.4615
+A0AAJ6V679	Eudicots	Active	True	True	True	37	46.5653	70.5882
+A0AAJ6V6D9	Eudicots	Active	True	True	True	60	47.1786	72.7273
+A0AAJ6V7A2	Eudicots	Active	False	True	False		49.5394	70.5882
+A0AAJ6X2Q1	Eudicots	Active	True	True	True	23	43.1304	71.4286
+A0AAJ6X323	Eudicots	Active	True	True	True	42	41.0596	95.8333
+A0AAN7E685	Eudicots	Active	False	True	False		47.7774	63.1579
+A0AAN7E6A2	Eudicots	Active	True	True	True	48	44.2125	90
+A0AAN7E6J2	Eudicots	Active	True	False	False	20		
+A0AAN7E7A6	Eudicots	Active	False	True	False		43.9516	68.4211
+A0AAN7EIS1	Eudicots	Active	True	True	True	21	41.3716	92
+A0AAN7GQJ5	Eudicots	Active	True	True	True	28	42.8689	74.0741
+A0AAN7IX06	Eudicots	Active	True	True	True	16	40.6624	100
+A0AAN7J026	Eudicots	Pseudo	True	True	True	38	46.3756	62.963
+A0AAN7JZ40	Eudicots	Active	True	True	True	37	44.7934	68.75
+A0AAN7K2M0	Eudicots	Active	True	True	True	63	46.8529	76.4706
+A0AAN7K4S3	Eudicots	Active	True	True	True	62	45.5388	76.4706
+A0AAN7K5D1	Eudicots	Active	True	True	True	39	46.637	85
+A0AAN7KSV5	Eudicots	Active	True	True	True	39	49.8035	60
+A0AAN7LP70	Eudicots	Active	True	True	True	37	43.6331	71.875
+A0AAN7M1D7	Eudicots	Active	True	True	True	28	38.1752	100
+A0AAN7RB32	Eudicots	Active	True	True	True	63	45.2224	76.4706
+A0AAN8U642	Eudicots	Active	True	True	True	27	40.7293	86.6667
+A0AAN8UG03	Eudicots	Active	True	True	True	55	54.9511	33.3333
+A0AAN8UID6	Eudicots	Active	True	True	True	38	41.9788	76.4706
+A0AAN8UR39	Eudicots	Active	True	True	True	22	40.5289	92.5926
+A0AAN8VMF3	Eudicots	Active	True	True	True	13	40.6092	96
+A0AAN8W3Z9	Eudicots	Active	True	True	True	39	41.3011	78.5714
+A0AAN8YMC8	Eudicots	Active	True	True	True	33	41.224	92
+A0AAN9E7M0	Eudicots	Active	True	True	True	40	37.9056	88.8889
+A0AAN9EH42	Eudicots	Active	True	True	True	29	47.9603	63.3333
+A0AAN9HUF9	Eudicots	Active	True	True	True	79	56.7894	35.2941
+A0AAN9J6K9	Eudicots	Active	True	True	True	26	42.4164	78.5714
+A0AAN9JNK0	Eudicots	Active	True	True	True	53	40.9889	88.8889
+A0AAN9JQK9	Eudicots	Active	True	True	True	29	50.1419	68.75
+A0AAN9KL34	Eudicots	Active	True	True	True	165	56.6881	18.75
+A0AAN9KMZ1	Eudicots	Active	True	True	True	51	48.1419	66.6667
+A0AAN9LBJ4	Eudicots	Active	True	True	True	47	49.9319	62.5
+A0AAN9LTD3	Eudicots	Active	True	True	True	22	45.9504	80.7692
+A0AAN9N378	Eudicots	Active	True	False	False	93		
+A0AAN9N4K1	Eudicots	Active	True	True	True	52	34.8581	100
+A0AAN9NN37	Eudicots	Active	True	True	True	25	41.8619	80.7692
+A0AAN9Q7U7	Eudicots	Active	True	True	True	43	40.9028	83.3333
+A0AAN9QAV0	Eudicots	Pseudo	True	True	True	81	41.9006	94.4444
+A0AAN9QEA1	Eudicots	Active	True	True	True	43	57.4411	42.1053
+A0AAN9RAU0	Eudicots	Active	True	True	True	122	55.6519	43.75
+A0AAN9RDS7	Eudicots	Active	True	True	True	61	48.9086	61.9048
+A0AAN9SGJ9	Eudicots	Active	True	True	True	26	42.3941	72.4138
+A0AAN9SVY2	Eudicots	Active	True	True	True	59	57.0825	6.25
+A0AAN9T4G9	Eudicots	Active	True	True	True	33	48.3918	64.7059
+A0AAN9XNJ2	Eudicots	Active	True	True	True	58	44.7557	95.2381
+A0AAN9XX35	Eudicots	Active	True	True	True	48	45.9668	68.4211
+A0AAP0BXB2	Monocots	Active	True	True	True	40	47.713	80
+A0AAP0C1C2	Monocots	Active	True	True	True	33	44.0376	84
+A0AAP0CCJ0	Eudicots	Active	True	True	True	34	38.7325	100
+A0AAP0CK42	Eudicots	Active	True	True	True	27	39.4588	82.3529
+A0AAP0D6Z4	Eudicots	Active	True	True	True	27	52.8275	41.6667
+A0AAP0DJP8	Eudicots	Active	True	True	True	56	43.2485	69.2308
+A0AAP0DML4	Eudicots	Active	True	True	True	39	44.8692	68
+A0AAP0HBX6	Eudicots	Active	True	True	True	64	50.9467	50
+A0AAP0HSJ2	Eudicots	Active	True	True	True	19	44.0996	80
+A0AAP0I8J6	Eudicots	Active	True	True	True	62	43.0815	85
+A0AAP0IUP8	Eudicots	Active	True	True	True	17	43.4436	80
+A0AAP0JI47	Eudicots	Active	True	True	True	63	43.1505	75
+A0AAP0K2S3	Eudicots	Active	True	True	True	33	45.5312	68
+A0AAP0NLX1	Eudicots	Active	True	False	False	71		
+A0AAP0PL42	Eudicots	Active	True	False	False	24		
+A0AAP0RAI0	Eudicots	Active	True	False	False	12		
+A0AAQ3JV62	Monocots	Active	True	True	True	15	41.4323	92.3077
+A0AAQ3KDP1	Monocots	Active	True	True	True	46	52.39	30
+A0AAQ3MMB8	Eudicots	Active	True	True	True	48	53.3565	41.1765
+A0AAQ3N8T4	Eudicots	Active	True	True	True	22	45.8915	65.3846
+A0AAQ3P657	Eudicots	Active	True	False	False	37		
+A0AAQ3P7K3	Eudicots	Active	True	False	False	61		
+A0AAQ3Q0C9	Monocots	Pseudo	True	True	True	16	41.0467	71.4286
+A0AAQ3Q0D7	Monocots	Pseudo	True	True	True	8	44.5107	64.2857
+A0AAQ3Q1Q1	Monocots	Pseudo	True	True	True	12	41.049	95.2381
+A0AAQ3QIC4	Monocots	Active	True	True	True	13	43.5564	92
+A0AAQ3SH61	Monocots	Active	True	True	False	46	27.18	100
+A0AAQ3SNP4	Monocots	Active	True	True	True	19	39.9457	92.8571
+A0AAU9LSF6	Eudicots	Active	True	True	True	79	40.0689	88.8889
+A0AAU9M0X7	Eudicots	Active	True	True	True	24	41.277	83.3333
+A0AAU9MND7	Eudicots	Active	True	True	True	103	53.1217	41.6667
+A0AAU9NTA5	Eudicots	Active	True	True	True	32	41.6535	76.4706
+A0AAU9P4J4	Eudicots	Active	True	True	True	65	48.8769	61.5385
+A0AAU9P4W2	Eudicots	Active	True	True	True	59	53.5177	38.4615
+A0AAU9PJQ6	Eudicots	Active	True	True	True	53	46.0575	66.6667
+A0AAU9RH83	Eudicots	Active	True	True	True	19	37.6758	93.5484
+A0AAU9RNB4	Eudicots	Active	True	True	True	6	51.25	53.8462
+A0AAU9T2T5	Eudicots	Active	True	True	True	36	40.3721	70.8333
+A0AAV0C5V9	Eudicots	Active	True	True	True	14	39.2211	94.4444
+A0AAV0CT33	Eudicots	Active	True	True	True	55	53.9872	55.5556
+A0AAV0CX67	Eudicots	Active	True	False	False	19		
+A0AAV0E059	Eudicots	Active	True	True	True	18	36.4033	96.9697
+A0AAV0IZ43	Eudicots	Active	True	True	True	35	51.8709	36.3636
+A0AAV0MGU9	Eudicots	Active	True	True	True	20	45.8181	59.2593
+A0AAV0MHV8	Eudicots	Active	True	True	True	32	44.3889	70.3704
+A0AAV0MJ68	Eudicots	Active	True	True	True	21	45.1667	74.0741
+A0AAV0QR91	Eudicots	Active	True	True	True	34	44.0535	80.7692
+A0AAV0QRU4	Eudicots	Active	True	True	True	45	45.2523	77.2727
+A0AAV0QUG5	Eudicots	Active	True	True	True	44	45.8569	76.9231
+A0AAV0QUP2	Eudicots	Active	True	False	False	45		
+A0AAV0QV08	Eudicots	Active	True	True	True	39	43.7088	84.6154
+A0AAV0Z018	Eudicots	Active	True	True	True	30	52.0706	62.5
+A0AAV0Z103	Eudicots	Pseudo	True	True	True	100	41.1644	83.3333
+A0AAV0Z1G8	Eudicots	Active	True	True	True	33	41.9056	88.8889
+A0AAV1ASU9	Eudicots	Active	True	True	True	11	42.832	73.3333
+A0AAV1B5I1	Eudicots	Active	True	True	True	57	47.5367	61.9048
+A0AAV1C8K4	Eudicots	Active	True	True	True	36	45.1069	65.3846
+A0AAV1D4M9	Eudicots	Active	True	True	True	29	44.2674	66.6667
+A0AAV1D875	Eudicots	Active	True	False	False	46		
+A0AAV1D8T0	Eudicots	Active	True	True	True	24	48.5459	68.1818
+A0AAV1HW66	Green algae	Active	True	True	True	93	50.8569	55.5556
+A0AAV1HXY2	Green algae	Active	True	False	False	94		
+A0AAV1IDA1	Green algae	Active	True	True	True	92	38.2392	89.4737
+A0AAV1R3A6	Eudicots	Active	True	False	False	31		
+A0AAV1R4Z3	Eudicots	Active	True	True	False	53	45.8268	86.3636
+A0AAV1R7K2	Eudicots	Active	True	True	True	72	57.3889	5.55556
+A0AAV1R7M3	Eudicots	Active	True	True	True	33	49.6829	76.4706
+A0AAV1RNR8	Eudicots	Active	True	True	True	23	44.5013	83.3333
+A0AAV1SCA5	Eudicots	Active	True	True	True	29	40.99	81.8182
+A0AAV1W0Z7	Eudicots	Active	True	True	True	14	43.6263	74.2857
+A0AAV1WJF4	Eudicots	Active	True	True	True	41	44.8672	77.7778
+A0AAV1WX81	Eudicots	Active	True	True	True	117	55.0288	35.2941
+A0AAV1Y3F4	Eudicots	Active	True	True	True	13	40.9554	92.3077
+A0AAV1YK18	Eudicots	Active	True	True	True	41	48.8375	62.5
+A0AAV1YLR5	Eudicots	Pseudo	True	False	False	101		
+A0AAV2D984	Eudicots	Active	True	True	True	28	51.0909	40.9091
+A0AAV2ET20	Eudicots	Active	True	True	True	23	45.3348	66.6667
+A0AAV2FXQ2	Eudicots	Active	True	True	True	27	55.5482	11.7647
+A0AAV2FYU4	Eudicots	Active	True	True	True	42	53.0241	35.2941
+A0AAV2G4Q7	Eudicots	Active	True	True	True	32	43.8665	80.7692
+A0AAV2G7R9	Eudicots	Active	True	True	True	69	45.4896	80.7692
+A0AAV3NMQ4	Eudicots	Active	True	True	True	9	39.2527	93.3333
+A0AAV3NYL3	Eudicots	Active	True	True	True	37	42.8061	91.3043
+A0AAV3P7M3	Eudicots	Active	True	True	True	51	53.32	36.3636
+A0AAV3QEP6	Eudicots	Active	True	True	True	5	47.3813	56.25
+A0AAV3R488	Eudicots	Active	True	False	False	25		
+A0AAV3R7A9	Eudicots	Active	True	True	True	27	36.8338	91.6667
+A0AAV3S076	Eudicots	Pseudo	True	True	True	51	51.88	50
+A0AAV3S1D6	Eudicots	Active	True	True	True	29	44.6056	66.6667
+A0AAV5EBI9	Monocots	Active	True	True	True	88	41.567	96.2963
+A0AAV5FAJ4	Monocots	Active	True	True	True	94	51.4835	25
+A0AAV5FYI6	Monocots	Active	True	True	True	34	33.2687	96.875
+A0AAV5FZE6	Monocots	Active	True	False	False	32		
+A0AAV5G0D3	Monocots	Active	True	True	True	21	46.3055	75
+A0AAV5G113	Monocots	Active	True	True	True	47	54.258	25
+A0AAV5G1T2	Monocots	Active	True	True	True	31	51.748	35
+A0AAV5G1T9	Monocots	Active	True	False	False	26		
+A0AAV5G1Y3	Monocots	Pseudo	True	True	True	8	35.5381	100
+A0AAV5G2L4	Monocots	Active	True	True	True	45	55.4575	25
+A0AAV5G2V2	Monocots	Active	True	False	False	43		
+A0AAV5G537	Monocots	Pseudo	True	True	True	9	44.201	76.1905
+A0AAV5HIS4	Eudicots	Active	True	True	True	20	48.1119	59.2593
+A0AAV5IFV2	Eudicots	Active	True	True	True	69	58.9985	0
+A0AAV5IK35	Eudicots	Active	True	False	False	33		
+A0AAV5JUT3	Eudicots	Active	True	True	True	27	43.1912	91.6667
+A0AAV5LE48	Eudicots	Active	True	False	False	53		
+A0AAV5LE92	Eudicots	Active	True	True	True	39	46.159	80
+A0AAV5LEA1	Eudicots	Active	False	True	False		55.8222	16.6667
+A0AAV5M6R3	Eudicots	Active	True	True	True	34	35.935	90.9091
+A0AAV6IF23	Eudicots	Active	False	False	False			
+A0AAV6J0A4	Eudicots	Active	True	True	True	36	44.8756	64
+A0AAV6K7N8	Eudicots	Active	True	True	True	64	45.0372	83.3333
+A0AAV6K815	Eudicots	Active	True	False	False	40		
+A0AAV6L0E0	Eudicots	Active	True	True	True	37	42.539	75.8621
+A0AAV6L0L8	Eudicots	Active	True	False	False	23		
+A0AAV6LKV7	Eudicots	Active	True	True	True	25	41.6456	96.2963
+A0AAV6LWJ3	Eudicots	Active	True	True	True	52	49.81	76.4706
+A0AAV6M7M4	Eudicots	Active	True	True	True	20	37.144	92
+A0AAV6MKN8	Eudicots	Active	True	True	True	10	46.1242	65.3846
+A0AAV6MWI1	Eudicots	Active	True	True	True	59	43.9518	76.4706
+A0AAV6NH62	Eudicots	Active	True	True	True	22	46.8658	61.5385
+A0AAV6WDB9	Eudicots	Active	True	True	False	187	35.7936	90.9091
+A0AAV6WF32	Eudicots	Active	False	True	False		54.5482	45.4545
+A0AAV6WLI2	Eudicots	Active	True	True	True	42	54.7955	45.4545
+A0AAV6WNY3	Eudicots	Active	True	False	False	59		
+A0AAV6WP41	Eudicots	Active	True	True	True	41	55.6373	45.4545
+A0AAV6XD39	Eudicots	Active	True	True	True	36	43.7462	84.6154
+A0AAV6YFB1	Eudicots	Active	True	True	True	33	42.6194	74.1935
+A0AAV7ERJ6	Basal angiosperms	Active	True	True	True	214	46.947	90
+A0AAV7EV11	Basal angiosperms	Pseudo	True	True	True	19	50.923	55
+A0AAV7EV36	Basal angiosperms	Active	True	True	True	16	44.6688	68
+A0AAV7EW15	Basal angiosperms	Pseudo	True	True	True	69	54.832	30
+A0AAV7GYR6	Monocots	Active	True	True	True	55	47.6305	80
+A0AAV7HE79	Monocots	Active	True	True	True	10	42.6887	95.8333
+A0AAV8DD18	Monocots	Active	True	True	True	46	49.5865	55
+A0AAV8EGS6	Monocots	Active	True	True	True	16	39.8244	96
+A0AAV8EZY7	Monocots	Active	True	True	True	33	43.6468	92
+A0AAV8PRD1	Monocots	Active	True	True	True	29	39.9108	92
+A0AAV8Q9R7	Monocots	Active	True	True	True	41	51.834	35
+A0AAV8R4S7	Monocots	Active	False	False	False			
+A0AAV8REK6	Monocots	Active	True	True	True	17	44.0156	92
+A0AAV8RFR5	Monocots	Active	True	True	True	43	51.5785	40
+A0AAV8SRG1	Eudicots	Active	True	True	True	28	49.2847	82.3529
+A0AAV8SRY3	Eudicots	Active	True	True	True	39	46.8989	77.7778
+A0AAV8SS87	Eudicots	Active	True	False	False	36		
+A0AAV8ST40	Eudicots	Active	True	True	True	35	44.0117	86.9565
+A0AAV8STQ5	Eudicots	Active	True	True	True	77	54.8445	35
+A0AAV8U7N7	Eudicots	Active	True	True	True	57	48.1773	63.6364
+A0AAV8UCZ2	Eudicots	Active	True	True	True	30	43.3175	71.4286
+A0AAV9AB21	Monocots	Active	True	True	True	19	40.526	96
+A0AAV9ANK4	Monocots	Active	False	False	False			
+A0AAV9BBI8	Monocots	Pseudo	True	False	False	9		
+A0AAV9CG29	Monocots	Active	True	True	True	52	39.5016	100
+A0AAV9DZ41	Monocots	Pseudo	True	True	True	9	46.573	70
+A0AAV9DZ84	Monocots	Active	True	True	True	32	42.392	96
+A0AAV9EIW6	Monocots	Active	True	True	True	46	47.784	65
+A0AAV9MA25	Eudicots	Active	True	True	True	17	41.222	96
+A0AAV9MN99	Eudicots	Active	True	True	True	30	41.2433	76.6667
+A0AAV9MP28	Eudicots	Active	True	True	True	52	52.3967	55.5556
+A0AAV9MP32	Eudicots	Active	True	True	True	51	59.4031	31.25
+A0AAV9MPE5	Eudicots	Active	True	True	True	55	57.5033	33.3333
+A0AAW0IYQ0	Eudicots	Active	True	True	True	18	41.7512	92
+A0AAW0JCN1	Eudicots	Active	True	True	True	11	42.3916	92
+A0AAW0JXH0	Eudicots	Active	False	False	False			
+A0AAW0KPW2	Eudicots	Pseudo	True	True	True	22	34.7935	100
+A0AAW0KQV1	Eudicots	Active	True	True	True	15	41.7968	76
+A0AAW0LIE4	Eudicots	Active	True	False	False	40		
+A0AAW1PCI8	Green algae	Active	True	True	True	91	34.0198	89.8305
+A0AAW1QAN7	Green algae	Active	False	False	False			
+A0AAW1QIH5	Green algae	Active	True	True	True	63	40.57	85.7143
+A0AAW1QVL9	Green algae	Pseudo	True	False	False	85		
+A0AAW1R058	Green algae	Active	True	False	False	135		
+A0AAW1S5I4	Green algae	Active	False	False	False			
+A0AAW1SL61	Green algae	Active	True	True	True	85	40.5303	94.7368
+A0AAW1SMM8	Green algae	Active	True	False	False	24		
+A0AAW1T5H1	Green algae	Active	True	True	True	47	41.4062	82.3529
+A0AAW1VVU8	Eudicots	Active	True	True	True	11	42.1433	76.9231
+A0AAW1W0B9	Eudicots	Active	True	True	True	29	38.5643	95.6522
+A0AAW2BST3	Eudicots	Active	True	True	True	15	50.1781	68.75
+A0AAW2BYI7	Eudicots	Active	True	True	True	59	45.1515	80
+A0AAW2CC47	Eudicots	Active	True	True	True	16	44.7308	79.1667
+A0AAW2DCA4	Eudicots	Pseudo	True	True	True	32	42.658	72
+A0AAX4PBB6	Green algae	Active	True	True	True	24	34.5521	92.3077
+A0AAX6DHP0	Monocots	Active	True	True	True	13	40.7248	92
+A0AAX6DRX4	Monocots	Active	True	True	True	45	39.321	100
+A0AAX6H766	Monocots	Active	False	True	False		54.4992	38.4615
+A0AAX6ICW1	Monocots	Active	True	True	True	17	41.9239	95.6522
+A0AAX6IJP4	Monocots	Active	True	True	True	14	44.4419	73.0769
+A0AB40B4U8	Monocots	Active	True	True	True	34	42.8712	92.3077
+A0AB40BEC3	Monocots	Active	True	True	True	43	50.5995	40
+A0AB40E5K5	Eudicots	Active	True	True	True	35	39.7925	95.8333
+A0ABC8J3W9	Eudicots	Active	True	True	True	26	44.7184	65.625
+A0ABC8L509	Eudicots	Active	True	True	True	38	52.8485	46.1538
+A0ABC8M1H6	Eudicots	Active	True	True	True	21	54.7111	33.3333
+A0ABC8S5E3	Eudicots	Active	True	True	True	159	51.7979	46.4286
+A0ABC8STC4	Eudicots	Active	True	True	True	19	39.9084	96
+A0ABC8T127	Eudicots	Active	False	False	False			
+A0ABC8T6Q1	Eudicots	Active	True	True	True	52	49.7694	50
+A0ABC8WTC3	Monocots	Active	True	True	True	51	37.5715	95
+A0ABC8WTI2	Monocots	Active	True	True	True	44	56.388	15
+A0ABC8WU13	Monocots	Pseudo	True	True	True	15	37.1945	95.4545
+A0ABC8WU83	Monocots	Pseudo	True	True	True	12	36.963	95
+A0ABC8XTC6	Monocots	Active	True	True	True	30	38.491	95
+A0ABC8XWG4	Monocots	Active	True	True	True	23	38.1714	96.4286
+A0ABD0UY06	Monocots	Active	True	True	True	59	42.5375	100
+A0ABD0VKJ4	Monocots	Active	True	True	True	14	43.6562	70.8333
+A0ABD1A2W8	Eudicots	Active	True	True	True	29	38.4373	89.1892
+A0ABD1ALB6	Eudicots	Active	True	True	True	15	56.1015	46.1538
+A0ABD1BIC4	Eudicots	Active	True	True	True	22	41.3396	92.5926
+A0ABD1FMI2	Eudicots	Active	True	True	True	32	46.5931	84.6154
+A0ABD1FQS3	Eudicots	Active	True	True	True	18	41.128	80
+A0ABD1FR68	Eudicots	Active	True	True	True	50	46.5705	68.4211
+A0ABD1HP41	Eudicots	Active	True	True	True	27	40.0285	85
+A0ABD1I2L6	Eudicots	Active	True	True	True	13	38.8379	96.4286
+A0ABD1MPD9	Eudicots	Active	True	False	False	65		
+A0ABD1N1Y1	Eudicots	Active	True	True	True	44	47.8922	72.2222
+A0ABD1N4H9	Eudicots	Active	True	True	True	50	48.9478	88.8889
+A0ABD1N6T7	Eudicots	Active	True	True	True	59	41.4552	100
+A0ABD1N9E4	Eudicots	Active	True	False	False	107		
+A0ABD1P961	Eudicots	Active	True	True	True	23	54.4878	33.3333
+A0ABD1P970	Eudicots	Active	True	False	False	42		
+A0ABD1PE89	Eudicots	Active	True	True	True	10	37.6379	100
+A0ABD1QKZ7	Eudicots	Active	True	True	True	23	53.83	33.3333
+A0ABD1QL91	Eudicots	Active	True	True	True	63	38.3808	91.6667
+A0ABD1QP92	Eudicots	Active	True	True	True	11	51.5739	50
+A0ABD1TGV3	Eudicots	Active	True	False	False	58		
+A0ABD1VI37	Eudicots	Active	True	True	True	71	54.6321	26.3158
+A0ABD1VIF9	Eudicots	Active	True	True	True	57	46.5568	78.9474
+A0ABD1VJI2	Eudicots	Active	True	True	True	49	40.2432	78.9474
+A0ABD1VJK5	Eudicots	Active	True	True	True	64	51.6516	36.8421
+A0ABD1VTD5	Eudicots	Active	True	True	True	30	38.3492	88
+A0ABD1X237	Eudicots	Active	True	True	True	40	37.6704	84
+A0ABD1XYN5	Bryophytes	Active	True	True	True	25	42.4074	86.9565
+A0ABD2SD94	Eudicots	Active	True	True	True	36	39.4988	96
+A0ABD2T229	Eudicots	Active	True	True	True	55	55.3911	33.3333
+A0ABD2T235	Eudicots	Active	True	False	False	47		
+A0ABD2VLN6	Eudicots	Active	False	True	False		51.923	46.6667
+A0ABD2VMW4	Eudicots	Active	True	True	True	22	41.6347	80
+A0ABD2VPC7	Eudicots	Active	True	True	True	53	53.6111	44.4444
+A0ABD2ZB22	Eudicots	Active	True	True	True	51	50.5989	57.8947
+A0ABD2ZXE0	Eudicots	Active	True	True	True	19	40.415	95.8333
+A0ABD3B0P5	Eudicots	Active	True	True	True	21	45.6348	62.963
+A0ABD3B523	Eudicots	Active	True	True	True	88	50.1	58.3333
+A0ABD3B555	Eudicots	Active	True	True	True	54	53.3658	36.8421
+A0ABD3B5N8	Eudicots	Active	True	True	True	65	42.555	85
+A0ABD3B5R6	Eudicots	Active	True	True	True	44	52.3536	36.3636
+A0ABD3BTV2	Eudicots	Active	True	True	True	32	56.6045	45.4545
+A0ABD3BUG3	Eudicots	Active	True	True	True	59	38.5563	89.4737
+A0ABD3BXJ4	Eudicots	Active	True	True	True	39	45.0539	71.4286
+A0ABD3EDF7	Eudicots	Active	True	True	True	14	43.2965	74.1935
+A0ABD3I9M7	Bryophytes	Active	True	True	True	31	44.6857	86.9565
+A0ABD3J9N2	Eudicots	Active	True	True	True	64	45.484	75
+A0ABD3JIS4	Eudicots	Active	True	True	True	56	45.9447	76.4706
+A0ABD3KI47	Eudicots	Active	True	True	True	29	42.62	74.1935
+A0ABD3LZE0	Eudicots	Active	True	True	True	29	41.1621	75
+A0ABD3RNA2	Eudicots	Active	True	False	False	53		
+A0ABD3T8T3	Eudicots	Active	True	True	True	28	42.9654	71.4286
+A0ABD3TCK0	Eudicots	Active	True	True	True	38	45.9117	76.6667
+A0ABD3TLE3	Eudicots	Active	True	True	True	30	43.2179	75
+A0ABD3U4B6	Eudicots	Active	True	True	False	58	34.8753	89.4737
+A0ABD3U5N7	Eudicots	Active	True	True	True	49	44.2425	100
+A2XHH8	Monocots	Pseudo	True	True	True	26	38.8985	100
+A2XHI1	Monocots	Active	True	True	True	33	36.2796	95.8333
+A2XHI3	Monocots	Active	False	True	False		36.35	91.6667
+A2XHI5	Monocots	Active	True	True	True	36	49.71	40
+A9PFA4	Eudicots	Active	True	True	True	35	41.0689	96.4286
+B6SUK0	Monocots	Pseudo	True	True	True	15	32.5935	95
+B9RA22	Eudicots	Active	True	True	True	33	38.9196	100
+B9SIN7	Eudicots	Active	True	True	True	32	53.2565	29.4118
+B9SIN8	Eudicots	Active	True	False	False	10		
+B9SIP1	Eudicots	Active	True	False	False	24		
+B9SKF8	Eudicots	Active	True	True	True	43	45.3621	68.9655
+C5WRG5	Monocots	Active	True	True	True	20	43.3136	67.8571
+C5WXQ4	Monocots	Active	True	True	True	44	50.0015	35
+C5WXQ6	Monocots	Pseudo	True	True	True	20	42.4923	81.8182
+C5YSL0	Monocots	Pseudo	True	True	True	22	37.57	100
+D7KP27	Eudicots	Active	False	True	False		33.7257	96.6667
+D7MGJ4	Eudicots	Active	True	True	True	39	43.2705	82.0513
+D7MR90	Eudicots	Active	True	True	True	43	54.9462	38.4615
+D8RZ15	Lycophytes and ferns	Active	True	True	True	24	44.8544	70.3704
+D8TNV9	Green algae	Active	True	True	True	128	40.5072	79.3103
+F2DF43	Monocots	Active	True	True	True	27	56.9621	16.6667
+F2DG57	Monocots	Active	True	True	True	20	43.9486	68.9655
+F2DSN7	Monocots	Active	True	True	True	21	55.5863	29.1667
+F2EH48	Monocots	Active	True	True	True	38	54.1005	20
+G7INX3	Eudicots	Active	True	True	True	34	45.2759	70.5882
+G7IPJ0	Eudicots	Pseudo	True	True	True	101	40.4039	83.3333
+G7IPJ2	Eudicots	Active	True	False	False	41		
+G7JCS0	Eudicots	Active	True	True	True	53	56.9286	42.8571
+I0YU67	Green algae	Active	True	True	True	46	41.6613	76.3158
+I0Z1T1	Green algae	Active	True	False	False	77		
+I0Z430	Green algae	Active	False	True	False		40.7131	88.5714
+I1H4W4	Monocots	Active	True	True	True	25	32.772	100
+I1H4W5	Monocots	Active	True	True	True	26	35.6864	95.4545
+I1H4W7	Monocots	Active	True	True	True	30	45.9825	87.5
+I1H4W8	Monocots	Active	True	True	True	25	50.6067	37.5
+I1H4W9	Monocots	Pseudo	True	True	True	12	38.713	95
+I1J6A8	Eudicots	Active	True	True	True	3	41.2287	71.875
+I1LX49	Eudicots	Active	True	True	True	30	44.0405	95.2381
+I1PBW6	Monocots	Pseudo	True	True	True	26	37.068	100
+I1PBW8	Monocots	Active	False	True	False		35.6958	91.6667
+I1PBW9	Monocots	Active	True	True	True	37	51.6925	35
+J3LPD6	Monocots	Pseudo	True	False	False	9		
+J3LPD7	Monocots	Active	True	True	True	41	33.0054	95.8333
+J3LPD8	Monocots	Active	False	True	False		53.195	30
+J3N500	Monocots	Active	False	True	False		53.2111	42.8571
+K4AB17	Monocots	Active	True	True	True	30	39.4105	95
+K4ABG3	Monocots	Pseudo	True	True	True	14	33.0434	97.3684
+K4ABI7	Monocots	Active	True	True	True	37	52.0275	35
+K4ABP9	Monocots	Active	True	True	True	27	36.666	95
+K4ABQ1	Monocots	Pseudo	True	True	True	14	36.8024	88
+K4ABX4	Monocots	Pseudo	True	True	True	18	34.6435	95
+K4ABY5	Monocots	Active	True	True	True	14	46.8846	67.8571
+K4B2A1	Eudicots	Active	True	True	True	50	53.1533	44.4444
+K7L5D0	Eudicots	Active	True	False	False	29		
+K7L5D3	Eudicots	Active	True	True	True	44	56.9031	31.25
+K7L7D7	Eudicots	Active	True	True	True	34	47.4105	68.4211
+K7LAK3	Eudicots	Active	True	True	True	5	36.6493	96.6667
+K7LXW0	Eudicots	Active	True	True	True	48	40.4844	83.3333
+K7M9R8	Eudicots	Active	True	True	True	79	47.36	71.4286
+K7M9S1	Eudicots	Active	True	True	True	40	54.5063	43.75
+K7M9S2	Eudicots	Active	True	False	False	41		
+K7VCW5	Monocots	Active	True	True	True	30	43.7715	90
+K7VHC2	Monocots	Active	True	False	False	37		
+K7VXY4	Monocots	Active	True	True	True	9	38.8543	92.8571
+M1A2U8	Eudicots	Active	True	True	True	37	43.3036	72
+M1AXU4	Eudicots	Active	True	False	False	51		
+M1AXU6	Eudicots	Active	True	True	True	54	55.9744	33.3333
+M4DBK4	Eudicots	Active	True	True	True	52	47.2303	61.7647
+M4E673	Eudicots	Active	True	True	True	17	55.4392	30.7692
+M4ESZ9	Eudicots	Active	True	True	True	45	50.4067	55.5556
+M4EUE8	Eudicots	Active	True	True	True	28	39.6941	93.75
+M5VZ51	Eudicots	Active	True	True	True	54	47.4248	80.9524
+M5W2S5	Eudicots	Active	True	True	True	95	51.22	41.1765
+M5X0D9	Eudicots	Active	True	True	True	32	40.4374	95.6522
+M5XIN3	Eudicots	Active	True	True	True	38	40.73	79.1667
+M7ZG79	Monocots	Active	True	True	True	23	47.5412	79.1667
+Q75LQ1	Monocots	Pseudo	True	True	True	26	38.3765	95
+Q75LQ8	Monocots	Active	False	True	False		34.85	91.6667
+Q7XJE5	Eudicots	Active	True	True	True	15	42.9026	76.9231
+Q7XJE6	Eudicots	Active	True	True	True	17	39.1359	92.5926
+Q9FMG1	Eudicots	Active	True	True	True	15	56.7792	30.7692
+R0F4K5	Eudicots	Active	True	True	True	58	43.4641	79.4872
+R0GPG4	Eudicots	Active	True	False	False	26		
+R0GPQ5	Eudicots	Active	True	False	False	35		
+S8C800	Eudicots	Active	False	False	False			
+S8DHE7	Eudicots	Active	False	True	False		45.8067	76.1905
+S8DVQ1	Eudicots	Active	True	False	False	47		
+S8E4E8	Eudicots	Active	False	True	False		48.7672	55.1724
+S8EAA8	Eudicots	Active	True	True	True	22	45.5319	65.3846
+U5CXH3	Basal angiosperms	Active	True	True	True	13	38.3655	90.9091
+V4KMF6	Eudicots	Active	True	True	True	23	45.8326	62.963
+V4KVR5	Eudicots	Active	True	True	True	2	50.3058	58.3333
+V4MP61	Eudicots	Active	True	True	True	106	43.8716	78.9474
+V4SEH0	Eudicots	Active	True	False	False	57		
+V4SIY5	Eudicots	Active	True	False	False	57		
+V4SIZ2	Eudicots	Active	True	True	True	25	46.0856	77.7778
+V4VD22	Eudicots	Active	True	True	True	39	41.3807	75.8621
+V7B5A6	Eudicots	Active	False	True	False		52.6019	37.037
+V7BTN0	Eudicots	Active	True	True	True	48	51.0341	64.7059
+V7BV04	Eudicots	Active	True	True	True	47	51.1006	52.9412
+V7CLQ8	Eudicots	Active	True	False	False	26		
+V7CQ98	Eudicots	Active	True	True	True	55	45.1448	76.1905
+W0U0F4	Monocots	Active	True	True	True	18	41.7724	79.3103
+W1P244	Basal angiosperms	Active	True	True	True	29	48.1289	53.5714
+W9QRG7	Eudicots	Active	True	False	False	56		
+W9R3G3	Eudicots	Active	True	True	True	52	44.3573	100
+W9R5Z1	Eudicots	Active	True	True	True	65	47.6725	80
+W9SC54	Eudicots	Active	True	True	True	28	40.1575	95.8333

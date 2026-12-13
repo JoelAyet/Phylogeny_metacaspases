@@ -1,0 +1,7 @@
+metric	comparison	n1	n2	med1	med2	test	p_value
+GRAVY	280-loop Active vs Pseudo	1614	112	-0.861111	-0.714583	MWU	1.22314e-07
+GRAVY	360-loop Active vs Pseudo	1370	97	0.3875	0.055	MWU	7.6207e-05
+GRAVY	Paired 280-loop vs 360-loop	1431	1431	-0.861111	0.352	Wilcoxon	3.71607e-209
+NCPR	280-loop Active vs Pseudo	1614	112	-0.166667	-0.0588235	MWU	7.66414e-20
+NCPR	360-loop Active vs Pseudo	1370	97	0	0.1	MWU	0.000925559
+NCPR	Paired 280-loop vs 360-loop	1431	1431	-0.166667	0	Wilcoxon	2.64346e-231

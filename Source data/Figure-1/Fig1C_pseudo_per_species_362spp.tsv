@@ -1,0 +1,363 @@
+clade	species_key	n_proteins	n_active	n_pseudo	pct_pseudo
+Basal angiosperms	Amborella trichopoda	2	2	0	0
+Basal angiosperms	Aristolochia fimbriata	4	2	2	50
+Basal angiosperms	Cinnamomum micranthum	8	8	0	0
+Basal angiosperms	Persea americana	4	4	0	0
+Bryophytes	Ceratodon purpureus	2	2	0	0
+Bryophytes	Marchantia polymorpha	1	1	0	0
+Bryophytes	Physcomitrium patens	2	2	0	0
+Bryophytes	Riccia fluitans	1	1	0	0
+Bryophytes	Riccia sorocarpa	1	1	0	0
+Bryophytes	Sphagnum jensenii	2	2	0	0
+Bryophytes	Sphagnum troendelagicum	2	2	0	0
+Eudicots	Abeliophyllum distichum	5	5	0	0
+Eudicots	Abrus precatorius	6	6	0	0
+Eudicots	Acacia crassicarpa	6	4	2	33.3333
+Eudicots	Acer negundo	6	6	0	0
+Eudicots	Acer saccharum	5	5	0	0
+Eudicots	Acer yangbiense	5	5	0	0
+Eudicots	Actinidia chinensis	6	6	0	0
+Eudicots	Actinidia rufa	3	3	0	0
+Eudicots	Ambrosia artemisiifolia	12	12	0	0
+Eudicots	Anisodus acutangulus	8	8	0	0
+Eudicots	Anisodus tanguticus	8	7	1	12.5
+Eudicots	Aquilegia coerulea	2	2	0	0
+Eudicots	Arabidopsis arenosa	3	3	0	0
+Eudicots	Arabidopsis lyrata	3	3	0	0
+Eudicots	Arabidopsis suecica	3	3	0	0
+Eudicots	Arabidopsis thaliana	3	3	0	0
+Eudicots	Arabis alpina	4	4	0	0
+Eudicots	Arabis nemorensis	4	4	0	0
+Eudicots	Arachis duranensis	6	5	1	16.6667
+Eudicots	Arachis hypogaea	7	6	1	14.2857
+Eudicots	Arctium lappa	5	5	0	0
+Eudicots	Artemisia annua	9	9	0	0
+Eudicots	Bauhinia variegata	6	6	0	0
+Eudicots	Brassica campestris	8	8	0	0
+Eudicots	Brassica carinata	7	7	0	0
+Eudicots	Brassica cretica	2	2	0	0
+Eudicots	Brassica napus	8	8	0	0
+Eudicots	Brassica oleracea	4	4	0	0
+Eudicots	Buddleja alternifolia	7	7	0	0
+Eudicots	Cajanus cajan	5	5	0	0
+Eudicots	Camelina sativa	3	3	0	0
+Eudicots	Camellia lanceoleosa	7	6	1	14.2857
+Eudicots	Camellia sinensis	9	7	2	22.2222
+Eudicots	Canavalia gladiata	6	5	1	16.6667
+Eudicots	Cannabis sativa	6	6	0	0
+Eudicots	Capsella rubella	3	3	0	0
+Eudicots	Capsicum annuum	10	8	2	20
+Eudicots	Capsicum baccatum	9	7	2	22.2222
+Eudicots	Cardamine amara	3	3	0	0
+Eudicots	Carpinus fangiana	3	3	0	0
+Eudicots	Carya illinoinensis	9	9	0	0
+Eudicots	Castanea mollissima	5	4	1	20
+Eudicots	Castilleja foliolosa	4	4	0	0
+Eudicots	Catharanthus roseus	4	4	0	0
+Eudicots	Centaurea solstitialis	6	6	0	0
+Eudicots	Cephalotus follicularis	2	2	0	0
+Eudicots	Cicer arietinum	6	5	1	16.6667
+Eudicots	Cichorium intybus	6	6	0	0
+Eudicots	Cinchona calisaya	7	7	0	0
+Eudicots	Citrullus colocynthis	3	3	0	0
+Eudicots	Citrus clementina	4	4	0	0
+Eudicots	Citrus sinensis	6	6	0	0
+Eudicots	Citrus unshiu	3	3	0	0
+Eudicots	Clitoria ternatea	5	5	0	0
+Eudicots	Coffea arabica	10	10	0	0
+Eudicots	Coffea canephora	6	6	0	0
+Eudicots	Coptis chinensis	2	2	0	0
+Eudicots	Corchorus capsularis	6	6	0	0
+Eudicots	Corchorus olitorius	2	2	0	0
+Eudicots	Crotalaria pallida	3	3	0	0
+Eudicots	Cucumis melo	3	3	0	0
+Eudicots	Cucumis sativus	3	3	0	0
+Eudicots	Cucurbita argyrosperma	5	5	0	0
+Eudicots	Cucurbita maxima	5	5	0	0
+Eudicots	Cucurbita moschata	5	5	0	0
+Eudicots	Cuscuta australis	4	4	0	0
+Eudicots	Cuscuta campestris	5	5	0	0
+Eudicots	Cuscuta epithymum	4	4	0	0
+Eudicots	Cuscuta europaea	4	4	0	0
+Eudicots	Cynara cardunculus	6	6	0	0
+Eudicots	Datura stramonium	6	6	0	0
+Eudicots	Daucus carota	5	5	0	0
+Eudicots	Deinandra increscens	6	6	0	0
+Eudicots	Dillenia turbinata	4	4	0	0
+Eudicots	Dipteronia dyeriana	6	6	0	0
+Eudicots	Dipteronia sinensis	5	5	0	0
+Eudicots	Dorcoceras hygrometricum	4	4	0	0
+Eudicots	Dovyalis caffra	6	6	0	0
+Eudicots	Durio zibethinus	9	9	0	0
+Eudicots	Eruca vesicaria	3	3	0	0
+Eudicots	Erythranthe guttata	5	5	0	0
+Eudicots	Erythroxylum novogranatense	7	7	0	0
+Eudicots	Escallonia herrerae	8	8	0	0
+Eudicots	Escallonia rubra	4	4	0	0
+Eudicots	Eucalyptus globulus	4	4	0	0
+Eudicots	Eucalyptus grandis	5	5	0	0
+Eudicots	Eutrema salsugineum	3	3	0	0
+Eudicots	Ficus carica	4	4	0	0
+Eudicots	Flemingia macrophylla	5	5	0	0
+Eudicots	Forsythia ovata	8	8	0	0
+Eudicots	Fraxinus pennsylvanica	5	5	0	0
+Eudicots	Genlisea aurea	5	5	0	0
+Eudicots	Glycine max	13	13	0	0
+Eudicots	Glycine soja	10	10	0	0
+Eudicots	Gossypium anomalum	6	6	0	0
+Eudicots	Gossypium arboreum	7	7	0	0
+Eudicots	Gossypium aridum	3	3	0	0
+Eudicots	Gossypium armourianum	3	3	0	0
+Eudicots	Gossypium australe	5	5	0	0
+Eudicots	Gossypium barbadense	8	8	0	0
+Eudicots	Gossypium darwinii	7	7	0	0
+Eudicots	Gossypium davidsonii	4	4	0	0
+Eudicots	Gossypium gossypioides	3	3	0	0
+Eudicots	Gossypium harknessii	5	5	0	0
+Eudicots	Gossypium hirsutum	10	10	0	0
+Eudicots	Gossypium klotzschianum	5	5	0	0
+Eudicots	Gossypium laxum	4	4	0	0
+Eudicots	Gossypium mustelinum	8	8	0	0
+Eudicots	Gossypium raimondii	7	7	0	0
+Eudicots	Gossypium schwendimanii	3	3	0	0
+Eudicots	Gossypium stocksii	7	7	0	0
+Eudicots	Gossypium tomentosum	7	7	0	0
+Eudicots	Gossypium trilobum	4	4	0	0
+Eudicots	Handroanthus impetiginosus	9	8	1	11.1111
+Eudicots	Helianthus annuus	10	10	0	0
+Eudicots	Heracleum sosnowskyi	6	6	0	0
+Eudicots	Herrania umbratica	5	5	0	0
+Eudicots	Hevea brasiliensis	13	10	3	23.0769
+Eudicots	Hibiscus sabdariffa	11	11	0	0
+Eudicots	Hibiscus syriacus	12	12	0	0
+Eudicots	Hibiscus trionum	7	7	0	0
+Eudicots	Ilex paraguariensis	4	4	0	0
+Eudicots	Jatropha curcas	6	6	0	0
+Eudicots	Juglans regia	9	9	0	0
+Eudicots	Kalanchoe fedtschenkoi	7	6	1	14.2857
+Eudicots	Kingdonia uniflora	3	3	0	0
+Eudicots	Lactuca saligna	7	7	0	0
+Eudicots	Lactuca sativa	6	6	0	0
+Eudicots	Lactuca virosa	7	7	0	0
+Eudicots	Linum tenue	9	9	0	0
+Eudicots	Linum trigynum	6	6	0	0
+Eudicots	Liquidambar formosana	1	1	0	0
+Eudicots	Lithocarpus litseifolius	4	3	1	25
+Eudicots	Lithospermum erythrorhizon	8	7	1	12.5
+Eudicots	Lupinus albus	6	5	1	16.6667
+Eudicots	Lupinus angustifolius	6	4	2	33.3333
+Eudicots	Lupinus luteus	6	5	1	16.6667
+Eudicots	Macleaya cordata	2	2	0	0
+Eudicots	Malus baccata	8	8	0	0
+Eudicots	Malus domestica	10	9	1	10
+Eudicots	Manihot esculenta	10	9	1	10
+Eudicots	Medicago truncatula	6	5	1	16.6667
+Eudicots	Melastoma candidum	4	4	0	0
+Eudicots	Melia azedarach	6	6	0	0
+Eudicots	Microthlaspi erraticum	3	3	0	0
+Eudicots	Mikania micrantha	6	6	0	0
+Eudicots	Momordica charantia	3	3	0	0
+Eudicots	Morella rubra	3	3	0	0
+Eudicots	Morus notabilis	4	4	0	0
+Eudicots	Mucuna pruriens	2	2	0	0
+Eudicots	Nelumbo nucifera	6	6	0	0
+Eudicots	Nicotiana attenuata	7	7	0	0
+Eudicots	Nicotiana sylvestris	8	8	0	0
+Eudicots	Nicotiana tabacum	10	10	0	0
+Eudicots	Nyssa sinensis	10	10	0	0
+Eudicots	Oldenlandia corymbosa	4	4	0	0
+Eudicots	Olea europaea	8	8	0	0
+Eudicots	Papaver atlanticum	2	2	0	0
+Eudicots	Papaver nudicaule	2	2	0	0
+Eudicots	Papaver somniferum	2	2	0	0
+Eudicots	Parasponia andersonii	4	4	0	0
+Eudicots	Penstemon davidsonii	7	7	0	0
+Eudicots	Penstemon smallii	6	6	0	0
+Eudicots	Perilla frutescens	5	5	0	0
+Eudicots	Phaseolus angularis	5	5	0	0
+Eudicots	Phaseolus coccineus	4	4	0	0
+Eudicots	Phaseolus vulgaris	5	5	0	0
+Eudicots	Phtheirospermum japonicum	4	4	0	0
+Eudicots	Pistacia atlantica	5	3	2	40
+Eudicots	Pistacia integerrima	6	4	2	33.3333
+Eudicots	Pisum sativum	6	5	1	16.6667
+Eudicots	Populus alba	6	6	0	0
+Eudicots	Populus deltoides	8	8	0	0
+Eudicots	Populus euphratica	8	8	0	0
+Eudicots	Populus tomentosa	13	13	0	0
+Eudicots	Populus trichocarpa	11	11	0	0
+Eudicots	Protea cynaroides	4	4	0	0
+Eudicots	Prunus armeniaca	4	4	0	0
+Eudicots	Prunus avium	6	6	0	0
+Eudicots	Prunus dulcis	6	6	0	0
+Eudicots	Prunus mume	5	5	0	0
+Eudicots	Prunus persica	5	5	0	0
+Eudicots	Prunus yedoensis	5	5	0	0
+Eudicots	Psophocarpus tetragonolobus	5	5	0	0
+Eudicots	Punica granatum	5	5	0	0
+Eudicots	Quercus lobata	6	4	2	33.3333
+Eudicots	Quercus rubra	7	6	1	14.2857
+Eudicots	Quercus suber	6	5	1	16.6667
+Eudicots	Quillaja saponaria	7	7	0	0
+Eudicots	Raphanus sativus	4	4	0	0
+Eudicots	Rehmannia glutinosa	7	7	0	0
+Eudicots	Rhamnella rubrinervis	3	3	0	0
+Eudicots	Rhodamnia argentea	5	5	0	0
+Eudicots	Rhododendron griersonianum	7	7	0	0
+Eudicots	Rhododendron molle	8	7	1	12.5
+Eudicots	Rhododendron simsii	8	8	0	0
+Eudicots	Rhododendron williamsianum	4	4	0	0
+Eudicots	Ricinus communis	6	6	0	0
+Eudicots	Rosa chinensis	9	7	2	22.2222
+Eudicots	Rubroshorea leprosula	8	8	0	0
+Eudicots	Rubus argutus	2	2	0	0
+Eudicots	Salix brachista	9	9	0	0
+Eudicots	Salix dunnii	10	10	0	0
+Eudicots	Salix koriyanagi	8	7	1	12.5
+Eudicots	Salix purpurea	6	6	0	0
+Eudicots	Salix suchowensis	8	8	0	0
+Eudicots	Salix udensis	7	6	1	14.2857
+Eudicots	Salix viminalis	10	9	1	10
+Eudicots	Salvia divinorum	5	5	0	0
+Eudicots	Salvia splendens	8	8	0	0
+Eudicots	Senna tora	5	5	0	0
+Eudicots	Sesamum alatum	5	5	0	0
+Eudicots	Sesamum angolense	3	3	0	0
+Eudicots	Sesamum indicum	8	8	0	0
+Eudicots	Smallanthus sonchifolius	13	13	0	0
+Eudicots	Solanum bulbocastanum	3	3	0	0
+Eudicots	Solanum commersonii	5	5	0	0
+Eudicots	Solanum lycopersicum	5	5	0	0
+Eudicots	Solanum pennellii	7	7	0	0
+Eudicots	Solanum pinnatisectum	5	5	0	0
+Eudicots	Solanum stoloniferum	6	6	0	0
+Eudicots	Solanum tuberosum	7	7	0	0
+Eudicots	Solanum verrucosum	5	5	0	0
+Eudicots	Sphenostylis stenocarpa	6	6	0	0
+Eudicots	Stephania cephalantha	2	2	0	0
+Eudicots	Stephania japonica	4	4	0	0
+Eudicots	Stephania yunnanensis	2	2	0	0
+Eudicots	Striga asiatica	3	3	0	0
+Eudicots	Striga hermonthica	4	4	0	0
+Eudicots	Stylosanthes scabra	8	6	2	25
+Eudicots	Tagetes erecta	8	8	0	0
+Eudicots	Tetracentron sinense	4	3	1	25
+Eudicots	Thalictrum thalictroides	2	2	0	0
+Eudicots	Theobroma cacao	7	7	0	0
+Eudicots	Thlaspi arvense	3	3	0	0
+Eudicots	Trapa incisa	5	5	0	0
+Eudicots	Trapa natans	4	4	0	0
+Eudicots	Trema orientale	4	4	0	0
+Eudicots	Trifolium medium	2	2	0	0
+Eudicots	Trifolium pratense	7	5	2	28.5714
+Eudicots	Trifolium subterraneum	6	6	0	0
+Eudicots	Tripterygium wilfordii	5	5	0	0
+Eudicots	Turnera subulata	5	4	1	20
+Eudicots	Vaccinium darrowii	8	8	0	0
+Eudicots	Vicia faba	5	4	1	20
+Eudicots	Vigna mungo	4	4	0	0
+Eudicots	Vigna radiata	5	5	0	0
+Eudicots	Vigna unguiculata	3	3	0	0
+Eudicots	Xanthoceras sorbifolium	4	4	0	0
+Eudicots	Ziziphus jujuba	5	5	0	0
+Green algae	Apatococcus fuscideae	3	3	0	0
+Green algae	Apatococcus lobatus	3	2	1	33.3333
+Green algae	Auxenochlorella protothecoides	1	1	0	0
+Green algae	Chara braunii	3	3	0	0
+Green algae	Chlamydomonas incerta	2	2	0	0
+Green algae	Chlamydomonas reinhardtii	1	1	0	0
+Green algae	Chlamydomonas schloesseri	2	2	0	0
+Green algae	Chlorella ohadii	1	1	0	0
+Green algae	Chlorella sorokiniana	2	2	0	0
+Green algae	Chlorella vulgaris	2	2	0	0
+Green algae	Chloropicon primus	1	1	0	0
+Green algae	Chloropicon roscoffensis	1	1	0	0
+Green algae	Coccomyxa subellipsoidea	3	3	0	0
+Green algae	Coccomyxa viridis	6	6	0	0
+Green algae	Cymbomonas tetramitiformis	2	2	0	0
+Green algae	Edaphochlamys debaryana	1	1	0	0
+Green algae	Elliptochloris bilobata	2	2	0	0
+Green algae	Gonium pectorale	1	1	0	0
+Green algae	Klebsormidium nitens	1	1	0	0
+Green algae	Micractinium conductrix	1	1	0	0
+Green algae	Ostreobium quekettii	2	2	0	0
+Green algae	Pleodorina starrii	1	1	0	0
+Green algae	Prototheca wickerhamii	1	1	0	0
+Green algae	Pycnococcus provasolii	2	2	0	0
+Green algae	Raphidocelis subcapitata	1	1	0	0
+Green algae	Symbiochloris irregularis	1	1	0	0
+Green algae	Tetrabaena socialis	1	1	0	0
+Green algae	Tetradesmus obliquus	5	5	0	0
+Green algae	Volvox africanus	1	1	0	0
+Green algae	Volvox carteri	1	1	0	0
+Gymnosperms	Taxus chinensis	1	1	0	0
+Lycophytes and ferns	Ceratopteris richardii	1	1	0	0
+Lycophytes and ferns	Diphasiastrum complanatum	3	3	0	0
+Lycophytes and ferns	Selaginella moellendorffii	1	1	0	0
+Monocots	Acorus calamus	4	3	1	25
+Monocots	Acorus gramineus	3	2	1	33.3333
+Monocots	Aegilops tauschii	6	4	2	33.3333
+Monocots	Ananas comosus	3	3	0	0
+Monocots	Apostasia shenzhenica	1	1	0	0
+Monocots	Asparagus officinalis	3	3	0	0
+Monocots	Avena sativa	14	8	6	42.8571
+Monocots	Brachypodium distachyon	6	5	1	16.6667
+Monocots	Canna indica	3	3	0	0
+Monocots	Carex littledalei	3	3	0	0
+Monocots	Cocos nucifera	1	1	0	0
+Monocots	Colocasia esculenta	3	3	0	0
+Monocots	Dendrobium catenatum	2	2	0	0
+Monocots	Dendrobium chrysotoxum	2	2	0	0
+Monocots	Dendrobium nobile	2	2	0	0
+Monocots	Dendrobium thyrsiflorum	2	2	0	0
+Monocots	Dichanthelium oligosanthes	5	4	1	20
+Monocots	Digitaria exilis	6	5	1	16.6667
+Monocots	Dioscorea alata	2	2	0	0
+Monocots	Dioscorea cayenensis	3	3	0	0
+Monocots	Dioscorea zingiberensis	2	2	0	0
+Monocots	Elaeis guineensis	1	1	0	0
+Monocots	Elaeis guineensis var. tenera	2	2	0	0
+Monocots	Eleusine coracana	12	10	2	16.6667
+Monocots	Ensete ventricosum	5	5	0	0
+Monocots	Eragrostis curvula	3	1	2	66.6667
+Monocots	Hordeum vulgare	7	5	2	28.5714
+Monocots	Iris pallida	5	5	0	0
+Monocots	Leersia perrieri	2	2	0	0
+Monocots	Lolium multiflorum	8	5	3	37.5
+Monocots	Miscanthus lutarioriparius	6	5	1	16.6667
+Monocots	Musa acuminata	5	5	0	0
+Monocots	Musa balbisiana	5	5	0	0
+Monocots	Musa troglodytarum	5	5	0	0
+Monocots	Oryza barthii	4	3	1	25
+Monocots	Oryza brachyantha	4	3	1	25
+Monocots	Oryza glaberrima	4	3	1	25
+Monocots	Oryza glumipatula	4	3	1	25
+Monocots	Oryza meridionalis	5	4	1	20
+Monocots	Oryza meyeriana	3	2	1	33.3333
+Monocots	Oryza nivara	4	3	1	25
+Monocots	Oryza punctata	4	3	1	25
+Monocots	Oryza rufipogon	4	3	1	25
+Monocots	Oryza sativa	7	5	2	28.5714
+Monocots	Panicum hallii	5	4	1	20
+Monocots	Panicum miliaceum	5	4	1	20
+Monocots	Panicum virgatum	8	6	2	25
+Monocots	Paspalum notatum	5	2	3	60
+Monocots	Phoenix dactylifera	3	3	0	0
+Monocots	Platanthera guangdongensis	2	2	0	0
+Monocots	Platanthera zijinensis	2	2	0	0
+Monocots	Rhynchospora breviuscula	3	3	0	0
+Monocots	Rhynchospora pubera	3	3	0	0
+Monocots	Rhynchospora tenuis	3	3	0	0
+Monocots	Setaria italica	7	4	3	42.8571
+Monocots	Setaria viridis	6	4	2	33.3333
+Monocots	Sorghum bicolor	6	3	3	50
+Monocots	Spirodela intermedia	5	5	0	0
+Monocots	Triticum aestivum	18	14	4	22.2222
+Monocots	Triticum turgidum	10	7	3	30
+Monocots	Triticum urartu	7	5	2	28.5714
+Monocots	Urochloa decumbens	6	4	2	33.3333
+Monocots	Vanilla planifolia	2	2	0	0
+Monocots	Zea mays	6	4	2	33.3333
+Monocots	Zingiber officinale	3	3	0	0
+Monocots	Zizania palustris	4	3	1	25
+Monocots	Zostera marina	8	7	1	12.5

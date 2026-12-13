@@ -1,0 +1,4 @@
+module	metric	n_active	n_pseudo	median_active	median_pseudo	mwu_p
+Prodomain	longest_run_pLDDT_lt50_aa	1361	95	36	26	0.000212143
+360-loop	mean_pLDDT	1183	80	44.628	38.6552	1.87621e-14
+360-loop	pct_residues_pLDDT_lt50	1183	80	75	95	1.43718e-12

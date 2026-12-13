@@ -1,0 +1,668 @@
+set	pos_from_C_anchor	aa	count	n_occupied	n_total_proteins	occupancy	probability
+Active plant metacaspases	-20	G	500	896	1370	0.654015	0.558036
+Active plant metacaspases	-20	S	64	896	1370	0.654015	0.0714286
+Active plant metacaspases	-20	K	38	896	1370	0.654015	0.0424107
+Active plant metacaspases	-20	T	38	896	1370	0.654015	0.0424107
+Active plant metacaspases	-20	D	36	896	1370	0.654015	0.0401786
+Active plant metacaspases	-20	E	33	896	1370	0.654015	0.0368304
+Active plant metacaspases	-20	R	33	896	1370	0.654015	0.0368304
+Active plant metacaspases	-20	A	32	896	1370	0.654015	0.0357143
+Active plant metacaspases	-20	L	24	896	1370	0.654015	0.0267857
+Active plant metacaspases	-20	V	24	896	1370	0.654015	0.0267857
+Active plant metacaspases	-20	Q	23	896	1370	0.654015	0.0256696
+Active plant metacaspases	-20	H	14	896	1370	0.654015	0.015625
+Active plant metacaspases	-20	N	10	896	1370	0.654015	0.0111607
+Active plant metacaspases	-20	P	7	896	1370	0.654015	0.0078125
+Active plant metacaspases	-20	M	7	896	1370	0.654015	0.0078125
+Active plant metacaspases	-20	I	7	896	1370	0.654015	0.0078125
+Active plant metacaspases	-20	F	3	896	1370	0.654015	0.00334821
+Active plant metacaspases	-20	W	2	896	1370	0.654015	0.00223214
+Active plant metacaspases	-20	C	1	896	1370	0.654015	0.00111607
+Active plant metacaspases	-19	G	557	934	1370	0.681752	0.59636
+Active plant metacaspases	-19	A	78	934	1370	0.681752	0.0835118
+Active plant metacaspases	-19	S	56	934	1370	0.681752	0.0599572
+Active plant metacaspases	-19	T	54	934	1370	0.681752	0.0578158
+Active plant metacaspases	-19	V	47	934	1370	0.681752	0.0503212
+Active plant metacaspases	-19	D	29	934	1370	0.681752	0.0310493
+Active plant metacaspases	-19	N	23	934	1370	0.681752	0.0246253
+Active plant metacaspases	-19	I	22	934	1370	0.681752	0.0235546
+Active plant metacaspases	-19	K	19	934	1370	0.681752	0.0203426
+Active plant metacaspases	-19	L	14	934	1370	0.681752	0.0149893
+Active plant metacaspases	-19	R	10	934	1370	0.681752	0.0107066
+Active plant metacaspases	-19	P	6	934	1370	0.681752	0.00642398
+Active plant metacaspases	-19	M	4	934	1370	0.681752	0.00428266
+Active plant metacaspases	-19	C	4	934	1370	0.681752	0.00428266
+Active plant metacaspases	-19	Y	3	934	1370	0.681752	0.00321199
+Active plant metacaspases	-19	F	2	934	1370	0.681752	0.00214133
+Active plant metacaspases	-19	E	2	934	1370	0.681752	0.00214133
+Active plant metacaspases	-19	H	2	934	1370	0.681752	0.00214133
+Active plant metacaspases	-19	Q	2	934	1370	0.681752	0.00214133
+Active plant metacaspases	-18	G	423	978	1370	0.713869	0.432515
+Active plant metacaspases	-18	V	92	978	1370	0.713869	0.0940695
+Active plant metacaspases	-18	A	62	978	1370	0.713869	0.0633947
+Active plant metacaspases	-18	L	53	978	1370	0.713869	0.0541922
+Active plant metacaspases	-18	S	49	978	1370	0.713869	0.0501022
+Active plant metacaspases	-18	D	42	978	1370	0.713869	0.0429448
+Active plant metacaspases	-18	N	39	978	1370	0.713869	0.0398773
+Active plant metacaspases	-18	I	38	978	1370	0.713869	0.0388548
+Active plant metacaspases	-18	T	34	978	1370	0.713869	0.0347648
+Active plant metacaspases	-18	E	33	978	1370	0.713869	0.0337423
+Active plant metacaspases	-18	P	27	978	1370	0.713869	0.0276074
+Active plant metacaspases	-18	K	26	978	1370	0.713869	0.0265849
+Active plant metacaspases	-18	R	19	978	1370	0.713869	0.0194274
+Active plant metacaspases	-18	H	13	978	1370	0.713869	0.0132924
+Active plant metacaspases	-18	M	11	978	1370	0.713869	0.0112474
+Active plant metacaspases	-18	F	7	978	1370	0.713869	0.00715746
+Active plant metacaspases	-18	C	6	978	1370	0.713869	0.00613497
+Active plant metacaspases	-18	Q	2	978	1370	0.713869	0.00204499
+Active plant metacaspases	-18	Y	2	978	1370	0.713869	0.00204499
+Active plant metacaspases	-17	V	228	1023	1370	0.746715	0.222874
+Active plant metacaspases	-17	I	126	1023	1370	0.746715	0.123167
+Active plant metacaspases	-17	G	108	1023	1370	0.746715	0.105572
+Active plant metacaspases	-17	R	86	1023	1370	0.746715	0.0840665
+Active plant metacaspases	-17	L	79	1023	1370	0.746715	0.0772239
+Active plant metacaspases	-17	T	72	1023	1370	0.746715	0.0703812
+Active plant metacaspases	-17	A	71	1023	1370	0.746715	0.0694037
+Active plant metacaspases	-17	P	53	1023	1370	0.746715	0.0518084
+Active plant metacaspases	-17	S	52	1023	1370	0.746715	0.0508309
+Active plant metacaspases	-17	F	42	1023	1370	0.746715	0.0410557
+Active plant metacaspases	-17	C	26	1023	1370	0.746715	0.0254154
+Active plant metacaspases	-17	E	20	1023	1370	0.746715	0.0195503
+Active plant metacaspases	-17	N	17	1023	1370	0.746715	0.0166178
+Active plant metacaspases	-17	K	12	1023	1370	0.746715	0.0117302
+Active plant metacaspases	-17	D	12	1023	1370	0.746715	0.0117302
+Active plant metacaspases	-17	M	11	1023	1370	0.746715	0.0107527
+Active plant metacaspases	-17	Q	5	1023	1370	0.746715	0.00488759
+Active plant metacaspases	-17	H	3	1023	1370	0.746715	0.00293255
+Active plant metacaspases	-16	V	296	1132	1370	0.826277	0.261484
+Active plant metacaspases	-16	T	120	1132	1370	0.826277	0.106007
+Active plant metacaspases	-16	L	116	1132	1370	0.826277	0.102473
+Active plant metacaspases	-16	R	115	1132	1370	0.826277	0.10159
+Active plant metacaspases	-16	S	99	1132	1370	0.826277	0.0874558
+Active plant metacaspases	-16	G	90	1132	1370	0.826277	0.0795053
+Active plant metacaspases	-16	I	64	1132	1370	0.826277	0.0565371
+Active plant metacaspases	-16	N	42	1132	1370	0.826277	0.0371025
+Active plant metacaspases	-16	K	38	1132	1370	0.826277	0.0335689
+Active plant metacaspases	-16	Q	37	1132	1370	0.826277	0.0326855
+Active plant metacaspases	-16	E	25	1132	1370	0.826277	0.0220848
+Active plant metacaspases	-16	P	20	1132	1370	0.826277	0.0176678
+Active plant metacaspases	-16	A	17	1132	1370	0.826277	0.0150177
+Active plant metacaspases	-16	H	16	1132	1370	0.826277	0.0141343
+Active plant metacaspases	-16	D	14	1132	1370	0.826277	0.0123675
+Active plant metacaspases	-16	M	13	1132	1370	0.826277	0.0114841
+Active plant metacaspases	-16	F	6	1132	1370	0.826277	0.00530035
+Active plant metacaspases	-16	C	4	1132	1370	0.826277	0.00353357
+Active plant metacaspases	-15	T	336	1186	1370	0.865693	0.283305
+Active plant metacaspases	-15	L	224	1186	1370	0.865693	0.18887
+Active plant metacaspases	-15	S	206	1186	1370	0.865693	0.173693
+Active plant metacaspases	-15	G	79	1186	1370	0.865693	0.0666105
+Active plant metacaspases	-15	V	71	1186	1370	0.865693	0.0598651
+Active plant metacaspases	-15	I	66	1186	1370	0.865693	0.0556492
+Active plant metacaspases	-15	N	33	1186	1370	0.865693	0.0278246
+Active plant metacaspases	-15	F	29	1186	1370	0.865693	0.0244519
+Active plant metacaspases	-15	K	26	1186	1370	0.865693	0.0219224
+Active plant metacaspases	-15	R	24	1186	1370	0.865693	0.0202361
+Active plant metacaspases	-15	D	22	1186	1370	0.865693	0.0185497
+Active plant metacaspases	-15	M	16	1186	1370	0.865693	0.0134907
+Active plant metacaspases	-15	E	16	1186	1370	0.865693	0.0134907
+Active plant metacaspases	-15	Q	10	1186	1370	0.865693	0.0084317
+Active plant metacaspases	-15	P	8	1186	1370	0.865693	0.00674536
+Active plant metacaspases	-15	A	8	1186	1370	0.865693	0.00674536
+Active plant metacaspases	-15	H	5	1186	1370	0.865693	0.00421585
+Active plant metacaspases	-15	W	3	1186	1370	0.865693	0.00252951
+Active plant metacaspases	-15	Y	2	1186	1370	0.865693	0.00168634
+Active plant metacaspases	-15	C	2	1186	1370	0.865693	0.00168634
+Active plant metacaspases	-14	S	374	1248	1370	0.910949	0.299679
+Active plant metacaspases	-14	L	142	1248	1370	0.910949	0.113782
+Active plant metacaspases	-14	T	127	1248	1370	0.910949	0.101763
+Active plant metacaspases	-14	G	125	1248	1370	0.910949	0.10016
+Active plant metacaspases	-14	P	99	1248	1370	0.910949	0.0793269
+Active plant metacaspases	-14	N	85	1248	1370	0.910949	0.068109
+Active plant metacaspases	-14	C	66	1248	1370	0.910949	0.0528846
+Active plant metacaspases	-14	I	53	1248	1370	0.910949	0.0424679
+Active plant metacaspases	-14	R	37	1248	1370	0.910949	0.0296474
+Active plant metacaspases	-14	V	32	1248	1370	0.910949	0.025641
+Active plant metacaspases	-14	K	26	1248	1370	0.910949	0.0208333
+Active plant metacaspases	-14	F	24	1248	1370	0.910949	0.0192308
+Active plant metacaspases	-14	A	18	1248	1370	0.910949	0.0144231
+Active plant metacaspases	-14	E	10	1248	1370	0.910949	0.00801282
+Active plant metacaspases	-14	Q	9	1248	1370	0.910949	0.00721154
+Active plant metacaspases	-14	M	8	1248	1370	0.910949	0.00641026
+Active plant metacaspases	-14	D	5	1248	1370	0.910949	0.00400641
+Active plant metacaspases	-14	H	4	1248	1370	0.910949	0.00320513
+Active plant metacaspases	-14	Y	3	1248	1370	0.910949	0.00240385
+Active plant metacaspases	-14	W	1	1248	1370	0.910949	0.000801282
+Active plant metacaspases	-13	L	408	1289	1370	0.940876	0.316524
+Active plant metacaspases	-13	G	275	1289	1370	0.940876	0.213344
+Active plant metacaspases	-13	S	111	1289	1370	0.940876	0.0861133
+Active plant metacaspases	-13	C	77	1289	1370	0.940876	0.0597362
+Active plant metacaspases	-13	I	66	1289	1370	0.940876	0.0512025
+Active plant metacaspases	-13	A	55	1289	1370	0.940876	0.0426687
+Active plant metacaspases	-13	V	53	1289	1370	0.940876	0.0411171
+Active plant metacaspases	-13	T	42	1289	1370	0.940876	0.0325834
+Active plant metacaspases	-13	P	34	1289	1370	0.940876	0.026377
+Active plant metacaspases	-13	K	32	1289	1370	0.940876	0.0248254
+Active plant metacaspases	-13	R	27	1289	1370	0.940876	0.0209465
+Active plant metacaspases	-13	M	27	1289	1370	0.940876	0.0209465
+Active plant metacaspases	-13	F	24	1289	1370	0.940876	0.0186191
+Active plant metacaspases	-13	Q	19	1289	1370	0.940876	0.0147401
+Active plant metacaspases	-13	N	15	1289	1370	0.940876	0.0116369
+Active plant metacaspases	-13	W	8	1289	1370	0.940876	0.00620636
+Active plant metacaspases	-13	E	6	1289	1370	0.940876	0.00465477
+Active plant metacaspases	-13	D	5	1289	1370	0.940876	0.00387898
+Active plant metacaspases	-13	H	3	1289	1370	0.940876	0.00232739
+Active plant metacaspases	-13	Y	2	1289	1370	0.940876	0.00155159
+Active plant metacaspases	-12	L	364	1334	1370	0.973723	0.272864
+Active plant metacaspases	-12	P	195	1334	1370	0.973723	0.146177
+Active plant metacaspases	-12	I	129	1334	1370	0.973723	0.0967016
+Active plant metacaspases	-12	T	93	1334	1370	0.973723	0.0697151
+Active plant metacaspases	-12	G	81	1334	1370	0.973723	0.0607196
+Active plant metacaspases	-12	S	81	1334	1370	0.973723	0.0607196
+Active plant metacaspases	-12	M	76	1334	1370	0.973723	0.0569715
+Active plant metacaspases	-12	C	53	1334	1370	0.973723	0.0397301
+Active plant metacaspases	-12	R	50	1334	1370	0.973723	0.0374813
+Active plant metacaspases	-12	V	41	1334	1370	0.973723	0.0307346
+Active plant metacaspases	-12	F	41	1334	1370	0.973723	0.0307346
+Active plant metacaspases	-12	Q	37	1334	1370	0.973723	0.0277361
+Active plant metacaspases	-12	A	36	1334	1370	0.973723	0.0269865
+Active plant metacaspases	-12	N	19	1334	1370	0.973723	0.0142429
+Active plant metacaspases	-12	K	13	1334	1370	0.973723	0.00974513
+Active plant metacaspases	-12	D	10	1334	1370	0.973723	0.00749625
+Active plant metacaspases	-12	H	8	1334	1370	0.973723	0.005997
+Active plant metacaspases	-12	E	4	1334	1370	0.973723	0.0029985
+Active plant metacaspases	-12	Y	2	1334	1370	0.973723	0.00149925
+Active plant metacaspases	-12	W	1	1334	1370	0.973723	0.000749625
+Active plant metacaspases	-11	T	232	1370	1370	1	0.169343
+Active plant metacaspases	-11	L	214	1370	1370	1	0.156204
+Active plant metacaspases	-11	I	190	1370	1370	1	0.138686
+Active plant metacaspases	-11	M	124	1370	1370	1	0.0905109
+Active plant metacaspases	-11	G	104	1370	1370	1	0.0759124
+Active plant metacaspases	-11	N	103	1370	1370	1	0.0751825
+Active plant metacaspases	-11	S	97	1370	1370	1	0.0708029
+Active plant metacaspases	-11	A	63	1370	1370	1	0.0459854
+Active plant metacaspases	-11	P	36	1370	1370	1	0.0262774
+Active plant metacaspases	-11	Q	36	1370	1370	1	0.0262774
+Active plant metacaspases	-11	V	34	1370	1370	1	0.0248175
+Active plant metacaspases	-11	K	34	1370	1370	1	0.0248175
+Active plant metacaspases	-11	R	28	1370	1370	1	0.020438
+Active plant metacaspases	-11	F	21	1370	1370	1	0.0153285
+Active plant metacaspases	-11	D	13	1370	1370	1	0.00948905
+Active plant metacaspases	-11	C	11	1370	1370	1	0.0080292
+Active plant metacaspases	-11	Y	10	1370	1370	1	0.00729927
+Active plant metacaspases	-11	H	9	1370	1370	1	0.00656934
+Active plant metacaspases	-11	E	9	1370	1370	1	0.00656934
+Active plant metacaspases	-11	W	2	1370	1370	1	0.00145985
+Active plant metacaspases	-10	M	329	1370	1370	1	0.240146
+Active plant metacaspases	-10	L	216	1370	1370	1	0.157664
+Active plant metacaspases	-10	S	140	1370	1370	1	0.10219
+Active plant metacaspases	-10	A	140	1370	1370	1	0.10219
+Active plant metacaspases	-10	G	137	1370	1370	1	0.1
+Active plant metacaspases	-10	T	109	1370	1370	1	0.079562
+Active plant metacaspases	-10	N	66	1370	1370	1	0.0481752
+Active plant metacaspases	-10	V	39	1370	1370	1	0.0284672
+Active plant metacaspases	-10	C	35	1370	1370	1	0.0255474
+Active plant metacaspases	-10	R	25	1370	1370	1	0.0182482
+Active plant metacaspases	-10	D	24	1370	1370	1	0.0175182
+Active plant metacaspases	-10	P	19	1370	1370	1	0.0138686
+Active plant metacaspases	-10	I	18	1370	1370	1	0.0131387
+Active plant metacaspases	-10	F	15	1370	1370	1	0.0109489
+Active plant metacaspases	-10	E	13	1370	1370	1	0.00948905
+Active plant metacaspases	-10	Q	13	1370	1370	1	0.00948905
+Active plant metacaspases	-10	K	12	1370	1370	1	0.00875912
+Active plant metacaspases	-10	H	11	1370	1370	1	0.0080292
+Active plant metacaspases	-10	Y	9	1370	1370	1	0.00656934
+Active plant metacaspases	-9	L	446	1370	1370	1	0.325547
+Active plant metacaspases	-9	S	212	1370	1370	1	0.154745
+Active plant metacaspases	-9	T	104	1370	1370	1	0.0759124
+Active plant metacaspases	-9	R	101	1370	1370	1	0.0737226
+Active plant metacaspases	-9	A	84	1370	1370	1	0.0613139
+Active plant metacaspases	-9	G	75	1370	1370	1	0.0547445
+Active plant metacaspases	-9	M	63	1370	1370	1	0.0459854
+Active plant metacaspases	-9	K	54	1370	1370	1	0.0394161
+Active plant metacaspases	-9	V	47	1370	1370	1	0.0343066
+Active plant metacaspases	-9	F	44	1370	1370	1	0.0321168
+Active plant metacaspases	-9	I	27	1370	1370	1	0.019708
+Active plant metacaspases	-9	Q	26	1370	1370	1	0.0189781
+Active plant metacaspases	-9	N	23	1370	1370	1	0.0167883
+Active plant metacaspases	-9	P	23	1370	1370	1	0.0167883
+Active plant metacaspases	-9	E	13	1370	1370	1	0.00948905
+Active plant metacaspases	-9	D	9	1370	1370	1	0.00656934
+Active plant metacaspases	-9	C	9	1370	1370	1	0.00656934
+Active plant metacaspases	-9	W	4	1370	1370	1	0.00291971
+Active plant metacaspases	-9	H	4	1370	1370	1	0.00291971
+Active plant metacaspases	-9	Y	2	1370	1370	1	0.00145985
+Active plant metacaspases	-8	L	479	1370	1370	1	0.349635
+Active plant metacaspases	-8	F	200	1370	1370	1	0.145985
+Active plant metacaspases	-8	I	155	1370	1370	1	0.113139
+Active plant metacaspases	-8	G	139	1370	1370	1	0.10146
+Active plant metacaspases	-8	T	119	1370	1370	1	0.0868613
+Active plant metacaspases	-8	V	68	1370	1370	1	0.049635
+Active plant metacaspases	-8	S	56	1370	1370	1	0.0408759
+Active plant metacaspases	-8	M	20	1370	1370	1	0.0145985
+Active plant metacaspases	-8	R	19	1370	1370	1	0.0138686
+Active plant metacaspases	-8	A	17	1370	1370	1	0.0124088
+Active plant metacaspases	-8	E	15	1370	1370	1	0.0109489
+Active plant metacaspases	-8	P	14	1370	1370	1	0.010219
+Active plant metacaspases	-8	Y	14	1370	1370	1	0.010219
+Active plant metacaspases	-8	D	12	1370	1370	1	0.00875912
+Active plant metacaspases	-8	H	12	1370	1370	1	0.00875912
+Active plant metacaspases	-8	Q	12	1370	1370	1	0.00875912
+Active plant metacaspases	-8	N	8	1370	1370	1	0.00583942
+Active plant metacaspases	-8	C	6	1370	1370	1	0.00437956
+Active plant metacaspases	-8	K	4	1370	1370	1	0.00291971
+Active plant metacaspases	-8	W	1	1370	1370	1	0.000729927
+Active plant metacaspases	-7	L	368	1370	1370	1	0.268613
+Active plant metacaspases	-7	T	274	1370	1370	1	0.2
+Active plant metacaspases	-7	G	197	1370	1370	1	0.143796
+Active plant metacaspases	-7	V	108	1370	1370	1	0.0788321
+Active plant metacaspases	-7	F	82	1370	1370	1	0.059854
+Active plant metacaspases	-7	S	67	1370	1370	1	0.0489051
+Active plant metacaspases	-7	I	54	1370	1370	1	0.0394161
+Active plant metacaspases	-7	N	50	1370	1370	1	0.0364964
+Active plant metacaspases	-7	A	40	1370	1370	1	0.0291971
+Active plant metacaspases	-7	R	34	1370	1370	1	0.0248175
+Active plant metacaspases	-7	D	21	1370	1370	1	0.0153285
+Active plant metacaspases	-7	M	19	1370	1370	1	0.0138686
+Active plant metacaspases	-7	E	18	1370	1370	1	0.0131387
+Active plant metacaspases	-7	K	10	1370	1370	1	0.00729927
+Active plant metacaspases	-7	H	8	1370	1370	1	0.00583942
+Active plant metacaspases	-7	P	7	1370	1370	1	0.00510949
+Active plant metacaspases	-7	Y	5	1370	1370	1	0.00364964
+Active plant metacaspases	-7	C	5	1370	1370	1	0.00364964
+Active plant metacaspases	-7	Q	3	1370	1370	1	0.00218978
+Active plant metacaspases	-6	G	478	1370	1370	1	0.348905
+Active plant metacaspases	-6	R	278	1370	1370	1	0.20292
+Active plant metacaspases	-6	S	122	1370	1370	1	0.0890511
+Active plant metacaspases	-6	K	109	1370	1370	1	0.079562
+Active plant metacaspases	-6	N	96	1370	1370	1	0.070073
+Active plant metacaspases	-6	T	71	1370	1370	1	0.0518248
+Active plant metacaspases	-6	L	31	1370	1370	1	0.0226277
+Active plant metacaspases	-6	F	30	1370	1370	1	0.0218978
+Active plant metacaspases	-6	A	29	1370	1370	1	0.0211679
+Active plant metacaspases	-6	Q	29	1370	1370	1	0.0211679
+Active plant metacaspases	-6	E	22	1370	1370	1	0.0160584
+Active plant metacaspases	-6	V	18	1370	1370	1	0.0131387
+Active plant metacaspases	-6	I	12	1370	1370	1	0.00875912
+Active plant metacaspases	-6	P	12	1370	1370	1	0.00875912
+Active plant metacaspases	-6	H	9	1370	1370	1	0.00656934
+Active plant metacaspases	-6	D	7	1370	1370	1	0.00510949
+Active plant metacaspases	-6	M	5	1370	1370	1	0.00364964
+Active plant metacaspases	-6	Y	5	1370	1370	1	0.00364964
+Active plant metacaspases	-6	C	4	1370	1370	1	0.00291971
+Active plant metacaspases	-6	W	3	1370	1370	1	0.00218978
+Active plant metacaspases	-5	G	421	1370	1370	1	0.307299
+Active plant metacaspases	-5	R	247	1370	1370	1	0.180292
+Active plant metacaspases	-5	K	207	1370	1370	1	0.151095
+Active plant metacaspases	-5	S	140	1370	1370	1	0.10219
+Active plant metacaspases	-5	T	62	1370	1370	1	0.0452555
+Active plant metacaspases	-5	A	60	1370	1370	1	0.0437956
+Active plant metacaspases	-5	V	46	1370	1370	1	0.0335766
+Active plant metacaspases	-5	N	37	1370	1370	1	0.0270073
+Active plant metacaspases	-5	M	31	1370	1370	1	0.0226277
+Active plant metacaspases	-5	L	26	1370	1370	1	0.0189781
+Active plant metacaspases	-5	H	21	1370	1370	1	0.0153285
+Active plant metacaspases	-5	I	14	1370	1370	1	0.010219
+Active plant metacaspases	-5	W	12	1370	1370	1	0.00875912
+Active plant metacaspases	-5	D	11	1370	1370	1	0.0080292
+Active plant metacaspases	-5	Q	10	1370	1370	1	0.00729927
+Active plant metacaspases	-5	E	9	1370	1370	1	0.00656934
+Active plant metacaspases	-5	P	7	1370	1370	1	0.00510949
+Active plant metacaspases	-5	F	6	1370	1370	1	0.00437956
+Active plant metacaspases	-5	Y	2	1370	1370	1	0.00145985
+Active plant metacaspases	-5	C	1	1370	1370	1	0.000729927
+Active plant metacaspases	-4	S	351	1370	1370	1	0.256204
+Active plant metacaspases	-4	V	235	1370	1370	1	0.171533
+Active plant metacaspases	-4	L	190	1370	1370	1	0.138686
+Active plant metacaspases	-4	G	133	1370	1370	1	0.0970803
+Active plant metacaspases	-4	I	119	1370	1370	1	0.0868613
+Active plant metacaspases	-4	M	77	1370	1370	1	0.0562044
+Active plant metacaspases	-4	N	45	1370	1370	1	0.0328467
+Active plant metacaspases	-4	F	39	1370	1370	1	0.0284672
+Active plant metacaspases	-4	A	37	1370	1370	1	0.0270073
+Active plant metacaspases	-4	P	35	1370	1370	1	0.0255474
+Active plant metacaspases	-4	T	21	1370	1370	1	0.0153285
+Active plant metacaspases	-4	K	18	1370	1370	1	0.0131387
+Active plant metacaspases	-4	Y	17	1370	1370	1	0.0124088
+Active plant metacaspases	-4	D	17	1370	1370	1	0.0124088
+Active plant metacaspases	-4	E	15	1370	1370	1	0.0109489
+Active plant metacaspases	-4	R	12	1370	1370	1	0.00875912
+Active plant metacaspases	-4	C	5	1370	1370	1	0.00364964
+Active plant metacaspases	-4	H	2	1370	1370	1	0.00145985
+Active plant metacaspases	-4	Q	1	1370	1370	1	0.000729927
+Active plant metacaspases	-4	W	1	1370	1370	1	0.000729927
+Active plant metacaspases	-3	F	350	1370	1370	1	0.255474
+Active plant metacaspases	-3	L	287	1370	1370	1	0.209489
+Active plant metacaspases	-3	S	147	1370	1370	1	0.107299
+Active plant metacaspases	-3	I	106	1370	1370	1	0.0773723
+Active plant metacaspases	-3	G	104	1370	1370	1	0.0759124
+Active plant metacaspases	-3	V	82	1370	1370	1	0.059854
+Active plant metacaspases	-3	A	74	1370	1370	1	0.0540146
+Active plant metacaspases	-3	T	49	1370	1370	1	0.0357664
+Active plant metacaspases	-3	M	29	1370	1370	1	0.0211679
+Active plant metacaspases	-3	N	24	1370	1370	1	0.0175182
+Active plant metacaspases	-3	Y	20	1370	1370	1	0.0145985
+Active plant metacaspases	-3	Q	19	1370	1370	1	0.0138686
+Active plant metacaspases	-3	C	16	1370	1370	1	0.0116788
+Active plant metacaspases	-3	R	16	1370	1370	1	0.0116788
+Active plant metacaspases	-3	H	13	1370	1370	1	0.00948905
+Active plant metacaspases	-3	P	12	1370	1370	1	0.00875912
+Active plant metacaspases	-3	D	11	1370	1370	1	0.0080292
+Active plant metacaspases	-3	K	6	1370	1370	1	0.00437956
+Active plant metacaspases	-3	E	5	1370	1370	1	0.00364964
+Active plant metacaspases	-2	G	371	1370	1370	1	0.270803
+Active plant metacaspases	-2	S	172	1370	1370	1	0.125547
+Active plant metacaspases	-2	N	119	1370	1370	1	0.0868613
+Active plant metacaspases	-2	R	95	1370	1370	1	0.0693431
+Active plant metacaspases	-2	T	92	1370	1370	1	0.0671533
+Active plant metacaspases	-2	A	92	1370	1370	1	0.0671533
+Active plant metacaspases	-2	H	90	1370	1370	1	0.0656934
+Active plant metacaspases	-2	L	72	1370	1370	1	0.0525547
+Active plant metacaspases	-2	K	53	1370	1370	1	0.0386861
+Active plant metacaspases	-2	P	48	1370	1370	1	0.0350365
+Active plant metacaspases	-2	F	38	1370	1370	1	0.0277372
+Active plant metacaspases	-2	V	36	1370	1370	1	0.0262774
+Active plant metacaspases	-2	I	32	1370	1370	1	0.0233577
+Active plant metacaspases	-2	Q	16	1370	1370	1	0.0116788
+Active plant metacaspases	-2	Y	15	1370	1370	1	0.0109489
+Active plant metacaspases	-2	M	14	1370	1370	1	0.010219
+Active plant metacaspases	-2	D	5	1370	1370	1	0.00364964
+Active plant metacaspases	-2	C	5	1370	1370	1	0.00364964
+Active plant metacaspases	-2	E	3	1370	1370	1	0.00218978
+Active plant metacaspases	-2	W	2	1370	1370	1	0.00145985
+Active plant metacaspases	-1	G	500	1370	1370	1	0.364964
+Active plant metacaspases	-1	S	156	1370	1370	1	0.113869
+Active plant metacaspases	-1	R	132	1370	1370	1	0.0963504
+Active plant metacaspases	-1	F	97	1370	1370	1	0.0708029
+Active plant metacaspases	-1	P	83	1370	1370	1	0.0605839
+Active plant metacaspases	-1	T	67	1370	1370	1	0.0489051
+Active plant metacaspases	-1	N	61	1370	1370	1	0.0445255
+Active plant metacaspases	-1	A	46	1370	1370	1	0.0335766
+Active plant metacaspases	-1	L	37	1370	1370	1	0.0270073
+Active plant metacaspases	-1	I	33	1370	1370	1	0.0240876
+Active plant metacaspases	-1	V	30	1370	1370	1	0.0218978
+Active plant metacaspases	-1	Q	27	1370	1370	1	0.019708
+Active plant metacaspases	-1	H	25	1370	1370	1	0.0182482
+Active plant metacaspases	-1	D	18	1370	1370	1	0.0131387
+Active plant metacaspases	-1	Y	14	1370	1370	1	0.010219
+Active plant metacaspases	-1	C	13	1370	1370	1	0.00948905
+Active plant metacaspases	-1	M	13	1370	1370	1	0.00948905
+Active plant metacaspases	-1	K	12	1370	1370	1	0.00875912
+Active plant metacaspases	-1	E	6	1370	1370	1	0.00437956
+Plant pseudometacaspases	-20	G	46	66	97	0.680412	0.69697
+Plant pseudometacaspases	-20	A	5	66	97	0.680412	0.0757576
+Plant pseudometacaspases	-20	S	4	66	97	0.680412	0.0606061
+Plant pseudometacaspases	-20	Y	2	66	97	0.680412	0.030303
+Plant pseudometacaspases	-20	D	2	66	97	0.680412	0.030303
+Plant pseudometacaspases	-20	R	2	66	97	0.680412	0.030303
+Plant pseudometacaspases	-20	M	1	66	97	0.680412	0.0151515
+Plant pseudometacaspases	-20	H	1	66	97	0.680412	0.0151515
+Plant pseudometacaspases	-20	Q	1	66	97	0.680412	0.0151515
+Plant pseudometacaspases	-20	K	1	66	97	0.680412	0.0151515
+Plant pseudometacaspases	-20	C	1	66	97	0.680412	0.0151515
+Plant pseudometacaspases	-19	G	43	75	97	0.773196	0.573333
+Plant pseudometacaspases	-19	V	12	75	97	0.773196	0.16
+Plant pseudometacaspases	-19	D	6	75	97	0.773196	0.08
+Plant pseudometacaspases	-19	R	4	75	97	0.773196	0.0533333
+Plant pseudometacaspases	-19	S	2	75	97	0.773196	0.0266667
+Plant pseudometacaspases	-19	N	2	75	97	0.773196	0.0266667
+Plant pseudometacaspases	-19	F	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-19	T	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-19	K	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-19	A	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-19	Y	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-19	E	1	75	97	0.773196	0.0133333
+Plant pseudometacaspases	-18	N	23	78	97	0.804124	0.294872
+Plant pseudometacaspases	-18	S	12	78	97	0.804124	0.153846
+Plant pseudometacaspases	-18	G	11	78	97	0.804124	0.141026
+Plant pseudometacaspases	-18	T	8	78	97	0.804124	0.102564
+Plant pseudometacaspases	-18	C	5	78	97	0.804124	0.0641026
+Plant pseudometacaspases	-18	L	4	78	97	0.804124	0.0512821
+Plant pseudometacaspases	-18	R	3	78	97	0.804124	0.0384615
+Plant pseudometacaspases	-18	A	3	78	97	0.804124	0.0384615
+Plant pseudometacaspases	-18	D	2	78	97	0.804124	0.025641
+Plant pseudometacaspases	-18	H	2	78	97	0.804124	0.025641
+Plant pseudometacaspases	-18	K	1	78	97	0.804124	0.0128205
+Plant pseudometacaspases	-18	V	1	78	97	0.804124	0.0128205
+Plant pseudometacaspases	-18	P	1	78	97	0.804124	0.0128205
+Plant pseudometacaspases	-18	Q	1	78	97	0.804124	0.0128205
+Plant pseudometacaspases	-18	F	1	78	97	0.804124	0.0128205
+Plant pseudometacaspases	-17	C	41	81	97	0.835052	0.506173
+Plant pseudometacaspases	-17	N	8	81	97	0.835052	0.0987654
+Plant pseudometacaspases	-17	V	6	81	97	0.835052	0.0740741
+Plant pseudometacaspases	-17	A	4	81	97	0.835052	0.0493827
+Plant pseudometacaspases	-17	Q	3	81	97	0.835052	0.037037
+Plant pseudometacaspases	-17	S	3	81	97	0.835052	0.037037
+Plant pseudometacaspases	-17	L	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	R	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	D	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	I	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	G	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	K	2	81	97	0.835052	0.0246914
+Plant pseudometacaspases	-17	H	1	81	97	0.835052	0.0123457
+Plant pseudometacaspases	-17	P	1	81	97	0.835052	0.0123457
+Plant pseudometacaspases	-17	Y	1	81	97	0.835052	0.0123457
+Plant pseudometacaspases	-17	M	1	81	97	0.835052	0.0123457
+Plant pseudometacaspases	-16	N	33	83	97	0.85567	0.39759
+Plant pseudometacaspases	-16	G	12	83	97	0.85567	0.144578
+Plant pseudometacaspases	-16	D	6	83	97	0.85567	0.0722892
+Plant pseudometacaspases	-16	V	6	83	97	0.85567	0.0722892
+Plant pseudometacaspases	-16	Q	5	83	97	0.85567	0.060241
+Plant pseudometacaspases	-16	L	5	83	97	0.85567	0.060241
+Plant pseudometacaspases	-16	S	3	83	97	0.85567	0.0361446
+Plant pseudometacaspases	-16	E	3	83	97	0.85567	0.0361446
+Plant pseudometacaspases	-16	I	2	83	97	0.85567	0.0240964
+Plant pseudometacaspases	-16	H	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	T	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	P	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	C	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	R	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	Y	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	M	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-16	K	1	83	97	0.85567	0.0120482
+Plant pseudometacaspases	-15	L	45	88	97	0.907216	0.511364
+Plant pseudometacaspases	-15	T	7	88	97	0.907216	0.0795455
+Plant pseudometacaspases	-15	G	6	88	97	0.907216	0.0681818
+Plant pseudometacaspases	-15	K	6	88	97	0.907216	0.0681818
+Plant pseudometacaspases	-15	Q	6	88	97	0.907216	0.0681818
+Plant pseudometacaspases	-15	N	5	88	97	0.907216	0.0568182
+Plant pseudometacaspases	-15	P	4	88	97	0.907216	0.0454545
+Plant pseudometacaspases	-15	I	3	88	97	0.907216	0.0340909
+Plant pseudometacaspases	-15	S	2	88	97	0.907216	0.0227273
+Plant pseudometacaspases	-15	V	2	88	97	0.907216	0.0227273
+Plant pseudometacaspases	-15	Y	1	88	97	0.907216	0.0113636
+Plant pseudometacaspases	-15	M	1	88	97	0.907216	0.0113636
+Plant pseudometacaspases	-14	Q	42	93	97	0.958763	0.451613
+Plant pseudometacaspases	-14	G	10	93	97	0.958763	0.107527
+Plant pseudometacaspases	-14	S	7	93	97	0.958763	0.0752688
+Plant pseudometacaspases	-14	I	6	93	97	0.958763	0.0645161
+Plant pseudometacaspases	-14	P	5	93	97	0.958763	0.0537634
+Plant pseudometacaspases	-14	C	4	93	97	0.958763	0.0430108
+Plant pseudometacaspases	-14	L	3	93	97	0.958763	0.0322581
+Plant pseudometacaspases	-14	R	3	93	97	0.958763	0.0322581
+Plant pseudometacaspases	-14	K	3	93	97	0.958763	0.0322581
+Plant pseudometacaspases	-14	A	3	93	97	0.958763	0.0322581
+Plant pseudometacaspases	-14	F	3	93	97	0.958763	0.0322581
+Plant pseudometacaspases	-14	M	1	93	97	0.958763	0.0107527
+Plant pseudometacaspases	-14	W	1	93	97	0.958763	0.0107527
+Plant pseudometacaspases	-14	Y	1	93	97	0.958763	0.0107527
+Plant pseudometacaspases	-14	E	1	93	97	0.958763	0.0107527
+Plant pseudometacaspases	-13	G	48	95	97	0.979381	0.505263
+Plant pseudometacaspases	-13	P	6	95	97	0.979381	0.0631579
+Plant pseudometacaspases	-13	L	6	95	97	0.979381	0.0631579
+Plant pseudometacaspases	-13	E	4	95	97	0.979381	0.0421053
+Plant pseudometacaspases	-13	A	4	95	97	0.979381	0.0421053
+Plant pseudometacaspases	-13	I	4	95	97	0.979381	0.0421053
+Plant pseudometacaspases	-13	C	4	95	97	0.979381	0.0421053
+Plant pseudometacaspases	-13	N	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-13	S	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-13	V	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-13	K	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-13	T	2	95	97	0.979381	0.0210526
+Plant pseudometacaspases	-13	R	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-13	H	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-13	D	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-13	F	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-13	Q	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-12	P	43	95	97	0.979381	0.452632
+Plant pseudometacaspases	-12	L	19	95	97	0.979381	0.2
+Plant pseudometacaspases	-12	G	9	95	97	0.979381	0.0947368
+Plant pseudometacaspases	-12	A	5	95	97	0.979381	0.0526316
+Plant pseudometacaspases	-12	S	4	95	97	0.979381	0.0421053
+Plant pseudometacaspases	-12	C	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-12	I	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-12	V	3	95	97	0.979381	0.0315789
+Plant pseudometacaspases	-12	K	2	95	97	0.979381	0.0210526
+Plant pseudometacaspases	-12	R	2	95	97	0.979381	0.0210526
+Plant pseudometacaspases	-12	M	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-12	F	1	95	97	0.979381	0.0105263
+Plant pseudometacaspases	-11	I	35	97	97	1	0.360825
+Plant pseudometacaspases	-11	V	15	97	97	1	0.154639
+Plant pseudometacaspases	-11	A	11	97	97	1	0.113402
+Plant pseudometacaspases	-11	K	6	97	97	1	0.0618557
+Plant pseudometacaspases	-11	P	6	97	97	1	0.0618557
+Plant pseudometacaspases	-11	G	6	97	97	1	0.0618557
+Plant pseudometacaspases	-11	N	5	97	97	1	0.0515464
+Plant pseudometacaspases	-11	S	4	97	97	1	0.0412371
+Plant pseudometacaspases	-11	T	3	97	97	1	0.0309278
+Plant pseudometacaspases	-11	M	2	97	97	1	0.0206186
+Plant pseudometacaspases	-11	L	2	97	97	1	0.0206186
+Plant pseudometacaspases	-11	C	1	97	97	1	0.0103093
+Plant pseudometacaspases	-11	F	1	97	97	1	0.0103093
+Plant pseudometacaspases	-10	G	55	97	97	1	0.56701
+Plant pseudometacaspases	-10	A	7	97	97	1	0.0721649
+Plant pseudometacaspases	-10	M	5	97	97	1	0.0515464
+Plant pseudometacaspases	-10	S	5	97	97	1	0.0515464
+Plant pseudometacaspases	-10	R	4	97	97	1	0.0412371
+Plant pseudometacaspases	-10	T	4	97	97	1	0.0412371
+Plant pseudometacaspases	-10	I	4	97	97	1	0.0412371
+Plant pseudometacaspases	-10	P	3	97	97	1	0.0309278
+Plant pseudometacaspases	-10	L	3	97	97	1	0.0309278
+Plant pseudometacaspases	-10	C	3	97	97	1	0.0309278
+Plant pseudometacaspases	-10	Y	2	97	97	1	0.0206186
+Plant pseudometacaspases	-10	N	1	97	97	1	0.0103093
+Plant pseudometacaspases	-10	E	1	97	97	1	0.0103093
+Plant pseudometacaspases	-9	A	27	97	97	1	0.278351
+Plant pseudometacaspases	-9	S	16	97	97	1	0.164948
+Plant pseudometacaspases	-9	G	10	97	97	1	0.103093
+Plant pseudometacaspases	-9	L	9	97	97	1	0.0927835
+Plant pseudometacaspases	-9	Q	6	97	97	1	0.0618557
+Plant pseudometacaspases	-9	R	5	97	97	1	0.0515464
+Plant pseudometacaspases	-9	H	4	97	97	1	0.0412371
+Plant pseudometacaspases	-9	M	4	97	97	1	0.0412371
+Plant pseudometacaspases	-9	C	3	97	97	1	0.0309278
+Plant pseudometacaspases	-9	E	3	97	97	1	0.0309278
+Plant pseudometacaspases	-9	V	2	97	97	1	0.0206186
+Plant pseudometacaspases	-9	N	2	97	97	1	0.0206186
+Plant pseudometacaspases	-9	K	2	97	97	1	0.0206186
+Plant pseudometacaspases	-9	I	1	97	97	1	0.0103093
+Plant pseudometacaspases	-9	P	1	97	97	1	0.0103093
+Plant pseudometacaspases	-9	Y	1	97	97	1	0.0103093
+Plant pseudometacaspases	-9	F	1	97	97	1	0.0103093
+Plant pseudometacaspases	-8	P	31	97	97	1	0.319588
+Plant pseudometacaspases	-8	S	21	97	97	1	0.216495
+Plant pseudometacaspases	-8	L	13	97	97	1	0.134021
+Plant pseudometacaspases	-8	Q	5	97	97	1	0.0515464
+Plant pseudometacaspases	-8	F	5	97	97	1	0.0515464
+Plant pseudometacaspases	-8	D	4	97	97	1	0.0412371
+Plant pseudometacaspases	-8	I	4	97	97	1	0.0412371
+Plant pseudometacaspases	-8	V	3	97	97	1	0.0309278
+Plant pseudometacaspases	-8	M	2	97	97	1	0.0206186
+Plant pseudometacaspases	-8	T	2	97	97	1	0.0206186
+Plant pseudometacaspases	-8	C	2	97	97	1	0.0206186
+Plant pseudometacaspases	-8	H	2	97	97	1	0.0206186
+Plant pseudometacaspases	-8	R	1	97	97	1	0.0103093
+Plant pseudometacaspases	-8	E	1	97	97	1	0.0103093
+Plant pseudometacaspases	-8	N	1	97	97	1	0.0103093
+Plant pseudometacaspases	-7	I	40	97	97	1	0.412371
+Plant pseudometacaspases	-7	V	14	97	97	1	0.14433
+Plant pseudometacaspases	-7	L	13	97	97	1	0.134021
+Plant pseudometacaspases	-7	Q	5	97	97	1	0.0515464
+Plant pseudometacaspases	-7	N	4	97	97	1	0.0412371
+Plant pseudometacaspases	-7	G	3	97	97	1	0.0309278
+Plant pseudometacaspases	-7	C	3	97	97	1	0.0309278
+Plant pseudometacaspases	-7	T	3	97	97	1	0.0309278
+Plant pseudometacaspases	-7	R	2	97	97	1	0.0206186
+Plant pseudometacaspases	-7	K	2	97	97	1	0.0206186
+Plant pseudometacaspases	-7	F	2	97	97	1	0.0206186
+Plant pseudometacaspases	-7	A	2	97	97	1	0.0206186
+Plant pseudometacaspases	-7	M	1	97	97	1	0.0103093
+Plant pseudometacaspases	-7	S	1	97	97	1	0.0103093
+Plant pseudometacaspases	-7	D	1	97	97	1	0.0103093
+Plant pseudometacaspases	-7	H	1	97	97	1	0.0103093
+Plant pseudometacaspases	-6	R	46	97	97	1	0.474227
+Plant pseudometacaspases	-6	G	12	97	97	1	0.123711
+Plant pseudometacaspases	-6	H	10	97	97	1	0.103093
+Plant pseudometacaspases	-6	S	9	97	97	1	0.0927835
+Plant pseudometacaspases	-6	A	6	97	97	1	0.0618557
+Plant pseudometacaspases	-6	L	5	97	97	1	0.0515464
+Plant pseudometacaspases	-6	K	4	97	97	1	0.0412371
+Plant pseudometacaspases	-6	T	4	97	97	1	0.0412371
+Plant pseudometacaspases	-6	Q	1	97	97	1	0.0103093
+Plant pseudometacaspases	-5	K	52	97	97	1	0.536082
+Plant pseudometacaspases	-5	G	9	97	97	1	0.0927835
+Plant pseudometacaspases	-5	Q	6	97	97	1	0.0618557
+Plant pseudometacaspases	-5	R	6	97	97	1	0.0618557
+Plant pseudometacaspases	-5	L	4	97	97	1	0.0412371
+Plant pseudometacaspases	-5	T	4	97	97	1	0.0412371
+Plant pseudometacaspases	-5	I	4	97	97	1	0.0412371
+Plant pseudometacaspases	-5	S	3	97	97	1	0.0309278
+Plant pseudometacaspases	-5	M	2	97	97	1	0.0206186
+Plant pseudometacaspases	-5	N	2	97	97	1	0.0206186
+Plant pseudometacaspases	-5	F	1	97	97	1	0.0103093
+Plant pseudometacaspases	-5	A	1	97	97	1	0.0103093
+Plant pseudometacaspases	-5	E	1	97	97	1	0.0103093
+Plant pseudometacaspases	-5	W	1	97	97	1	0.0103093
+Plant pseudometacaspases	-5	V	1	97	97	1	0.0103093
+Plant pseudometacaspases	-4	V	55	97	97	1	0.56701
+Plant pseudometacaspases	-4	I	9	97	97	1	0.0927835
+Plant pseudometacaspases	-4	L	5	97	97	1	0.0515464
+Plant pseudometacaspases	-4	S	5	97	97	1	0.0515464
+Plant pseudometacaspases	-4	D	5	97	97	1	0.0515464
+Plant pseudometacaspases	-4	N	3	97	97	1	0.0309278
+Plant pseudometacaspases	-4	R	3	97	97	1	0.0309278
+Plant pseudometacaspases	-4	M	3	97	97	1	0.0309278
+Plant pseudometacaspases	-4	T	2	97	97	1	0.0206186
+Plant pseudometacaspases	-4	A	2	97	97	1	0.0206186
+Plant pseudometacaspases	-4	F	2	97	97	1	0.0206186
+Plant pseudometacaspases	-4	K	1	97	97	1	0.0103093
+Plant pseudometacaspases	-4	C	1	97	97	1	0.0103093
+Plant pseudometacaspases	-4	G	1	97	97	1	0.0103093
+Plant pseudometacaspases	-3	A	48	97	97	1	0.494845
+Plant pseudometacaspases	-3	T	13	97	97	1	0.134021
+Plant pseudometacaspases	-3	F	9	97	97	1	0.0927835
+Plant pseudometacaspases	-3	L	7	97	97	1	0.0721649
+Plant pseudometacaspases	-3	V	7	97	97	1	0.0721649
+Plant pseudometacaspases	-3	I	4	97	97	1	0.0412371
+Plant pseudometacaspases	-3	R	2	97	97	1	0.0206186
+Plant pseudometacaspases	-3	G	2	97	97	1	0.0206186
+Plant pseudometacaspases	-3	S	2	97	97	1	0.0206186
+Plant pseudometacaspases	-3	W	1	97	97	1	0.0103093
+Plant pseudometacaspases	-3	M	1	97	97	1	0.0103093
+Plant pseudometacaspases	-3	N	1	97	97	1	0.0103093
+Plant pseudometacaspases	-2	N	57	97	97	1	0.587629
+Plant pseudometacaspases	-2	G	9	97	97	1	0.0927835
+Plant pseudometacaspases	-2	W	4	97	97	1	0.0412371
+Plant pseudometacaspases	-2	K	4	97	97	1	0.0412371
+Plant pseudometacaspases	-2	Q	3	97	97	1	0.0309278
+Plant pseudometacaspases	-2	R	3	97	97	1	0.0309278
+Plant pseudometacaspases	-2	A	3	97	97	1	0.0309278
+Plant pseudometacaspases	-2	P	3	97	97	1	0.0309278
+Plant pseudometacaspases	-2	F	2	97	97	1	0.0206186
+Plant pseudometacaspases	-2	C	2	97	97	1	0.0206186
+Plant pseudometacaspases	-2	L	2	97	97	1	0.0206186
+Plant pseudometacaspases	-2	H	1	97	97	1	0.0103093
+Plant pseudometacaspases	-2	V	1	97	97	1	0.0103093
+Plant pseudometacaspases	-2	M	1	97	97	1	0.0103093
+Plant pseudometacaspases	-2	Y	1	97	97	1	0.0103093
+Plant pseudometacaspases	-2	S	1	97	97	1	0.0103093
+Plant pseudometacaspases	-1	F	57	97	97	1	0.587629
+Plant pseudometacaspases	-1	G	11	97	97	1	0.113402
+Plant pseudometacaspases	-1	R	6	97	97	1	0.0618557
+Plant pseudometacaspases	-1	L	5	97	97	1	0.0515464
+Plant pseudometacaspases	-1	Q	5	97	97	1	0.0515464
+Plant pseudometacaspases	-1	S	4	97	97	1	0.0412371
+Plant pseudometacaspases	-1	V	3	97	97	1	0.0309278
+Plant pseudometacaspases	-1	T	2	97	97	1	0.0206186
+Plant pseudometacaspases	-1	N	2	97	97	1	0.0206186
+Plant pseudometacaspases	-1	P	1	97	97	1	0.0103093
+Plant pseudometacaspases	-1	K	1	97	97	1	0.0103093

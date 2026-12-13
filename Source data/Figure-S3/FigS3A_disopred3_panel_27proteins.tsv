@@ -1,0 +1,30 @@
+acc	label	group	relationship	species	length	disopred3	comb_matches_sequence
+Q7XJE6	AtMC1	reference	other	Arabidopsis thaliana (Mouse-ear cress)	367	returned	True
+Q7XJE5	AtMC2	reference	other	Arabidopsis thaliana (Mouse-ear cress)	418	returned	True
+Q9FMG1	AtMC3	reference	other	Arabidopsis thaliana (Mouse-ear cress)	362	returned	True
+Q75LQ1	OsMC1	grass pseudo clade	grass pseudo clade	Oryza sativa subsp. japonica (Rice)	368	returned	True
+A2XHI5	OsMC2	reference	closest active relative	Oryza sativa subsp. indica (Rice)	369	returned	True
+A2XHI1	OsMC3	reference	closest active relative	Oryza sativa subsp. indica (Rice)	400	returned	True
+A0A1B6QMU4	Sorghum pMC	grass pseudo clade	grass pseudo clade	Sorghum bicolor (Sorghum) (Sorghum vulgare)	350	returned	True
+A0A1Z5S9H4	Sorghum MC	closest active relative	closest active relative	Sorghum bicolor (Sorghum) (Sorghum vulgare)	369	returned	True
+A0A1D6K4U4	Zea pMC	grass pseudo clade	grass pseudo clade	Zea mays (Maize)	349	returned	True
+A0A1D6K4U8	Zea MC	closest active relative	closest active relative	Zea mays (Maize)	378	returned	True
+A0A4U6T509	Setaria pMC	grass pseudo clade	grass pseudo clade	Setaria viridis (Green bristlegrass) (Setaria italica subsp. viridis)	362	returned	True
+A0A4U6T2J6	Setaria MC	closest active relative	closest active relative	Setaria viridis (Green bristlegrass) (Setaria italica subsp. viridis)	363	returned	True
+A0A077RY88	Triticum pMC	grass pseudo clade	grass pseudo clade	Triticum aestivum (Wheat)	362	returned	True
+A0A077RQL6	Triticum MC	closest active relative	closest active relative	Triticum aestivum (Wheat)	364	returned	True
+I1H4W9	Brachypodium pMC	grass pseudo clade	grass pseudo clade	Brachypodium distachyon (Purple false brome) (Trachynia distachya)	350	returned	True
+I1H4W4	Brachypodium MC	closest active relative	closest active relative	Brachypodium distachyon (Purple false brome) (Trachynia distachya)	383	returned	True
+A0A8I6X6C8	Hordeum pMC	grass pseudo clade	grass pseudo clade	Hordeum vulgare subsp. vulgare (Domesticated barley)	363	returned	True
+A0A8I6WXF0	Hordeum MC	closest active relative	closest active relative	Hordeum vulgare subsp. vulgare (Domesticated barley)	361	returned	True
+A0AAD8WD27	Lolium pMC	grass pseudo clade	grass pseudo clade	Lolium multiflorum (Italian ryegrass) (Lolium perenne subsp. multiflorum)	356	returned	True
+A0AAD8QGQ8	Lolium MC	closest active relative	closest active relative	Lolium multiflorum (Italian ryegrass) (Lolium perenne subsp. multiflorum)	364	returned	True
+A0ACD5WXB7	Avena pMC	grass pseudo clade	grass pseudo clade	Avena sativa (Oat)	350	returned	True
+A0ACD5WRX2	Avena MC	closest active relative	closest active relative	Avena sativa (Oat)	359	returned	True
+A0AAV5G1Y3	Eleusine pMC	grass pseudo clade	grass pseudo clade	Eleusine coracana subsp. coracana	351	returned	True
+A0AAV5FYI6	Eleusine MC	closest active relative	closest active relative	Eleusine coracana subsp. coracana	382	returned	True
+A0A2T7CBY6	Panicum pMC	grass pseudo clade	grass pseudo clade	Panicum hallii var. hallii	351	returned	True
+A0A2T7CBX1	Panicum MC	closest active relative	closest active relative	Panicum hallii var. hallii	377	returned	True
+A0A804HTL8	Musa MC	outgroup type I	other	Musa acuminata subsp. malaccensis (Wild banana) (Musa malaccensis)	354	returned	True
+A0A2R6WX59	Marchantia MC	outgroup type I	other	Marchantia polymorpha (Common liverwort) (Marchantia aquatica)	354	not submitted	
+A0A2K3D3W9	Chlamydomonas MC	outgroup type I	other	Chlamydomonas reinhardtii (Chlamydomonas smithii)	505	not submitted	

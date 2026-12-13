@@ -1,0 +1,6 @@
+test	statistic	df	n	p_value
+Protein-level chi-square across 7 Viridiplantae clades	125.455	6	1828	1.16301e-24
+Per-species Kruskal-Wallis across 7 Viridiplantae clades	65.2947	6	362	3.75565e-12
+Per-species Mann-Whitney U: Monocots (67 spp.) vs Eudicots (250 spp.)			317	2.7656e-13
+Per-species Mann-Whitney U: Monocots (67 spp.) vs Non-angiosperms (41 spp.)			108	1.94769e-07
+Per-species Mann-Whitney U: Angiosperms (321 spp.) vs Non-angiosperms (41 spp.)			362	0.00261162

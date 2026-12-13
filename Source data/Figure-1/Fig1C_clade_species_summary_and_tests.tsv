@@ -1,0 +1,8 @@
+clade	tree_color_hex	n_species	n_species_with_pseudo	pct_species_with_pseudo	mean_pct_pseudo	median_pct_pseudo	max_pct_pseudo
+Green algae	#7cc5e6	30	1	3.33333	1.11111	0	33.3333
+Bryophytes	#81418f	7	0	0	0	0	0
+Lycophytes and ferns	#d481a3	3	0	0	0	0	0
+Gymnosperms	#52524f	1	0	0	0	0	0
+Basal angiosperms	#9b6a32	4	1	25	12.5	0	50
+Monocots	#dda533	67	36	53.7313	15.6266	16.6667	66.6667
+Eudicots	#5cad7c	250	38	15.2	2.97009	0	40

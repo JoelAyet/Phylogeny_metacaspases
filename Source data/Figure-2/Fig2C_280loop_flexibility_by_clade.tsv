@@ -1,0 +1,11 @@
+clade	domain	color_hex	n_af_p10	n_flexible_280loop	pct_flexible_280loop	median_win15_plddt
+Bacteria	Bacteria	#92918b	576	56	9.72222	76.881
+Protists	Eukaryotes	#92918b	312	274	87.8205	44.231
+Fungi	Eukaryotes	#92918b	2040	1984	97.2549	43.1803
+Green algae	Eukaryotes	#7cc5e6	48	48	100	41.2913
+Bryophytes	Eukaryotes	#81418f	7	7	100	42.1113
+Lycophytes and ferns	Eukaryotes	#d481a3	2	2	100	41.1103
+Gymnosperms	Eukaryotes	#52524f	1	1	100	36.6047
+Basal angiosperms	Eukaryotes	#9b6a32	11	11	100	39.5127
+Monocots	Eukaryotes	#dda533	283	282	99.6466	39.592
+Eudicots	Eukaryotes	#5cad7c	1141	1137	99.6494	40.54

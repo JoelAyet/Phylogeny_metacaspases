@@ -1,0 +1,8 @@
+clade	tree_color_hex	n_species	n_proteins	n_active	n_pseudo	pct_active	pct_pseudo	wilson_95_lo	wilson_95_hi
+Green algae	#7cc5e6	30	55	54	1	98.1818	1.81818	0.32167	9.606
+Bryophytes	#81418f	7	11	11	0	100	0	2.77556e-15	25.884
+Lycophytes and ferns	#d481a3	3	5	5	0	100	0	0	43.4491
+Gymnosperms	#52524f	1	1	1	0	100	0	0	79.3457
+Basal angiosperms	#9b6a32	4	18	16	2	88.8889	11.1111	3.10189	32.8002
+Monocots	#dda533	67	312	248	64	79.4872	20.5128	16.4037	25.3392
+Eudicots	#5cad7c	250	1426	1375	51	96.4236	3.57644	2.73056	4.67178

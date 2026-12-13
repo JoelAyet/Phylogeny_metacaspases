@@ -1,0 +1,5 @@
+lineage	status	n	n_cc_only	n_cxc_only	n_both	n_any	pct_any	wilson_lo	wilson_hi
+Non-Poaceae	Active	1329	101	108	43	252	18.9616	16.9447	21.1575
+Non-Poaceae	Pseudo	48	2	4	6	12	25	14.9205	38.7846
+Poaceae	Active	135	2	6	0	8	5.92593	3.033	11.2578
+Poaceae	Pseudo	56	16	18	0	34	60.7143	47.6332	72.4198

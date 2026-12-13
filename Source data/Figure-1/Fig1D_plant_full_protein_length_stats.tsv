@@ -1,0 +1,2 @@
+feature	comparison	n_active	n_pseudo	median_active	median_pseudo	mean_active	mean_pseudo	protein_p	species_n	species_median_diff	species_p	q25_active	q75_active	min_active	max_active	q25_pseudo	q75_pseudo	min_pseudo	max_pseudo
+full_protein_length_aa	All plants (Active vs Pseudo)	1554	110	367	362	373.551	361.945	0.00131593	69	-3.5	0.0557834	356	381	196	1296	349.25	374	216	543

@@ -1,0 +1,538 @@
+tip_label	acc	species	clade	status	dyad
+Monosiga_brevicollis_A9VC84	A9VC84	Monosiga brevicollis	Other protists	Active	H-C
+Porphyridium_purpureum_A0A5J4YH25	A0A5J4YH25	Porphyridium purpureum	Other protists	Active	H-C
+Rhodosorus_marinus_A0AAV8UQE1	A0AAV8UQE1	Rhodosorus marinus	Other protists	Active	H-C
+Gracilariopsis_chorda_A0A2V3J6F2	A0A2V3J6F2	Gracilariopsis chorda	Other protists	Active	H-C
+Chondrus_crispus_R7QIW3	R7QIW3	Chondrus crispus	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3CBQ8	A0ACC3CBQ8	Pyropia yezoensis	Other protists	Active	H-C
+Porphyra_umbilicalis_A0A1X6P3G2	A0A1X6P3G2	Porphyra umbilicalis	Other protists	Active	H-C
+Gracilariopsis_chorda_A0A2V3IMC9	A0A2V3IMC9	Gracilariopsis chorda	Other protists	Active	H-C
+Gracilariopsis_chorda_A0A2V3J5B7	A0A2V3J5B7	Gracilariopsis chorda	Other protists	Active	H-C
+Triparma_laevis_f._longispina_A0A9W7FTN0	A0A9W7FTN0	Triparma laevis	Stramenopiles	Active	H-C
+Effrenium_voratum_A0AA36NJ66	A0AA36NJ66	Effrenium voratum	Dinoflagellates	Active	H-C
+Tribonema_minus_A0A835YX28	A0A835YX28	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A836CKL4	A0A836CKL4	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A836CI31	A0A836CI31	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A835ZCN1	A0A835ZCN1	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A835YZ34	A0A835YZ34	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A835Z623	A0A835Z623	Tribonema minus	Stramenopiles	Active	H-C
+Emiliania_huxleyi_A0A0D3K4C4	A0A0D3K4C4	Emiliania huxleyi	Other protists	Active	H-C
+Polarella_glacialis_A0A813GX57	A0A813GX57	Polarella glacialis	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0J844	A0ABP0J844	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1DEH8	A0A9P1DEH8	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36HPA9	A0AA36HPA9	Effrenium voratum	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812SSS8	A0A812SSS8	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9F456	A0A1Q9F456	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813EXG7	A0A813EXG7	Polarella glacialis	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0RV16	A0ABP0RV16	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36IQN8	A0AA36IQN8	Effrenium voratum	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1GL85	A0A9P1GL85	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Prorocentrum_cordatum_A0ABN9QU60	A0ABN9QU60	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813GNV1	A0A813GNV1	Polarella glacialis	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813EMR2	A0A813EMR2	Polarella glacialis	Dinoflagellates	Active	H-C
+Symbiodinium_pilosum_A0A812RVA2	A0A812RVA2	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812UBJ7	A0A812UBJ7	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9CNV5	A0A1Q9CNV5	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Gregarina_niphandrodes_A0A023B2F3	A0A023B2F3	Gregarina niphandrodes	Apicomplexa	Active	H-C
+Gregarina_niphandrodes_A0A023B4Q5	A0A023B4Q5	Gregarina niphandrodes	Apicomplexa	Pseudo	A-(V)
+Effrenium_voratum_A0AA36NJH5	A0AA36NJH5	Effrenium voratum	Dinoflagellates	Pseudo	Y-C
+Durusdinium_trenchii_A0ABP0I3Z6	A0ABP0I3Z6	Durusdinium trenchii	Dinoflagellates	Pseudo	Y-C
+Durusdinium_trenchii_A0ABP0LRH5	A0ABP0LRH5	Durusdinium trenchii	Dinoflagellates	Pseudo	Y-?
+Cladocopium_goreaui_A0A9P1CQQ6	A0A9P1CQQ6	Cladocopium goreaui	Dinoflagellates	Pseudo	Y-?
+Prorocentrum_cordatum_A0ABN9WCZ5	A0ABN9WCZ5	Prorocentrum cordatum	Dinoflagellates	Pseudo	Y-?
+Effrenium_voratum_A0AA36ITT9	A0AA36ITT9	Effrenium voratum	Dinoflagellates	Active	H-C
+Prorocentrum_cordatum_A0ABN9UJJ6	A0ABN9UJJ6	Prorocentrum cordatum	Dinoflagellates	Pseudo	Y-?
+Symbiodinium_natans_A0A812U8W2	A0A812U8W2	Symbiodinium natans	Dinoflagellates	Active	H-C | Y-C
+Symbiodinium_necroappetens_A0A813A6J8	A0A813A6J8	Symbiodinium necroappetens	Dinoflagellates	Pseudo	Y-C
+Symbiodinium_microadriaticum_A0A1Q9C6H0	A0A1Q9C6H0	Symbiodinium microadriaticum	Dinoflagellates	Pseudo	Y-C
+Symbiodinium_pilosum_A0A812W004	A0A812W004	Symbiodinium pilosum	Dinoflagellates	Pseudo	Y-C
+Effrenium_voratum_A0AA36I3Y8	A0AA36I3Y8	Effrenium voratum	Dinoflagellates	Pseudo	Y-C
+Durusdinium_trenchii_A0ABP0SCI6	A0ABP0SCI6	Durusdinium trenchii	Dinoflagellates	Pseudo	Y-C
+Cladocopium_goreaui_A0A9P1D9U3	A0A9P1D9U3	Cladocopium goreaui	Dinoflagellates	Active	H-C | Y-C
+Emiliania_huxleyi_A0A0D3K9L8	A0A0D3K9L8	Emiliania huxleyi	Other protists	Active	H-C
+Emiliania_huxleyi_A0A0D3KBQ8	A0A0D3KBQ8	Emiliania huxleyi	Other protists	Active	H-C
+Emiliania_huxleyi_A0A0D3JL56	A0A0D3JL56	Emiliania huxleyi	Other protists	Active	H-C
+Emiliania_huxleyi_A0A0D3KTW9	A0A0D3KTW9	Emiliania huxleyi	Other protists	Active	H-C
+Emiliania_huxleyi_A0A0D3KQD6	A0A0D3KQD6	Emiliania huxleyi	Other protists	Active	H-C
+Trichomonas_vaginalis_A2G182	A2G182	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2ED71	A2ED71	Trichomonas vaginalis	Parabasalia	Active	H-C
+Blattamonas_nauphoetae_A0ABQ9XEL4	A0ABQ9XEL4	Blattamonas nauphoetae	Other protists	Active	H-C | H-C
+Blattamonas_nauphoetae_A0ABQ9XBK1	A0ABQ9XBK1	Blattamonas nauphoetae	Other protists	Active	H-C | H-C
+Blattamonas_nauphoetae_A0ABQ9X4X6	A0ABQ9X4X6	Blattamonas nauphoetae	Other protists	Active	H-C | H-C
+Tritrichomonas_musculus_A0ABR2I6R1	A0ABR2I6R1	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HIN9	A0ABR2HIN9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HHX1	A0ABR2HHX1	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2KTU0	A0ABR2KTU0	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2ILJ9	A0ABR2ILJ9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2J3X2	A0ABR2J3X2	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4KN03	A0A1J4KN03	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4JAH5	A0A1J4JAH5	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4K9M5	A0A1J4K9M5	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4JV83	A0A1J4JV83	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HG31	A0ABR2HG31	Tritrichomonas musculus	Parabasalia	Pseudo	R-S
+Tritrichomonas_foetus_A0A1J4JZ39	A0A1J4JZ39	Tritrichomonas foetus	Parabasalia	Pseudo	R-S
+Trichomonas_vaginalis_A2DMP6	A2DMP6	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2EXZ9	A2EXZ9	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2E7M5	A2E7M5	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2F3J1	A2F3J1	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2DUX1	A2DUX1	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2ECZ1	A2ECZ1	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2DC87	A2DC87	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2ELV8	A2ELV8	Trichomonas vaginalis	Parabasalia	Active	H-C
+Trichomonas_vaginalis_A2EEY8	A2EEY8	Trichomonas vaginalis	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GLJ5	A0ABR2GLJ5	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2KQ72	A0ABR2KQ72	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2KA43	A0ABR2KA43	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2JFU6	A0ABR2JFU6	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2H2P4	A0ABR2H2P4	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2K027	A0ABR2K027	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2JDM3	A0ABR2JDM3	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4JUY3	A0A1J4JUY3	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4KDF4	A0A1J4KDF4	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4KJ88	A0A1J4KJ88	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4J9R0	A0A1J4J9R0	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HHP3	A0ABR2HHP3	Tritrichomonas musculus	Parabasalia	Pseudo	L-C
+Tritrichomonas_foetus_A0A1J4JHV5	A0A1J4JHV5	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4K2V9	A0A1J4K2V9	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2H3M3	A0ABR2H3M3	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2L8S0	A0ABR2L8S0	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4KMY4	A0A1J4KMY4	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4L0V5	A0A1J4L0V5	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GMB3	A0ABR2GMB3	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2KQV2	A0ABR2KQV2	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HEA4	A0ABR2HEA4	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2JP39	A0ABR2JP39	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2JDH2	A0ABR2JDH2	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2H1N7	A0ABR2H1N7	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GT17	A0ABR2GT17	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2L8N1	A0ABR2L8N1	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4KXK0	A0A1J4KXK0	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HWZ1	A0ABR2HWZ1	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GUM7	A0ABR2GUM7	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HJS4	A0ABR2HJS4	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GWD9	A0ABR2GWD9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2J2S9	A0ABR2J2S9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HYF3	A0ABR2HYF3	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2HV32	A0ABR2HV32	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GRR9	A0ABR2GRR9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2K2Z4	A0ABR2K2Z4	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4JS11	A0A1J4JS11	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GV93	A0ABR2GV93	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_foetus_A0A1J4K0D0	A0A1J4K0D0	Tritrichomonas foetus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GR47	A0ABR2GR47	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2GNZ9	A0ABR2GNZ9	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2JRE5	A0ABR2JRE5	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2K9I0	A0ABR2K9I0	Tritrichomonas musculus	Parabasalia	Active	H-C
+Tritrichomonas_musculus_A0ABR2KQ95	A0ABR2KQ95	Tritrichomonas musculus	Parabasalia	Active	H-C
+Polarella_glacialis_A0A813DIA2	A0A813DIA2	Polarella glacialis	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36J149	A0AA36J149	Effrenium voratum	Dinoflagellates	Pseudo	L-C
+Durusdinium_trenchii_A0ABP0IXE1	A0ABP0IXE1	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1GJH6	A0A9P1GJH6	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813HI94	A0A813HI94	Polarella glacialis	Dinoflagellates	Pseudo	R-?
+Polarella_glacialis_A0A813GBZ9	A0A813GBZ9	Polarella glacialis	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9DKY0	A0A1Q9DKY0	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1BHF0	A0A9P1BHF0	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813D9P6	A0A813D9P6	Polarella glacialis	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36NEI6	A0AA36NEI6	Effrenium voratum	Dinoflagellates	Pseudo	H-A
+Durusdinium_trenchii_A0ABP0IS85	A0ABP0IS85	Durusdinium trenchii	Dinoflagellates	Pseudo	H-S
+Symbiodinium_natans_A0A812JZG2	A0A812JZG2	Symbiodinium natans	Dinoflagellates	Pseudo	R-S
+Symbiodinium_necroappetens_A0A812TDB0	A0A812TDB0	Symbiodinium necroappetens	Dinoflagellates	Pseudo	R-S
+Symbiodinium_microadriaticum_A0A1Q9DIA6	A0A1Q9DIA6	Symbiodinium microadriaticum	Dinoflagellates	Pseudo	R-S
+Durusdinium_trenchii_A0ABP0PRW4	A0ABP0PRW4	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Perkinsus_olseni_A0A7J6PZ33	A0A7J6PZ33	Perkinsus olseni	Other protists	Pseudo	R-D
+Perkinsus_chesapeaki_A0A7J6KYP4	A0A7J6KYP4	Perkinsus chesapeaki	Other protists	Pseudo	Y-(D)
+Symbiodinium_natans_A0A812ICE9	A0A812ICE9	Symbiodinium natans	Dinoflagellates	Pseudo	Y-D
+Durusdinium_trenchii_A0ABP0PKT4	A0ABP0PKT4	Durusdinium trenchii	Dinoflagellates	Pseudo	Y-D
+Cladocopium_goreaui_A0A9P1FLE2	A0A9P1FLE2	Cladocopium goreaui	Dinoflagellates	Pseudo	Y-D
+Prorocentrum_cordatum_A0ABN9Y366	A0ABN9Y366	Prorocentrum cordatum	Dinoflagellates	Pseudo	Y-D
+Polarella_glacialis_A0A813FI73	A0A813FI73	Polarella glacialis	Dinoflagellates	Pseudo	Y-D
+Effrenium_voratum_A0AA36I297	A0AA36I297	Effrenium voratum	Dinoflagellates	Pseudo	Y-D
+Symbiodinium_natans_A0A812SK23	A0A812SK23	Symbiodinium natans	Dinoflagellates	Pseudo	Y-(S)
+Symbiodinium_pilosum_A0A812YK90	A0A812YK90	Symbiodinium pilosum	Dinoflagellates	Pseudo	Y-D
+Symbiodinium_necroappetens_A0A812PY79	A0A812PY79	Symbiodinium necroappetens	Dinoflagellates	Pseudo	Y-D
+Durusdinium_trenchii_A0ABP0LAW3	A0ABP0LAW3	Durusdinium trenchii	Dinoflagellates	Pseudo	Y-D
+Cladocopium_goreaui_A0A9P1DLA8	A0A9P1DLA8	Cladocopium goreaui	Dinoflagellates	Pseudo	Y-D
+Cladocopium_goreaui_A0A9P1FUK8	A0A9P1FUK8	Cladocopium goreaui	Dinoflagellates	Pseudo	Y-D
+Eimeria_tenella_U6KII0	U6KII0	Eimeria tenella	Apicomplexa	Pseudo	C-(G)
+Besnoitia_besnoiti_A0A2A9MF01	A0A2A9MF01	Besnoitia besnoiti	Apicomplexa	Pseudo	C-G
+Toxoplasma_gondii_A0A7J6K716	A0A7J6K716	Toxoplasma gondii	Apicomplexa	Pseudo	C-C
+Neospora_caninum_F0VE72	F0VE72	Neospora caninum	Apicomplexa	Pseudo	C-C
+Plasmodium_gonderi_A0A1Y1JPF5	A0A1Y1JPF5	Plasmodium gonderi	Apicomplexa	Pseudo	Y-T
+Plasmodium_vivax_A5K426	A5K426	Plasmodium vivax	Apicomplexa	Pseudo	Y-T
+Plasmodium_knowlesi_A0A679L472	A0A679L472	Plasmodium knowlesi	Apicomplexa	Pseudo	Y-T
+Plasmodium_cynomolgi_K6VFW9	K6VFW9	Plasmodium cynomolgi	Apicomplexa	Pseudo	Y-T
+Plasmodium_fragile_A0A0D9QI47	A0A0D9QI47	Plasmodium fragile	Apicomplexa	Pseudo	Y-T
+Plasmodium_coatneyi_A0A1B1E5H3	A0A1B1E5H3	Plasmodium coatneyi	Apicomplexa	Pseudo	Y-T
+Plasmodium_gallinaceum_A0A1J1GQ61	A0A1J1GQ61	Plasmodium gallinaceum	Apicomplexa	Pseudo	Y-T
+Plasmodium_reichenowi_A0A060RZY8	A0A060RZY8	Plasmodium reichenowi	Apicomplexa	Pseudo	Y-T
+Plasmodium_falciparum_Q8IL84	Q8IL84	Plasmodium falciparum	Apicomplexa	Pseudo	Y-T
+Plasmodium_malariae_A0A1D3SQQ1	A0A1D3SQQ1	Plasmodium malariae	Apicomplexa	Pseudo	Y-T
+Plasmodium_brasilianum_A0ACB9Y7X9	A0ACB9Y7X9	Plasmodium brasilianum	Apicomplexa	Pseudo	Y-T
+Plasmodium_ovale_A0A1D3TLR5	A0A1D3TLR5	Plasmodium ovale	Apicomplexa	Pseudo	Y-T
+Plasmodium_chabaudi_A0A4V0KB89	A0A4V0KB89	Plasmodium chabaudi	Apicomplexa	Pseudo	Y-T
+Plasmodium_yoelii_V7P9W9	V7P9W9	Plasmodium yoelii	Apicomplexa	Pseudo	Y-T
+Plasmodium_berghei_A0A509APC8	A0A509APC8	Plasmodium berghei	Apicomplexa	Pseudo	Y-T
+Eimeria_brunetti_U6LVG4	U6LVG4	Eimeria brunetti	Apicomplexa	Active	H-C
+Eimeria_mitis_U6KEA6	U6KEA6	Eimeria mitis	Apicomplexa	Active	H-C
+Eimeria_maxima_U6M8K0	U6M8K0	Eimeria maxima	Apicomplexa	Active	H-C
+Eimeria_praecox_U6GBH7	U6GBH7	Eimeria praecox	Apicomplexa	Active	H-C
+Eimeria_acervulina_U6GKG2	U6GKG2	Eimeria acervulina	Apicomplexa	Active	H-C
+Cystoisospora_suis_A0A2C6JY06	A0A2C6JY06	Cystoisospora suis	Apicomplexa	Pseudo	H-S
+Besnoitia_besnoiti_A0A2A9M6B1	A0A2A9M6B1	Besnoitia besnoiti	Apicomplexa	Active	H-C
+Toxoplasma_gondii_A0A7J6JWJ3	A0A7J6JWJ3	Toxoplasma gondii	Apicomplexa	Active	H-C
+Neospora_caninum_F0VRD0	F0VRD0	Neospora caninum	Apicomplexa	Active	H-C
+Babesia_microti_I7I8V2	I7I8V2	Babesia microti	Apicomplexa	Pseudo	H-S
+Theileria_orientalis_J4C4E8	J4C4E8	Theileria orientalis	Apicomplexa	Pseudo	Q-C
+Theileria_parva_Q4N279	Q4N279	Theileria parva	Apicomplexa	Pseudo	H-S
+Theileria_annulata_Q4U9I7	Q4U9I7	Theileria annulata	Apicomplexa	Pseudo	H-S
+Theileria_equi_L0B1N6	L0B1N6	Theileria equi	Apicomplexa	Active	H-C
+Babesia_gibsoni_A0AAD8LJ52	A0AAD8LJ52	Babesia gibsoni	Apicomplexa	Pseudo	H-V
+Babesia_duncani_A0AAD9PP20	A0AAD9PP20	Babesia duncani	Apicomplexa	Pseudo	H-V
+Babesia_divergens_A0AAD9G934	A0AAD9G934	Babesia divergens	Apicomplexa	Pseudo	H-V
+Babesia_ovata_A0A2H6KFT6	A0A2H6KFT6	Babesia ovata	Apicomplexa	Pseudo	H-V
+Babesia_bigemina_A0A061D7Q6	A0A061D7Q6	Babesia bigemina	Apicomplexa	Pseudo	H-V
+Babesia_caballi_A0AAV4LZP7	A0AAV4LZP7	Babesia caballi	Apicomplexa	Pseudo	H-V
+Babesia_ovis_A0A9W5TB54	A0A9W5TB54	Babesia ovis	Apicomplexa	Pseudo	H-V
+Babesia_bovis_A7AT06	A7AT06	Babesia bovis	Apicomplexa	Pseudo	H-V
+Gregarina_niphandrodes_A0A023B5P8	A0A023B5P8	Gregarina niphandrodes	Apicomplexa	Pseudo	H-A
+Cardiosporidium_cionae_A0ABQ7JC62	A0ABQ7JC62	Cardiosporidium cionae	Apicomplexa	Pseudo	H-N
+Cardiosporidium_cionae_A0ABQ7J7L7	A0ABQ7J7L7	Cardiosporidium cionae	Apicomplexa	Pseudo	H-N
+Cryptosporidium_meleagridis_A0A2P4YWX6	A0A2P4YWX6	Cryptosporidium meleagridis	Apicomplexa	Pseudo	H-N
+Cryptosporidium_hominis_A0ABX5BAJ4	A0ABX5BAJ4	Cryptosporidium hominis	Apicomplexa	Pseudo	H-N
+Cryptosporidium_parvum_Q5CPT4	Q5CPT4	Cryptosporidium parvum	Apicomplexa	Pseudo	H-N
+Cryptosporidium_canis_A0ABQ8P8G1	A0ABQ8P8G1	Cryptosporidium canis	Apicomplexa	Pseudo	H-N
+Cryptosporidium_ubiquitum_A0A1J4MES9	A0A1J4MES9	Cryptosporidium ubiquitum	Apicomplexa	Pseudo	H-N
+Cryptosporidium_xiaoi_A0AAV9Y2H5	A0AAV9Y2H5	Cryptosporidium xiaoi	Apicomplexa	Pseudo	H-N
+Cryptosporidium_muris_B6AGI0	B6AGI0	Cryptosporidium muris	Apicomplexa	Pseudo	H-N
+Cryptosporidium_andersoni_A0A1J4MSQ1	A0A1J4MSQ1	Cryptosporidium andersoni	Apicomplexa	Pseudo	H-N
+Plasmodium_gallinaceum_A0A1J1GTQ8	A0A1J1GTQ8	Plasmodium gallinaceum	Apicomplexa	Pseudo	K-S
+Plasmodium_relictum_A0A1J1HDV2	A0A1J1HDV2	Plasmodium relictum	Apicomplexa	Pseudo	K-S
+Plasmodium_malariae_A0A1A8WA32	A0A1A8WA32	Plasmodium malariae	Apicomplexa	Pseudo	K-S
+Plasmodium_brasilianum_A0ACB9Y358	A0ACB9Y358	Plasmodium brasilianum	Apicomplexa	Pseudo	K-S
+Plasmodium_gaboni_A0ABY1UTL0	A0ABY1UTL0	Plasmodium gaboni	Apicomplexa	Pseudo	K-S
+Plasmodium_reichenowi_A0A060S4N4	A0A060S4N4	Plasmodium reichenowi	Apicomplexa	Pseudo	K-S
+Plasmodium_falciparum_Q8ILT4	Q8ILT4	Plasmodium falciparum	Apicomplexa	Pseudo	K-S
+Plasmodium_ovale_A0A1D3TMU9	A0A1D3TMU9	Plasmodium ovale	Apicomplexa	Pseudo	K-S
+Plasmodium_berghei_A0A509ANH5	A0A509ANH5	Plasmodium berghei	Apicomplexa	Pseudo	K-S
+Plasmodium_vinckei_W7AQR6	W7AQR6	Plasmodium vinckei	Apicomplexa	Pseudo	K-S
+Plasmodium_yoelii_V7PMI1	V7PMI1	Plasmodium yoelii	Apicomplexa	Pseudo	K-S
+Plasmodium_chabaudi_A0A4V6M8S3	A0A4V6M8S3	Plasmodium chabaudi	Apicomplexa	Pseudo	K-S
+Plasmodium_gonderi_A0A1Y1JSY2	A0A1Y1JSY2	Plasmodium gonderi	Apicomplexa	Pseudo	K-S
+Plasmodium_knowlesi_A0A384KFY8	A0A384KFY8	Plasmodium knowlesi	Apicomplexa	Pseudo	K-S
+Plasmodium_fragile_A0A0D9QSM2	A0A0D9QSM2	Plasmodium fragile	Apicomplexa	Pseudo	K-S
+Plasmodium_inui_W7A2Q4	W7A2Q4	Plasmodium inui	Apicomplexa	Pseudo	K-S
+Plasmodium_vivax_A5K167	A5K167	Plasmodium vivax	Apicomplexa	Pseudo	K-S
+Plasmodium_cynomolgi_K6UEK9	K6UEK9	Plasmodium cynomolgi	Apicomplexa	Pseudo	K-S
+Rhodosorus_marinus_A0AAV8URD6	A0AAV8URD6	Rhodosorus marinus	Other protists	Active	H-C
+Gracilariopsis_chorda_A0A2V3J1I8	A0A2V3J1I8	Gracilariopsis chorda	Other protists	Pseudo	H-G
+Gracilariopsis_chorda_A0A2V3J0F5	A0A2V3J0F5	Gracilariopsis chorda	Other protists	Active	H-C
+Chondrus_crispus_R7Q7S3	R7Q7S3	Chondrus crispus	Other protists	Active	H-C
+Durusdinium_trenchii_A0ABP0RG09	A0ABP0RG09	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812RKQ8	A0A812RKQ8	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812I0W9	A0A812I0W9	Symbiodinium natans	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1DA53	A0A9P1DA53	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Bodo_saltans_A0A0S4IS06	A0A0S4IS06	Bodo saltans	Euglenozoa	Active	H-C
+Bodo_saltans_A0A0S4J2H4	A0A0S4J2H4	Bodo saltans	Euglenozoa	Active	H-C
+Novymonas_esmeraldas_A0AAW0EUX6	A0AAW0EUX6	Novymonas esmeraldas	Euglenozoa	Active	H-C
+Leptomonas_seymouri_A0A0N1HW49	A0A0N1HW49	Leptomonas seymouri	Euglenozoa	Active	H-C
+Leptomonas_pyrrhocoris_A0A0N0VHS8	A0A0N0VHS8	Leptomonas pyrrhocoris	Euglenozoa	Active	H-C
+Trypanosoma_cruzi_Q4DP39	Q4DP39	Trypanosoma cruzi	Euglenozoa	Active	H-C
+Trypanosoma_equiperdum_A0A1G4IDX2	A0A1G4IDX2	Trypanosoma equiperdum	Euglenozoa	Active	H-C
+Trypanosoma_brucei_Q38D34	Q38D34	Trypanosoma brucei	Euglenozoa	Active	H-C
+Trypanosoma_rangeli_A0A422NQE5	A0A422NQE5	Trypanosoma rangeli	Euglenozoa	Active	H-C
+Trypanosoma_theileri_A0A1X0P5R0	A0A1X0P5R0	Trypanosoma theileri	Euglenozoa	Active	H-C
+Trypanosoma_conorhini_A0A3R7LXN0	A0A3R7LXN0	Trypanosoma conorhini	Euglenozoa	Active	H-C
+Strigomonas_culicis_S9TZ51	S9TZ51	Strigomonas culicis	Euglenozoa	Active	H-C
+Angomonas_deanei_S9VGJ8	S9VGJ8	Angomonas deanei	Euglenozoa	Active	H-C
+Strigomonas_culicis_S9UAN5	S9UAN5	Strigomonas culicis	Euglenozoa	Active	H-C
+Leptomonas_seymouri_A0A0N1PDW0	A0A0N1PDW0	Leptomonas seymouri	Euglenozoa	Active	H-C
+Leptomonas_pyrrhocoris_A0A0M9GA98	A0A0M9GA98	Leptomonas pyrrhocoris	Euglenozoa	Active	H-C
+Porcisia_hertigi_A0A836IDV7	A0A836IDV7	Porcisia hertigi	Euglenozoa	Active	H-C
+Novymonas_esmeraldas_A0AAW0ETX3	A0AAW0ETX3	Novymonas esmeraldas	Euglenozoa	Active	H-C
+Leishmania_martiniquensis_A0A836GXR2	A0A836GXR2	Leishmania martiniquensis	Euglenozoa	Active	H-C
+Leishmania_mexicana_E9B636	E9B636	Leishmania mexicana	Euglenozoa	Active	H-C
+Leishmania_major_E9AEY0	E9AEY0	Leishmania major	Euglenozoa	Active	H-C
+Leishmania_infantum_A4IB59	A4IB59	Leishmania infantum	Euglenozoa	Active	H-C
+Leishmania_donovani_A0A3Q8IG58	A0A3Q8IG58	Leishmania donovani	Euglenozoa	Active	H-C
+Leishmania_orientalis_A0A836GLT7	A0A836GLT7	Leishmania orientalis	Euglenozoa	Active	H-C
+Leishmania_enriettii_A0A836KIV9	A0A836KIV9	Leishmania enriettii	Euglenozoa	Active	H-C
+Leishmania_braziliensis_A4HMH9	A4HMH9	Leishmania braziliensis	Euglenozoa	Active	H-C
+Leishmania_naiffi_A0AAW3B8H4	A0AAW3B8H4	Leishmania naiffi	Euglenozoa	Active	H-C
+Leishmania_shawi_A0AAW3B677	A0AAW3B677	Leishmania shawi	Euglenozoa	Active	H-C
+Leishmania_panamensis_A0A088S2I9	A0A088S2I9	Leishmania panamensis	Euglenozoa	Active	H-C
+Leishmania_utingensis_A0AAW2ZYP0	A0AAW2ZYP0	Leishmania utingensis	Euglenozoa	Active	H-C
+Leishmania_lindenbergi_A0AAW2ZWT2	A0AAW2ZWT2	Leishmania lindenbergi	Euglenozoa	Active	H-C
+Strigomonas_culicis_S9W2Q8	S9W2Q8	Strigomonas culicis	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CL88	A0A7G2CL88	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CNU6	A0A7G2CNU6	Angomonas deanei	Euglenozoa	Active	H-C
+Leptomonas_seymouri_A0A0N1P9F5	A0A0N1P9F5	Leptomonas seymouri	Euglenozoa	Active	H-C
+Leptomonas_pyrrhocoris_A0A0N0VDK3	A0A0N0VDK3	Leptomonas pyrrhocoris	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CN77	A0A7G2CN77	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CR09	A0A7G2CR09	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CQ00	A0A7G2CQ00	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CNU5	A0A7G2CNU5	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CLC4	A0A7G2CLC4	Angomonas deanei	Euglenozoa	Active	H-C
+Angomonas_deanei_A0A7G2CMH5	A0A7G2CMH5	Angomonas deanei	Euglenozoa	Active	H-C
+Trypanosoma_congolense_F9W9R8	F9W9R8	Trypanosoma congolense	Euglenozoa	Active	H-C
+Trypanosoma_equiperdum_A0A1G4I2I2	A0A1G4I2I2	Trypanosoma equiperdum	Euglenozoa	Active	H-C
+Trypanosoma_brucei_Q585F4	Q585F4	Trypanosoma brucei	Euglenozoa	Active	H-C
+Trypanosoma_brucei_Q585F3	Q585F3	Trypanosoma brucei	Euglenozoa	Active	H-C
+Trypanosoma_equiperdum_A0A1G4IBR2	A0A1G4IBR2	Trypanosoma equiperdum	Euglenozoa	Pseudo	Y-S
+Trypanosoma_brucei_Q386I9	Q386I9	Trypanosoma brucei	Euglenozoa	Pseudo	Y-S
+Trypanosoma_equiperdum_A0A1G4HYU3	A0A1G4HYU3	Trypanosoma equiperdum	Euglenozoa	Pseudo	H-S
+Trypanosoma_brucei_Q38C01	Q38C01	Trypanosoma brucei	Euglenozoa	Pseudo	H-S
+Trypanosoma_theileri_A0A1X0NMB0	A0A1X0NMB0	Trypanosoma theileri	Euglenozoa	Active	H-C
+Trypanosoma_theileri_A0A1X0NMU0	A0A1X0NMU0	Trypanosoma theileri	Euglenozoa	Active	H-C
+Trypanosoma_vivax_F9WNV6	F9WNV6	Trypanosoma vivax	Euglenozoa	Active	H-C
+Trypanosoma_vivax_F9WUE8	F9WUE8	Trypanosoma vivax	Euglenozoa	Active	H-C
+Trypanosoma_vivax_F9WQ80	F9WQ80	Trypanosoma vivax	Euglenozoa	Active	H-C
+Trypanosoma_rangeli_A0A422N5J3	A0A422N5J3	Trypanosoma rangeli	Euglenozoa	Active	H-C
+Trypanosoma_conorhini_A0A3S5IUK1	A0A3S5IUK1	Trypanosoma conorhini	Euglenozoa	Active	H-C
+Trypanosoma_cruzi_Q4DUN5	Q4DUN5	Trypanosoma cruzi	Euglenozoa	Active	H-C
+Trypanosoma_cruzi_Q4CQ33	Q4CQ33	Trypanosoma cruzi	Euglenozoa	Active	H-C
+Trypanosoma_cruzi_Q4CUZ8	Q4CUZ8	Trypanosoma cruzi	Euglenozoa	Active	H-C
+Trypanosoma_cruzi_Q4D982	Q4D982	Trypanosoma cruzi	Euglenozoa	Active	H-C
+Symbiodinium_pilosum_A0A812T6S7	A0A812T6S7	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812KG75	A0A812KG75	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A812TR12	A0A812TR12	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9E6U6	A0A1Q9E6U6	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36J6X1	A0AA36J6X1	Effrenium voratum	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0SGF1	A0ABP0SGF1	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0L299	A0ABP0L299	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0S1N3	A0ABP0S1N3	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1FKB7	A0A9P1FKB7	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812JX04	A0A812JX04	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A812NZ82	A0A812NZ82	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9CBW4	A0A1Q9CBW4	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Symbiodinium_pilosum_A0A812WGJ3	A0A812WGJ3	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A813CCX0	A0A813CCX0	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9EH19	A0A1Q9EH19	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Emiliania_huxleyi_A0A0D3K8Y1	A0A0D3K8Y1	Emiliania huxleyi	Other protists	Active	H-C
+Durusdinium_trenchii_A0ABP0IQC3	A0ABP0IQC3	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A813AX62	A0A813AX62	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1FRV8	A0A9P1FRV8	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0JE29	A0ABP0JE29	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812SDH1	A0A812SDH1	Symbiodinium natans	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0S7I7	A0ABP0S7I7	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Emiliania_huxleyi_A0A0D3JDF1	A0A0D3JDF1	Emiliania huxleyi	Other protists	Active	H-C
+Symbiodinium_natans_A0A812RI02	A0A812RI02	Symbiodinium natans	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36MXB8	A0AA36MXB8	Effrenium voratum	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A812SGU6	A0A812SGU6	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9C748	A0A1Q9C748	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0QDN6	A0ABP0QDN6	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813EC77	A0A813EC77	Polarella glacialis	Dinoflagellates	Active	H-C
+Symbiodinium_pilosum_A0A812SEW8	A0A812SEW8	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812JML1	A0A812JML1	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A813BBU0	A0A813BBU0	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0JD20	A0ABP0JD20	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1GRC8	A0A9P1GRC8	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Prorocentrum_cordatum_A0ABN9XWT1	A0ABN9XWT1	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Symbiodinium_pilosum_A0A812T134	A0A812T134	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36J6I8	A0AA36J6I8	Effrenium voratum	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0R6P8	A0ABP0R6P8	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A813C0W1	A0A813C0W1	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1DPQ7	A0A9P1DPQ7	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0MGV2	A0ABP0MGV2	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812RL87	A0A812RL87	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9C8Z4	A0A1Q9C8Z4	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36JDR6	A0AA36JDR6	Effrenium voratum	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1G4X9	A0A9P1G4X9	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Saprolegnia_diclina_T0Q5U2	T0Q5U2	Saprolegnia diclina	Stramenopiles	Active	H-C
+Saprolegnia_parasitica_A0A067CFF6	A0A067CFF6	Saprolegnia parasitica	Stramenopiles	Active	H-C
+Saprolegnia_diclina_T0Q3M1	T0Q3M1	Saprolegnia diclina	Stramenopiles	Active	H-C
+Achlya_hypogyna_A0A1V9YGF9	A0A1V9YGF9	Achlya hypogyna	Stramenopiles	Active	H-C
+Aphanomyces_euteiches_A0A6G0WEI5	A0A6G0WEI5	Aphanomyces euteiches	Stramenopiles	Active	H-C
+Aphanomyces_stellatus_A0A485L0A8	A0A485L0A8	Aphanomyces stellatus	Stramenopiles	Active	H-C
+Thraustotheca_clavata_A0A1W0AA33	A0A1W0AA33	Thraustotheca clavata	Stramenopiles	Active	H-C
+Achlya_hypogyna_A0A1V9YPG9	A0A1V9YPG9	Achlya hypogyna	Stramenopiles	Active	H-C
+Nannochloropsis_salina_A0A4D9CUQ5	A0A4D9CUQ5	Microchloropsis salina	Stramenopiles	Active	H-C
+Nannochloropsis_salina_A0A4D9D753	A0A4D9D753	Microchloropsis salina	Stramenopiles	Active	H-C
+Fragilariopsis_cylindrus_A0A1E7EKC7	A0A1E7EKC7	Fragilariopsis cylindrus	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD8Y6E9	A0AAD8Y6E9	Skeletonema marinoi	Stramenopiles	Active	H-C
+Discostella_pseudostelligera_A0ABD3ME98	A0ABD3ME98	Discostella pseudostelligera	Stramenopiles	Active	H-C
+Stephanodiscus_triporus_A0ABD3N4K3	A0ABD3N4K3	Stephanodiscus triporus	Stramenopiles	Active	H-C
+Cyclostephanos_tholiformis_A0ABD3RBA8	A0ABD3RBA8	Cyclostephanos tholiformis	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HQ97	A0A9N8HQ97	Seminavis robusta	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2JJE3	A0AAD2JJE3	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Pyropia_yezoensis_A0ACC3BIE5	A0ACC3BIE5	Pyropia yezoensis	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3CBC8	A0ACC3CBC8	Pyropia yezoensis	Other protists	Active	H-C
+Porphyra_umbilicalis_A0A1X6P9G0	A0A1X6P9G0	Porphyra umbilicalis	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3BYP9	A0ACC3BYP9	Pyropia yezoensis	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3CC02	A0ACC3CC02	Pyropia yezoensis	Other protists	Pseudo	Y-Q
+Pyropia_yezoensis_A0ACC3BSN1	A0ACC3BSN1	Pyropia yezoensis	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3CAK7	A0ACC3CAK7	Pyropia yezoensis	Other protists	Active	H-C
+Planoprotostelium_fungivorum_A0A2P6NRX0	A0A2P6NRX0	Planoprotostelium fungivorum	Other protists	Active	H-C
+Planoprotostelium_fungivorum_A0A2P6NK16	A0A2P6NK16	Planoprotostelium fungivorum	Other protists	Active	H-C
+Planoprotostelium_fungivorum_A0A2P6P0Q5	A0A2P6P0Q5	Planoprotostelium fungivorum	Other protists	Active	H-C
+Acanthamoeba_castellanii_L8GUJ8	L8GUJ8	Acanthamoeba castellanii	Other protists	Active	H-C
+Pelagomonas_calceolata_A0A8J2SJ75	A0A8J2SJ75	Pelagomonas calceolata	Stramenopiles	Active	H-C
+Chrysophaeum_taylorii_A0AAD7UG33	A0AAD7UG33	Chrysophaeum taylorii	Stramenopiles	Active	H-C
+Aureococcus_anophagefferens_A0ABR1FWD3	A0ABR1FWD3	Aureococcus anophagefferens	Stramenopiles	Active	H-C
+Porphyridium_purpureum_A0A5J4YUY6	A0A5J4YUY6	Porphyridium purpureum	Other protists	Active	H-C
+Gracilariopsis_chorda_A0A2V3J3W6	A0A2V3J3W6	Gracilariopsis chorda	Other protists	Active	H-C
+Chondrus_crispus_R7QTC1	R7QTC1	Chondrus crispus	Other protists	Active	H-C
+Pyropia_yezoensis_A0ACC3CBB3	A0ACC3CBB3	Pyropia yezoensis	Other protists	Active	H-C
+Porphyra_umbilicalis_A0A1X6NQD6	A0A1X6NQD6	Porphyra umbilicalis	Other protists	Active	H-C
+Salpingoeca_rosetta_F2UJ33	F2UJ33	Salpingoeca rosetta	Other protists	Active	H-C
+Hondaea_fermentalgiana_A0A2R5GA31	A0A2R5GA31	Hondaea fermentalgiana	Stramenopiles	Active	H-C
+Monosiga_brevicollis_A9V107	A9V107	Monosiga brevicollis	Other protists	Active	H-C
+Eimeria_maxima_U6M4B0	U6M4B0	Eimeria maxima	Apicomplexa	Active	H-C
+Cyclospora_cayetanensis_A0A6P6S1A6	A0A6P6S1A6	Cyclospora cayetanensis	Apicomplexa	Active	H-C
+Cystoisospora_suis_A0A2C6K2L7	A0A2C6K2L7	Cystoisospora suis	Apicomplexa	Active	H-C
+Neospora_caninum_F0VAY1	F0VAY1	Neospora caninum	Apicomplexa	Active	H-C
+Toxoplasma_gondii_A0A7J6K6D4	A0A7J6K6D4	Toxoplasma gondii	Apicomplexa	Active	H-C
+Besnoitia_besnoiti_A0A2A9MJ51	A0A2A9MJ51	Besnoitia besnoiti	Apicomplexa	Active	H-C
+Gregarina_niphandrodes_A0A023B2B8	A0A023B2B8	Gregarina niphandrodes	Apicomplexa	Active	H-C
+Gregarina_niphandrodes_A0A023B5G9	A0A023B5G9	Gregarina niphandrodes	Apicomplexa	Active	H-C
+Plasmodium_gaboni_A0ABY1UT11	A0ABY1UT11	Plasmodium gaboni	Apicomplexa	Active	H-C
+Plasmodium_reichenowi_A0A060S3B3	A0A060S3B3	Plasmodium reichenowi	Apicomplexa	Active	H-C
+Plasmodium_falciparum_Q8IDF3	Q8IDF3	Plasmodium falciparum	Apicomplexa	Active	H-C
+Plasmodium_malariae_A0A1D3SMJ1	A0A1D3SMJ1	Plasmodium malariae	Apicomplexa	Active	H-C
+Plasmodium_brasilianum_A0ACB9Y7C4	A0ACB9Y7C4	Plasmodium brasilianum	Apicomplexa	Active	H-C
+Plasmodium_gonderi_A0A1Y1JGR3	A0A1Y1JGR3	Plasmodium gonderi	Apicomplexa	Active	H-C
+Plasmodium_fragile_A0A0D9QFY3	A0A0D9QFY3	Plasmodium fragile	Apicomplexa	Active	H-C
+Plasmodium_vivax_A5K2F6	A5K2F6	Plasmodium vivax	Apicomplexa	Active	H-C
+Plasmodium_inui_W7ABF8	W7ABF8	Plasmodium inui	Apicomplexa	Active	H-C
+Plasmodium_knowlesi_A0A384L055	A0A384L055	Plasmodium knowlesi	Apicomplexa	Active	H-C
+Plasmodium_cynomolgi_K6UUU2	K6UUU2	Plasmodium cynomolgi	Apicomplexa	Active	H-C
+Plasmodium_coatneyi_A0A1B1E339	A0A1B1E339	Plasmodium coatneyi	Apicomplexa	Active	H-C
+Plasmodium_ovale_A0A1D3TJ03	A0A1D3TJ03	Plasmodium ovale	Apicomplexa	Pseudo	R-S
+Plasmodium_relictum_A0A1J1H7B8	A0A1J1H7B8	Plasmodium relictum	Apicomplexa	Active	H-C
+Plasmodium_gallinaceum_A0A1J1GRI9	A0A1J1GRI9	Plasmodium gallinaceum	Apicomplexa	Active	H-C
+Plasmodium_yoelii_V7PQD3	V7PQD3	Plasmodium yoelii	Apicomplexa	Pseudo	H-A
+Plasmodium_berghei_A0A509APC7	A0A509APC7	Plasmodium berghei	Apicomplexa	Pseudo	H-P
+Plasmodium_vinckei_A0A6V7T5T2	A0A6V7T5T2	Plasmodium vinckei	Apicomplexa	Pseudo	H-P
+Plasmodium_chabaudi_A0A4V6M9G9	A0A4V6M9G9	Plasmodium chabaudi	Apicomplexa	Pseudo	H-P
+Polarella_glacialis_A0A813EFD1	A0A813EFD1	Polarella glacialis	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813HBK0	A0A813HBK0	Polarella glacialis	Dinoflagellates	Active	H-C | H-C
+Symbiodinium_necroappetens_A0A812U2K6	A0A812U2K6	Symbiodinium necroappetens	Dinoflagellates	Active	H-C | H-C
+Symbiodinium_natans_A0A812TM27	A0A812TM27	Symbiodinium natans	Dinoflagellates	Active	H-C | H-C
+Symbiodinium_microadriaticum_A0A1Q9C7R8	A0A1Q9C7R8	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C | H-C
+Perkinsus_olseni_A0A7J6UNY3	A0A7J6UNY3	Perkinsus olseni	Other protists	Active	H-C
+Perkinsus_marinus_C5KG32	C5KG32	Perkinsus marinus	Other protists	Active	H-C
+Perkinsus_marinus_C5KG22	C5KG22	Perkinsus marinus	Other protists	Active	H-C
+Perkinsus_chesapeaki_A0A7J6N0X8	A0A7J6N0X8	Perkinsus chesapeaki	Other protists	Active	H-C
+Prorocentrum_cordatum_A0ABN9X6D2	A0ABN9X6D2	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Prorocentrum_cordatum_A0ABN9YFA4	A0ABN9YFA4	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Prorocentrum_cordatum_A0ABN9XWD1	A0ABN9XWD1	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Polarella_glacialis_A0A813EG72	A0A813EG72	Polarella glacialis	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36HYC3	A0AA36HYC3	Effrenium voratum	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0Q1V9	A0ABP0Q1V9	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1CSY0	A0A9P1CSY0	Cladocopium goreaui	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812V8G8	A0A812V8G8	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_necroappetens_A0A812PAG6	A0A812PAG6	Symbiodinium necroappetens	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9CPF0	A0A1Q9CPF0	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Diacronema_lutheri_A0A8J6CAR4	A0A8J6CAR4	Diacronema lutheri	Other protists	Active	H-C
+Guillardia_theta_L1JP99	L1JP99	Guillardia theta	Other protists	Active	H-C
+Cyclotella_atomus_A0ABD3NI32	A0ABD3NI32	Cyclotella atomus	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3Q680	A0ABD3Q680	Cyclotella cryptica	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD8YCK5	A0AAD8YCK5	Skeletonema marinoi	Stramenopiles	Active	H-C
+Thalassiosira_pseudonana_B8C9N2	B8C9N2	Thalassiosira pseudonana	Stramenopiles	Active	H-C
+Discostella_pseudostelligera_A0ABD3MDG0	A0ABD3MDG0	Discostella pseudostelligera	Stramenopiles	Active	H-C
+Thalassiosira_oceanica_K0SMJ3	K0SMJ3	Thalassiosira oceanica	Stramenopiles	Active	H-C
+Stephanodiscus_triporus_A0ABD3PNT0	A0ABD3PNT0	Stephanodiscus triporus	Stramenopiles	Active	H-C
+Cyclostephanos_tholiformis_A0ABD3R158	A0ABD3R158	Cyclostephanos tholiformis	Stramenopiles	Active	H-C
+Hondaea_fermentalgiana_A0A2R5GLY4	A0A2R5GLY4	Hondaea fermentalgiana	Stramenopiles	Active	H-C
+Tribonema_minus_A0A836C803	A0A836C803	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A835YJR3	A0A835YJR3	Tribonema minus	Stramenopiles	Active	H-C
+Tribonema_minus_A0A835YV30	A0A835YV30	Tribonema minus	Stramenopiles	Active	H-C
+Hondaea_fermentalgiana_A0A2R5G0J8	A0A2R5G0J8	Hondaea fermentalgiana	Stramenopiles	Active	H-C
+Prorocentrum_cordatum_A0ABN9V297	A0ABN9V297	Prorocentrum cordatum	Dinoflagellates	Active	H-C
+Prymnesium_parvum_A0AB34IBU0	A0AB34IBU0	Prymnesium parvum	Other protists	Active	H-C
+Ectocarpus_siliculosus_D7G0P1	D7G0P1	Ectocarpus siliculosus	Stramenopiles	Active	H-C
+Guillardia_theta_L1I610	L1I610	Guillardia theta	Other protists	Active	H-C
+Ectocarpus_siliculosus_D7G061	D7G061	Ectocarpus siliculosus	Stramenopiles	Active	H-C
+Ectocarpus_siliculosus_D8LJ59	D8LJ59	Ectocarpus siliculosus	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8DQK8	A0A9N8DQK8	Seminavis robusta	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2PVV1	A0AAD2PVV1	Cylindrotheca closterium	Stramenopiles	Pseudo	H-A
+Seminavis_robusta_A0A9N8E6E0	A0A9N8E6E0	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8F145	A0A9N8F145	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EYR6	A0A9N8EYR6	Seminavis robusta	Stramenopiles	Active	H-C
+Pseudo-nitzschia_multistriata_A0A448ZB09	A0A448ZB09	Pseudo-nitzschia multistriata	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3PMZ2	A0A9K3PMZ2	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HDD8	A0A9N8HDD8	Seminavis robusta	Stramenopiles	Active	H-C
+Chaetoceros_tenuissimus_A0AAD3CJ70	A0AAD3CJ70	Chaetoceros tenuissimus	Stramenopiles	Active	H-C
+Chaetoceros_tenuissimus_A0AAD3HBI7	A0AAD3HBI7	Chaetoceros tenuissimus	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HIW2	A0A9N8HIW2	Seminavis robusta	Stramenopiles	Active	H-C
+Chaetoceros_tenuissimus_A0AAD3D8S3	A0AAD3D8S3	Chaetoceros tenuissimus	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2FVT6	A0AAD2FVT6	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EK24	A0A9N8EK24	Seminavis robusta	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3LCK8	A0A9K3LCK8	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Phaeodactylum_tricornutum_B7FT76	B7FT76	Phaeodactylum tricornutum	Stramenopiles	Active	H-C
+Fistulifera_solaris_A0A1Z5K1H9	A0A1Z5K1H9	Fistulifera solaris	Stramenopiles	Active	H-C
+Thalassiosira_pseudonana_B8C264	B8C264	Thalassiosira pseudonana	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3QJ96	A0ABD3QJ96	Cyclotella cryptica	Stramenopiles	Active	H-C
+Cyclotella_atomus_A0ABD3PFK1	A0ABD3PFK1	Cyclotella atomus	Stramenopiles	Active	H-C
+Thalassiosira_oceanica_K0T7H2	K0T7H2	Thalassiosira oceanica	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD9DK40	A0AAD9DK40	Skeletonema marinoi	Stramenopiles	Pseudo	H-A
+Discostella_pseudostelligera_A0ABD3ME26	A0ABD3ME26	Discostella pseudostelligera	Stramenopiles	Active	H-C
+Stephanodiscus_triporus_A0ABD3N3D7	A0ABD3N3D7	Stephanodiscus triporus	Stramenopiles	Active	H-C
+Cyclostephanos_tholiformis_A0ABD3RG60	A0ABD3RG60	Cyclostephanos tholiformis	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EBB6	A0A9N8EBB6	Seminavis robusta	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3PGX4	A0A9K3PGX4	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2G9W8	A0AAD2G9W8	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8ERR0	A0A9N8ERR0	Seminavis robusta	Stramenopiles	Active	H-C
+Phaeodactylum_tricornutum_B7G6D0	B7G6D0	Phaeodactylum tricornutum	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HQ53	A0A9N8HQ53	Seminavis robusta	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3Q079	A0A9K3Q079	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Phaeodactylum_tricornutum_B7G6D3	B7G6D3	Phaeodactylum tricornutum	Stramenopiles	Active	H-C
+Fistulifera_solaris_A0A1Z5JPY6	A0A1Z5JPY6	Fistulifera solaris	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8DIT6	A0A9N8DIT6	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HIC8	A0A9N8HIC8	Seminavis robusta	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3KIT7	A0A9K3KIT7	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3Q385	A0A9K3Q385	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8DW21	A0A9N8DW21	Seminavis robusta	Stramenopiles	Active	H-C
+Pseudo-nitzschia_multistriata_A0A448YWV0	A0A448YWV0	Pseudo-nitzschia multistriata	Stramenopiles	Active	H-C
+Fragilariopsis_cylindrus_A0A1E7F7T9	A0A1E7F7T9	Fragilariopsis cylindrus	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD8YLH9	A0AAD8YLH9	Skeletonema marinoi	Stramenopiles	Active	H-C
+Thalassiosira_pseudonana_B8CEU9	B8CEU9	Thalassiosira pseudonana	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD8Y8M7	A0AAD8Y8M7	Skeletonema marinoi	Stramenopiles	Active	H-C
+Cyclotella_atomus_A0ABD3N725	A0ABD3N725	Cyclotella atomus	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3NUC1	A0ABD3NUC1	Cyclotella cryptica	Stramenopiles	Active	H-C
+Thalassiosira_oceanica_K0SC59	K0SC59	Thalassiosira oceanica	Stramenopiles	Active	H-C
+Discostella_pseudostelligera_A0ABD3MB73	A0ABD3MB73	Discostella pseudostelligera	Stramenopiles	Active	H-C
+Stephanodiscus_triporus_A0ABD3MVC7	A0ABD3MVC7	Stephanodiscus triporus	Stramenopiles	Active	H-C
+Cyclostephanos_tholiformis_A0ABD3RQU3	A0ABD3RQU3	Cyclostephanos tholiformis	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3QN82	A0ABD3QN82	Cyclotella cryptica	Stramenopiles	Active	H-C
+Thalassiosira_oceanica_K0SQ41	K0SQ41	Thalassiosira oceanica	Stramenopiles	Pseudo	W-C
+Skeletonema_marinoi_A0AAD8XTT0	A0AAD8XTT0	Skeletonema marinoi	Stramenopiles	Active	H-C
+Thalassiosira_pseudonana_B8LDX2	B8LDX2	Thalassiosira pseudonana	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3Q8P2	A0ABD3Q8P2	Cyclotella cryptica	Stramenopiles	Active	H-C
+Cyclotella_atomus_A0ABD3MYY2	A0ABD3MYY2	Cyclotella atomus	Stramenopiles	Active	H-C
+Cyclotella_cryptica_A0ABD3PVE7	A0ABD3PVE7	Cyclotella cryptica	Stramenopiles	Active	H-C
+Thalassiosira_pseudonana_B8BUJ8	B8BUJ8	Thalassiosira pseudonana	Stramenopiles	Active	H-C
+Skeletonema_marinoi_A0AAD8XW97	A0AAD8XW97	Skeletonema marinoi	Stramenopiles	Active	H-C
+Discostella_pseudostelligera_A0ABD3M8E6	A0ABD3M8E6	Discostella pseudostelligera	Stramenopiles	Active	H-C
+Stephanodiscus_triporus_A0ABD3QGV1	A0ABD3QGV1	Stephanodiscus triporus	Stramenopiles	Active	H-C
+Cyclostephanos_tholiformis_A0ABD3SCZ7	A0ABD3SCZ7	Cyclostephanos tholiformis	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3LM80	A0A9K3LM80	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8H9D1	A0A9N8H9D1	Seminavis robusta	Stramenopiles	Active	H-C
+Fragilariopsis_cylindrus_A0A1E7FAC0	A0A1E7FAC0	Fragilariopsis cylindrus	Stramenopiles	Active	H-C
+Phaeodactylum_tricornutum_B7G659	B7G659	Phaeodactylum tricornutum	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HQM7	A0A9N8HQM7	Seminavis robusta	Stramenopiles	Active	H-C
+Fistulifera_solaris_A0A1Z5K7U0	A0A1Z5K7U0	Fistulifera solaris	Stramenopiles	Active	H-C
+Phaeodactylum_tricornutum_B7FZ11	B7FZ11	Phaeodactylum tricornutum	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EF90	A0A9N8EF90	Seminavis robusta	Stramenopiles	Active	H-C
+Fistulifera_solaris_A0A1Z5JXP8	A0A1Z5JXP8	Fistulifera solaris	Stramenopiles	Active	H-C
+Fistulifera_solaris_A0A1Z5KCJ1	A0A1Z5KCJ1	Fistulifera solaris	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2JHI0	A0AAD2JHI0	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2FLN1	A0AAD2FLN1	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8E1S5	A0A9N8E1S5	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8F2M2	A0A9N8F2M2	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HJV4	A0A9N8HJV4	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EU90	A0A9N8EU90	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8H3P1	A0A9N8H3P1	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8EK51	A0A9N8EK51	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HV35	A0A9N8HV35	Seminavis robusta	Stramenopiles	Active	H-C
+Seminavis_robusta_A0A9N8HG90	A0A9N8HG90	Seminavis robusta	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3Q508	A0A9K3Q508	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2FNR6	A0AAD2FNR6	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Nitzschia_inconspicua_A0A9K3LT65	A0A9K3LT65	Nitzschia inconspicua	Stramenopiles	Active	H-C
+Cylindrotheca_closterium_A0AAD2JGA9	A0AAD2JGA9	Cylindrotheca closterium	Stramenopiles	Active	H-C
+Prorocentrum_cordatum_A0ABN9PT01	A0ABN9PT01	Prorocentrum cordatum	Dinoflagellates	Pseudo	H-F
+Symbiodinium_pilosum_A0A812XTH4	A0A812XTH4	Symbiodinium pilosum	Dinoflagellates	Active	H-C
+Symbiodinium_natans_A0A812T7M5	A0A812T7M5	Symbiodinium natans	Dinoflagellates	Active	H-C
+Symbiodinium_microadriaticum_A0A1Q9DNA4	A0A1Q9DNA4	Symbiodinium microadriaticum	Dinoflagellates	Active	H-C
+Effrenium_voratum_A0AA36N8A7	A0AA36N8A7	Effrenium voratum	Dinoflagellates	Active	H-C
+Durusdinium_trenchii_A0ABP0RKF3	A0ABP0RKF3	Durusdinium trenchii	Dinoflagellates	Active	H-C
+Cladocopium_goreaui_A0A9P1BJT7	A0A9P1BJT7	Cladocopium goreaui	Dinoflagellates	Active	H-C

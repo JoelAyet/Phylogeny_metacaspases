@@ -1,0 +1,5 @@
+metric	lineage	n_active	med_active	n_pseudo	med_pseudo	mwu_p	n_paired_spp	paired_wilcoxon_p
+de_pct	Non-Poaceae	1466	21.0526	52	22.2222	0.389359	40	0.39892
+de_pct	Poaceae	148	20	60	11.7647	1.51083e-14	33	7.7234e-07
+ncpr	Non-Poaceae	1466	-0.166667	52	-0.111111	0.0183997	40	0.460942
+ncpr	Poaceae	148	-0.146429	60	0	1.31372e-21	33	1.04889e-06

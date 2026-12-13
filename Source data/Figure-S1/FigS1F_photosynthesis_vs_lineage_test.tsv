@@ -1,0 +1,12 @@
+lineage	metabolic_mode	n_pseudo	n_total	pct_pseudo	wilson_lo	wilson_hi
+Apicomplexa (parasites)	Non-photosynthetic	69	105	65.7143	56.2249	74.0944
+Cyanobacteria	Photosynthetic	200	483	41.4079	37.0997	45.8516
+Poaceae (grasses)	Photosynthetic	61	211	28.91	23.2132	35.3609
+Dinoflagellates	Photosynthetic	31	128	24.2188	17.6186	32.3213
+Red algae	Photosynthetic	2	24	8.33333	2.31583	25.8492
+Heterotrophic protists	Non-photosynthetic	7	149	4.69799	2.29404	9.37922
+Other land plants	Photosynthetic	56	1566	3.57599	2.76401	4.61518
+Diatoms & other algae	Photosynthetic	3	131	2.29008	0.78183	6.51681
+Fungi	Non-photosynthetic	51	2475	2.06061	1.57073	2.69907
+Green algae	Photosynthetic	1	51	1.96078	0.34696	10.3048
+Non-cyanobacterial bacteria	Non-photosynthetic	4	534	0.749064	0.291666	1.91002

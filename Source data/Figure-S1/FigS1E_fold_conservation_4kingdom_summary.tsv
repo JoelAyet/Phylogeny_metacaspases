@@ -1,0 +1,5 @@
+kingdom	n_active	n_pseudo_total	n_pseudo_afdb	n_pseudo_esmfold	tm_med_active	tm_med_pseudo	tm_pct_gt05_active	tm_pct_gt05_pseudo	tm_mwu_p	n_caca_active_afdb	n_caca_pseudo_afdb	caca_med_active_afdb	caca_med_pseudo_afdb	caca_mwu_p_afdb
+Plants	1457	118	99	19	0.939	0.9345	99.7255	99.1525	0.047313	1457	97	6.42	6.48	0.0205213
+Fungi	2095	51	43	8	0.921	0.856	99.7613	96.0784	2.19145e-18	2095	39	6.78	6.75	0.409641
+Protists	335	111	53	58	0.865	0.792	96.4179	96.3964	1.67351e-15	335	51	6.51	6.84	2.93171e-08
+Bacteria	468	204	125	79	0.727	0.684	97.6496	85.2941	4.58122e-23	468	123	6.51	6.98	1.87945e-33
