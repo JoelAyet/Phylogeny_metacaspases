@@ -1,7 +1,7 @@
 ## Source data for paper
 
 ```text
-.
+Directory format:
 ├── Sequences
 │   ├── Archaea
 │   ├── Bacteria
